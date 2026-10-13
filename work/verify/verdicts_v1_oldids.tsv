@@ -1,0 +1,305 @@
+id	verdict	evidence	note
+0	NFT		Paywalled/blocked (MDPI); download manually
+1	S	p1	Discusses GDPR right to erasure and its implications for LLMs
+2	S	p1	TOFU: LLMs memorize and reproduce sensitive/private data
+3	S	p2	MUSE: verbatim copies of Harry Potter books (copyright)
+4	S	p0	WMDP: hazardous knowledge for biological, cyber and chemical weapons
+5	NFT		Paywalled (IEEE S&P); download manually
+6	S	p2	SISA trades storage for unlearning speed-up vs retraining
+7	S	p0	Formulates efficient deletion of data points from trained models
+8	S	p1	Shards/slices; only affected constituent retrained; requires SISA training from the start
+9	S	p1	Removal up to a differential-privacy guarantee; noise-based, linear/convex models
+10	S	grep	Relabels sensitive data with random incorrect labels and retrains
+11	S	grep	Competent/incompetent teacher student-teacher (distillation) framework
+12	S	p1	Lists gradient ascent among approximate methods; paper studies sparsity/pruning
+13	S	p0	Introduces membership inference attacks
+14	S	p2	Membership inference in the machine-unlearning setting
+15	S	p0	Shows the 'close to retrained model' definition is insufficient
+16	S	p1	Models appear to forget at output level while hidden representations retain info; linear probes recover
+17	S	p2	Original behaviour easily restored through minimal fine-tuning
+18	S	p1	Fine-tuning recovers hazardous capabilities; cites probing extraction (Lynch et al.)
+19	P	p2	Survey organizes verification into behavioural vs parametric evidence; the five-property list is our synthesis. Reword to attribute only the multi-evidence view
+20	S	p2	General machine-unlearning survey
+21	NFT		Paywalled (Wiley WIREs); download manually
+22	S	p1	Survey of exact and approximate unlearning
+23	S	p0	Comprehensive review of LLM unlearning
+24	S	p0	SoK on LLM unlearning (sequential requests, side effects, verification)
+25	S	p1	Survey systematizing unlearning verification (incl. backdoor-based)
+26	S	p1	LIME explanations of individual predictions (local surrogate; known)
+27	S	p1	Additive feature attribution / SHAP values
+28	S	p1	Grad-CAM visual explanations via gradient-based localization
+29	S	p1	Integrated Gradients attribution (axiomatic)
+30	S	p0	Influence functions trace predictions back to training data
+31	S	p1	TCAV: concept activation vectors and conceptual sensitivity
+32	S	p1	Factual associations correspond to localized computations (causal tracing, mid-layer MLPs)
+33	S	p2	Sparse autoencoders learn sparse, more interpretable features of LM activations
+34	S	known	Recovers the indirect-object-identification circuit in GPT-2 small (passages hit references)
+35	P	p1	Rudin argues post-hoc explanations of black boxes can be unfaithful; reword 'not a causal account' to 'can be unfaithful to the model's computation'
+36	S	p0	Saliency maps can be insensitive to model parameters and labels
+37	S	p0	Attribution-based XAI (saliency maps, HC and AS metrics) used to verify MU
+38	S	p0	SAE features identified and blocked to unlearn concepts in diffusion models
+39	S	p1	Unlearning confined to most relevant experts via expert attribution; p2 also confirms router anchor loss
+40	S	p2	Circuit-guided difficulty score assigned before unlearning
+41	S	p1	Parameters that must be modified for effective unlearning are not strictly determined
+42	S	p2	Editing a different location than causal tracing suggests can still change the fact
+43	S	p0	LIME approximates the model locally (local surrogate)
+44	S	p1	SHAP: additive feature attribution based on Shapley values
+45	S	p1	Gradient-based class saliency maps
+46	S	p2	Integrated Gradients attributes prediction to input features via gradients
+47	S	p1	Grad-CAM uses gradients flowing into the last conv layer
+48	S	p2	Weight saliency for MU, drawing a parallel with input saliency
+49	S	p2	Weight attribution identifies weights critical for LLM unlearning
+50	S	p1	Heatmap coverage and attention shift compared after unlearning
+51	S	p1	Grad-CAM shows attention moving from trigger to object features after unlearning
+52	P	p0	Supports sensitivity to model/label randomization and unreliable visual inspection; 'sensitive to baselines' is NOT in this paper. Drop that phrase
+53	S	p2	Influence functions need second-derivative calculations
+54	S	p2	TracIn: gradient tracing over checkpoints, scalable
+55	S	p1	TRAK / datamodels estimate influence at scale
+56	NFT		Paywalled (Wiley); download manually
+57	S	p2	DMM performs unlearning via datamodel (attribution) matching
+58	S	p1	Influence scores allocate unlearning strength across forget samples
+59	S	p0	Influence functions trace poisoned training data, which is then unlearned
+60	S	p1	Attributes generated images to training data by unlearning the synthesized image (abstract)
+61	S	p2	TCAV: directional derivatives measure sensitivity to concepts
+62	S	p0	Concept bottleneck models predict through interpretable concepts
+63	S	p1	INLP: iterative nullspace projection removes linearly decodable property
+64	S	p0	LEACE: perfect linear concept erasure in closed form
+65	S	p1	Visual representations decomposed into sparse concept combinations for concept-level unlearning in VLMs
+66	S	p0	Linear projection erasure fails under dense superposition; traces of erased feature remain
+67	S	p0	Probing classifiers test whether a property is extractable from representations
+68	S	p2	Causal tracing locates factual associations in mid-layer MLPs
+69	S	p0	Knowledge neurons: locating where factual knowledge is expressed
+70	S	p0	SAE dictionary features localize behaviour (activation patching)
+71	S	p2	Circuit for IOI found via path patching
+72	S	p2	Unlearning by intervening on SAE features in diffusion models
+73	S	p1	SAE features used to unlearn WMDP-bio knowledge in LLMs
+74	S	p2	Unlearning targeted at experts in MoE LLMs
+75	S	p1	Tests whether forgotten info persists in internal representations
+76	S	p2	Measures how much memorized content is decodable from hidden states per layer
+77	S	p0	Exact unlearning: distribution of unlearned models identical to never-trained models
+78	S	p2	Certified removal as a relaxation of exact removal with bounded divergence
+79	S	p2	Amnesiac/relabelling approximate unlearning evaluated empirically (MIA, inversion)
+80	S	p1	Approximate unlearning via student-teacher distillation, judged empirically
+81	S	p2	Unlearning of features and labels via influence functions
+82	S	p1	Verification of unlearning as hypothesis testing (backdoor-based)
+83	S	p0	Defines ML auditing as formal examination of claimed properties by a regulator
+84	S	p0	Zero-knowledge (cryptographic) proofs for verifiable unlearning
+85	S	p2	Unlearning request retrains only the affected shard
+86	S	p2	Gradient ascent for knowledge unlearning in LMs
+87	S	p1	Gradient ascent for LLM unlearning
+88	S	p1	Negative Preference Optimization: preference-based LLM unlearning objective
+89	P	p2	Supports 'suppress rather than erase'; instability/utility loss is supported by zhang2024negative ('catastrophic collapse'). Add that citation
+90	S	p2	Token-level attribution scores used to select/weight tokens
+91	S	p1	Influence scores reweight unlearning updates per sample
+92	NFT		Paywalled (Wiley); download manually
+93	S	p0	Oracle matching approximates the retrained model's outputs
+94	S	known	Model sparsity/pruning to simplify MU (title and method)
+95	S	p2	Weight saliency (pruning viewed as saliency) selects parameters for unlearning
+96	S	p0	Selective synaptic dampening: parameters selected by Fisher importance to forget vs retain set
+97	S	p0	Controlled ablation asks whether saliency-based weight selection drives representation-level forgetting
+98	S	p2	RMU steers forget-representations towards a random direction
+99	S	p0	SAeUron blocks selected SAE features
+100	S	p0	SAE inference-time interventions can be bypassed or reversed by actors with parameter access
+101	S	p1	Clamped SAE features can be bypassed (post-intervention recovery)
+102	S	p1	Unlearning confined to selected experts in MoE LLMs
+103	S	p0	Mechanistic localization over attention heads and MLPs
+104	S	p0	Localized unlearning fails without a uniquely responsible parameter set
+105	S	p1	Memorized-paragraph gradients larger in lower layers; fine-tuning high-gradient weights unlearns them
+106	S	p1	Memorization-inspired localization improves localized unlearning
+107	S	p1	Dynamic routing causes excessive forgetting/utility drops; expert attribution concentrates unlearning
+108	NFT		Paywalled (Springer LNCS); download manually
+109	S	p1	DiT blocks localized and causally linked to generated knowledge
+110	S	p2	Causal tracing: identity information concentrated in decoder MLP layers
+111	S	p1	Dual-branch influential neuron path localization via gradient/Fisher-integrated attribution in MLLMs
+112	S	p0	Gradient routing masks gradients so target knowledge is isolated in designated parameters, later ablated
+113	S	p0	SGTM follows the gradient-routing framework to isolate target knowledge
+114	S	p0	Weight saliency parallel to input saliency; narrows gap with exact unlearning in classification and generation
+115	S	p1	Links influence of weights to influence of forget/retain data in LLMs
+116	S	p1	Circuit discovery disentangles forget vs retain neurons
+117	S	p2	Token-level attribution to target only knowledge-critical tokens
+118	S	p1	Influence scores allocate unlearning strength
+119	S	p2	Data attribution weights forget samples to protect retention
+120	S	p2	Unlearning objective = de-attributing generations from forget-data owners
+121	S	p1	SAE features used to remove concepts in text-to-image diffusion
+122	S	p2	Supervised SAE concept erasure in diffusion models (abstract)
+123	S	p0	k-sparse autoencoders for concept erasure in diffusion
+124	S	p2	SAE-based concept unlearning in vision-language models
+125	S	p1	SAEs used to unlearn knowledge in language models
+126	S	p0	Dynamic SAE guardrails for LLM unlearning (abstract)
+127	S	p2	SAE feature steering to remove WMDP concepts in gemma-2-2b
+128	S	p0	SAE subspace-guided projection unlearning for LLMs
+129	S	p0	SAE-based unlearning had similar or larger side effects than RMU on WMDP-bio
+130	S	p0	Dynamic SAE guardrails improve on prior SAE approaches (abstract: contrary to earlier findings, outperform gradient-based)
+131	S	p1	Inference-time SAE interventions can be bypassed; CRISP makes persistent parameter changes
+132	S	p1	Parameters needed for effective unlearning not strictly determined
+133	S	p2	Representation-ablation localization does not indicate editing success
+134	S	p1	Saliency masks, random masks and unconstrained updates give equivalent representation-level forgetting
+135	S	p1	LACUNA provides ground truth on where knowledge is encoded; measures localization precision
+136	S	p0	Backdoor-based probabilistic verification; contrasts with verifiable computation/ZK
+137	S	p0	Same framework (PoPETs version of Sommer et al.)
+138	S	p0	Zero-knowledge framework for verifiable unlearning
+139	S	p1	Feature importance as a verification step beyond traditional metrics (harbour monitoring)
+140	S	p2	Explainability-driven verifier for GNN unlearning using attribution shifts and graph edit distance
+141	NFT		Paywalled (IEEE ICIPTM); download manually
+142	NFT		Paywalled (IEEE IConSCEPT); download manually
+143	S	p0	Grad-CAM integrated into unlearning for real-time monitoring; TAR measures attention shift from trigger to object
+144	S	p1	Sparse model diffing detects unintended side effects without access to fine-tuning/forget data
+145	S	p1	Feature-classifier misalignment; hidden features discriminative; linear probing recovers near-original accuracy
+146	S	p0	SAE restoration framework on 12 methods: most only suppress information
+147	S	p1	RULER metrics detect residuals in methods that pass output-level evaluation
+148	S	p2	Info about forgotten data linearly decodable; redundant info = residual knowledge, correlates with reconstruction attacks
+149	S	p1	VFL: methods passing output-level certification retain class structure in representations
+150	S	p1	LLM hidden representations retain info after output-level leakage is eliminated
+151	S	p1	Retrained-model population as reference reveals representation-level residuals
+152	S	p2	Concept-vector vocabulary projections: unlearning fails to remove parametric knowledge; behavioural tests overestimate
+153	S	p2	Unlearning Depth Score via activation patching
+154	S	p2	Fine-tuning on 10 unrelated examples or removing activation directions recovers most hazardous capabilities from RMU
+155	S	p2	Fine-tuning, even on benign data, rapidly restores 'forgotten' knowledge
+156	S	p1	Prompt attacks: RMU and TAR robust, ELM vulnerable
+157	S	p1	Adversarial prompt suffixes (LURK) elicit residual Harry Potter knowledge
+158	S	p1	Evolutionary adversarial prompts (REBEL) elicit supposedly forgotten data
+159	S	p2	RESTOR: knowledge-recovery framework evaluating unlearning
+160	S	p1	Unlearned model re-recognizes perturbed forget samples more than retrained model (residual knowledge)
+161	S	p1	Residual influence on semantically similar inputs (neighbourhood)
+162	S	p1	Diffusion unlearning decouples concepts from prompts: concealment, not erasure
+163	S	p2	Adversarial concept restoration in unlearned diffusion models
+164	S	p1	Text-free inversion regenerates erased content
+165	S	p1	RL-based adversarial prompt search restores erased concepts
+166	S	p1	Latent-space auditing: erased concepts remain recoverable from denoising network
+167	S	p0	Identifies erased concepts (weight footprints); cites recovery attacks
+168	S	p1	Mechanistic localization -> more robust unlearning across input/output formats AND resists relearning (restore this detail in text)
+169	S	p1	Circuit-guided difficulty score; compares with MRD
+170	S	p2	MRD: neuroscience-inspired sample-level unlearning difficulty
+171	S	p2	Attribution analysis: spurious unlearning neurons hide rather than erase; attribution-guided regularization
+172	S	p2	Causal circuit attribution + null-space projection guarantees quantization survival
+173	S	p1	Certified edits: disabling a circuit removes one skill and provably preserves another over a region
+174	S	p0	Unlearning-based baselines for gradient attribution (UNI)
+175	S	p1	Unlearning-based data attribution for text-to-image models
+176	S	p2	Unlearning-based training data attribution for music generative models
+177	S	p0	Group unlearning-based data attribution for diffusion models
+178	S	p1	Table row OK: gradient-based localization of memorized paragraphs in LLMs
+179	S	p2	Table row OK: expert attribution, WMDP. Paper also uses RWKU; add RWKU to the Dataset column
+180	NFT		Paywalled (Springer); table row from abstract only
+181	S	p1	Table row OK: causal tracing for identity in MLLMs
+182	S	p0	Table row OK: weight saliency; classification + diffusion (data, classes, concepts)
+183	S	p1	Table row OK: weight attribution for LLM unlearning
+184	S	p1	Table row OK: circuit discovery for LLM unlearning
+185	S	p0	Table row OK: SAE features for concept unlearning in diffusion
+186	S	p1	Table row OK: SAE features, WMDP-bio (1,273 questions)
+187	S	p0	Table row OK: attribution-based verification (SIDU), harbour monitoring
+188	S	p0	Table row OK: attribution shift, graph edit distance for GNN unlearning
+189	S	p1	Table row OK: Grad-CAM TAR metric, backdoor unlearning
+190	S	p1	Table row OK: linear probes reveal retained class representations
+191	S	p0	Table row OK: SAE restoration distinguishes suppression vs deletion
+192	S	p0	Table row OK: partial information decomposition of representations
+193	S	p1	Table row OK: activation patching depth score
+194	S	p2	Table row OK: mechanistic (fact lookup) localization for unlearning/editing
+195	S	p1	Table row OK: circuits for sample difficulty
+196	S	p2	Table row OK: neuron attribution reveals hiding vs erasing
+197	S	p1	Table row OK: certified behavioural effect of circuit edits
+198	S	p1	CIFAR-10: 10 classes (6,000/class); CIFAR-100: 100 classes of 600 images
+199	S	p2	SalUn evaluated on CIFAR random/class forgetting
+200	S	p1	Habbati: CIFAR-10/100 ResNet-18, representation-level forgetting
+201	S	p0	Backdoor unlearning on CIFAR-10 with Grad-CAM monitoring
+202	S	p0	CelebA: ~10k identities, ~200k images, 40 attributes (exact counts from official page)
+203	S	p0	ART on Waterbirds, CelebA: output metrics, probes and ART capture distinct aspects
+204	S	p1	RUB: classification, image-to-image, text-to-image; robustness + indistinguishability
+205	S	p1	TOFU: 200 synthetic author profiles x 20 QA pairs
+206	S	p1	MUSE six properties
+207	S	p0	WMDP: 3,668 MCQs (bio 1,273; chem 408; cyber 1,987)
+208	S	p2	RWKU: 200 targets, neither corpus accessible; paper also gives 13,131 forget probes and 11,379 neighbour probes (add to Table 2)
+209	S	p1	R-TOFU: CoT annotations; step-wise metrics expose residual knowledge
+210	S	p1	WHP evaluation: Familiarity metric vs knowledge extraction, latent probes, collateral effects
+211	S	p1	I2P: 4,703 real-world prompts with inappropriateness scores from three detectors; nudity, violence
+212	S	p1	UnlearnCanvas: 60 styles x 20 object classes for style/object unlearning
+213	S	p1	SAeUron evaluated on UnlearnCanvas styles/objects
+214	S	p0	SAEmnesia evaluated on UnlearnCanvas objects/styles
+215	S	p0	EMMA: 5 dimensions, 13 metrics, indirect descriptions, visually similar non-targets
+216	S	p0	M-ErasureBench: text prompts, learned embeddings, inverted latents
+217	S	p0	LU-500: ~10,000 text-query/logo-image pairs from Fortune Global 500
+218	S	p1	ForgetMe: selective forgetting preserving non-sensitive regions (Entangled metric)
+219	S	p2	MLLMU-Bench: 653 profiles (500 fictitious, 153 celebrities), 20,754 questions
+220	S	p1	CLEAR: 4,000 text QA + 3,770 image-caption pairs, 200 fictitious authors
+221	S	p0	UnLOK-VQA: 500 human-verified samples; attack-and-defense framework
+222	S	p0	MMUnlearner: erase visual patterns, preserve textual knowledge
+223	S	p0	PRMU corpus-free person-centric; paper gives 1,080 public figures, 50,649 textual and 41,303 visual probes (fill Table 2)
+224	S	p0	Output metrics: forget/retain accuracy and MIA; Gao adds representation-level analysis
+225	S	p0	Protocols verify at output level; RULER reveals representation residuals
+226	NFT		Paywalled (IEEE ISNCC): 0.99 forget quality value must be checked in the PDF
+227	S	p0	Prompt attacks: ELM vulnerable (Hindi filler recovers 57.3% per abstract), RMU/TAR robust
+228	S	p0	Table 2 OK: CIFAR-10 10 classes x 6,000 images
+229	S	p2	Table 2 OK: CIFAR-100 100 classes x 600 images
+230	S	p1	Table 2 OK: CelebA ~10k identities, ~200k images, 40 attributes (exact from official page)
+231	S	p2	Table 2 OK: TOFU 200 profiles x 20 QA
+232	S	p2	Table 2 OK: MUSE news + Harry Potter books; six properties
+233	S	p0	Table 2 OK: WMDP 1,273/408/1,987 = 3,668
+234	S	p0	Table 2 OK: RWKU 200 targets; 4 MIA methods; 9 adversarial probe types (add 13,131 forget / 11,379 neighbour probes)
+235	S	p1	Table 2 OK: R-TOFU 4,000 rewritten real-author questions + TOFU's 4,000
+236	S	p0	Table 2 OK: I2P (HF link in paper); seven inappropriate concepts
+237	S	p2	Table 2 OK: UnlearnCanvas 60 styles, 20 object classes
+238	S	p1	Table 2 OK: EMMA 5 domains, 206 concept categories, 5 dimensions, 13 metrics
+239	S	p0	Table 2 OK: LU-500 ~10,000 pairs, Fortune Global 500
+240	S	p0	Table 2 OK: UnLOK-VQA link and 500 samples (TMLR 12/2024)
+241	S	p1	Table 2 OK: MLLMU-Bench statistics table
+242	S	p0	Table 2 OK: CLEAR 4,000 text QA, 3,770 image-caption pairs
+243	S	p0	Table 2: PRMU '--' can be filled: 1,080 public figures; 50,649 textual and 41,303 visual probes
+244	TBD		Table 3 placeholder row (values to be extracted from full paper)
+245	TBD		Table 3 placeholder row (values to be extracted from full paper)
+246	TBD		Table 3 placeholder row
+247	TBD		Table 3 placeholder row
+248	TBD		Table 3 placeholder row
+249	NFT		Table 4 value 0.99 (Kim et al., IEEE ISNCC, paywalled): verify in PDF
+250	TBD		Table 4 placeholder row
+251	TBD		Table 4 placeholder row
+252	TBD		Table 4 placeholder row
+253	TBD		Table 4 placeholder row
+254	TBD		Table 4 placeholder row
+255	S	p0	TOFU metrics (ROUGE, probability, truth ratio) are output-level
+256	S	p0	MUSE criteria evaluated on model outputs (verbatim/knowledge memorization, MIA-based privacy)
+257	S	p0	WMDP: multiple-choice accuracy as hazardous-knowledge proxy
+258	S	p0	LACUNA: ground-truth localization mask
+259	NFT		Paywalled (IEEE Access); abstract states six requirements incl. behavioural, membership, representation, robustness
+260	S	p0	Feature-based explanations leak membership information
+261	S	p0	Explanations leak training-data membership; DP defences
+262	S	p0	Adversary infers whether a sample was unlearned from original vs unlearned model
+263	S	p0	Unlearning inversion attacks recover features/labels of unlearned samples
+264	S	p1	ZK proofs convince a verifier without revealing other information
+265	S	p0	REBEL: black-box attacker with query access only
+266	S	p0	STACE: agent-based adaptive stress testing of concept erasure
+267	N	p2	WRONG CONTEXT: Tracer identifies erased concepts via spectral analysis of WEIGHT footprints (needs weights), not black-box behaviour. Remove from black-box sentence or reword
+268	S	p1	Output-level success with residual representation info
+269	S	p1	Unlearned models distinguishable from retrained ones in representation space
+270	S	p1	Output metrics, probes and restoration capture distinct aspects
+271	S	p0	CKA (and PCA, Fisher) representation analysis
+272	S	p1	SAE restoration tests representation-level retention
+273	S	p1	Linear probes decode forget-set info from residual stream (PID framework)
+274	S	p0	Linear probe recovery and CKA diagnostics
+275	S	p2	Fine-tuning recovers hazardous capabilities
+276	S	p0	Quantization reverses unlearning
+277	S	p2	Adversarial prompt suffixes recover knowledge
+278	S	p2	Residual accessibility (Jacobian lens) forecasts recovery susceptibility
+279	S	p2	Distribution of retrained models as the ideal reference
+280	S	p0	Certified removal: formal statistical-indistinguishability guarantee
+281	S	p1	Certified edits hold for every input in a continuous region
+282	P	p2	SAEmnesia: 28.4% improvement in sequential 9-object removal supports the SAE claim; 'explanation drift' is our projection. Soften to 'may'
+283	S	p0	DSG addresses poor sequential capability of gradient methods (abstract); stable activation-based defense
+284	P	p1	Adebayo supports explainer unreliability (randomization tests); 'baselines, layers, prompts, seeds' not all in this paper
+285	S	p0	SAE clamp blocks one route; behaviour recoverable via alternative routes
+286	S	p1	Entanglement causes collateral damage (4x retain cost)
+287	S	p1	Erased feature trace remains under superposition
+288	S	p1	Facts recoverable through multi-hop reasoning after unlearning
+289	S	p2	Forgotten content revealed in reasoning/decoding variants
+290	S	p1	Erasure shifts text-to-image mapping, preserves visual content
+291	S	p1	Text-centric erasure leaves visual knowledge
+292	S	known	Reversibility of concept erasure (abstract; passages hit references)
+293	S	p0	Latent-space auditing of denoising network
+294	S	p0	Forgetting inconsistent across modalities in MLLMs
+295	S	p2	Prompt suppression changes answers, concept still recoverable
+296	NFT		Paywalled (IEEE Access)
+297	S	p0	Random vs oracle localization: marginal difference
+298	S	p0	Tracing effects weakly informative of editing success
+299	S	p0	Mechanistic localization robustness
+300	S	p1	Pre-unlearning circuit difficulty
+301	S	p0	Combinatorial interpretability inspects removal vs inhibition
+302	NFT		Paywalled/blocked (MDPI)
+303	S	p0	Guardrails/unlearning may not achieve legal compliance (RTBF)

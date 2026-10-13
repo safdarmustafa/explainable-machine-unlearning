@@ -1,0 +1,32 @@
+# --- Copyrighted / third-party PDFs (do NOT publish) ---
+papers/
+Paywalled pdfs/
+work/Paywalled pdf/
+work/fulltext/
+work/abstracts/
+*.pdf
+# keep our own figures (vector PDFs used by the paper)
+!overleaf_outline/figures/*.pdf
+
+# --- Generated / temporary ---
+overleaf_outline.zip
+work/paper_preview.pdf
+work/supplementary_preview.pdf
+work/paper_*.tex
+work/references*_before_bibcheck.bib
+work/PROJECT_LOG_backup_*.md
+work/verify/citation_verification_backup_*.xlsx
+work/download.log
+__pycache__/
+*.pyc
+.DS_Store
+
+# --- LaTeX build files ---
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk

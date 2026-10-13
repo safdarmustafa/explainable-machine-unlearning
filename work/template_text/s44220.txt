@@ -1,0 +1,1517 @@
+<<PAGE 1>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667
+ 655
+nature mental health
+https://doi.org/10.1038/s44220-024-00237-x
+Review article
+Ensemble deep learning for Alzheimer’s 
+disease characterization and estimation
+M. Tanveer    1 , T . Goel2,8, R. Sharma    1,8, A. K. Malik1,8, I. Beheshti    3, 
+J. Del Ser4,5, P . N. Suganthan6 & C. T . Lin    7
+Alzheimer’s disease, which is characterized by a continual deterioration 
+of cognitive abilities in older people, is the most common form of 
+dementia. Neuroimaging data, for example, from magnetic resonance 
+imaging and positron emission tomography, enable identification of the 
+structural and functional changes caused by Alzheimer’s disease in the 
+brain. Diagnosing Alzheimer’s disease is critical in medical settings, as it 
+supports early intervention and treatment planning and contributes to 
+expanding our knowledge of the dynamics of Alzheimer’s disease in the 
+brain. Lately, ensemble deep learning has become popular for enhancing the 
+performance and reliability of Alzheimer’s disease diagnosis. These models 
+combine several deep neural networks to increase a prediction’s robustness. 
+Here we revisit key developments of ensemble deep learning, connecting its 
+design—the type of ensemble, its heterogeneity and data modalities—with 
+its application to AD diagnosis using neuroimaging and genetic data. Trends 
+and challenges are discussed thoroughly to assess where our knowledge in 
+this area stands.
+Alzheimer’s disease (AD) is a persistent neurological disorder charac-
+terized by a decrease in cognitive abilities that has no proven cure1, and 
+which usually affects people in their mid-60s2. AD was listed in seventh 
+place in terms of its global contribution to deaths in 2020–20213. The 
+global disease liability of AD is expected to hit US$2 trillion by 2030, so 
+it is of the utmost urgency to further any advances that support its early 
+detection4. Late-life depression and learning disabilities are significant 
+symptoms among the older population, and indeed among society as a 
+whole, and can contribute to negative consequences such as compro-
+mised physical health, cognitive decline, heightened risk of dementia 
+and increased mortality, thereby perniciously affecting individuals with 
+AD5. Mild cognitive impairment (MCI) is a transitional stage between 
+cognitively healthy older individuals and those with AD6. It describes 
+people with slight signs of brain dysfunction who can nevertheless 
+carry out their daily activities. A large fraction of patients suffering 
+from AD dementia have at least one form of neuropsychiatric symp-
+tom, including social disinhibition, apathy, aggression and agitation, 
+anxiety and mood symptoms, and psychotic breaks7. Neuropsychiatric 
+symptoms are also linked to a decline in quality of life, limitations in 
+daily activities, an earlier need for institutional care, higher expenses 
+for care and greater risk of mortality, as well as heightened stress for 
+caregivers of individuals with AD. It has thus been suggested that neu-
+ropsychiatric symptoms should be regarded as fundamental clinical 
+features of AD8,9.
+The exact causes of AD are not fully understood. However, research 
+has identified several factors that may contribute to its occurrence. One 
+of the primary reasons for AD is the accumulation of amyloid-β plaques 
+in the brain, which subsequently leads to structural and functional 
+changes10. Amyloid-β plaques induce the formation of neurofibril -
+lary tangles, which are constructed of the protein tau and manifest as 
+Received: 27 August 2023
+Accepted: 8 March 2024
+Published online: 3 May 2024
+ Check for updates
+1OPTIMAL Research Lab, Department of Mathematics, Indian Institute of Technology Indore, Simrol, India. 2Biomedical Imaging Lab, National Institute of 
+Technology Silchar, Assam, India. 3Department of Human Anatomy and Cell Science, Rady Faculty of Health Sciences, Max Rady College of Medicine, 
+University of Manitoba, Winnipeg, Manitoba, Canada. 4TECNALIA, Basque Research and Technology Alliance (BRTA), Derio, Spain. 5University of the 
+Basque Country (UPV/EHU), Bilbao, Spain. 6KINDI Center for Computing Research, College of Engineering, Qatar University, Doha, Qatar. 7Human-centric 
+AI (HAI) Centre, Australia Artificial Intelligence Institute, University of Technology Sydney, Sydney, Australia. 8These authors contributed equally: T. Goel, 
+R. Sharma, A. K. Malik.  e-mail: mtanveer@iiti.ac.in
+<<PAGE 2>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667 656
+Review article https:/ /doi.org/10.1038/s44220-024-00237-x
+Ensemble learning is widely used in several fields, including cancer 
+classification17,18, sequence analysis19,20, proteomics data analysis21 and 
+RNA structure prediction22. The intersection of ensemble learning with 
+deep neural networks (DNNs) is known as ensemble deep learning (EDL). 
+Ensemble learning approaches help to address several key challenges of 
+DL, such as model selection problems (that is, what is the best model for 
+a certain classification problem), vast amounts of data or lack of appro-
+priate data (often encountered in AD with medical image data), overly 
+complex decision boundaries, the availability of data acquired from 
+many different sources that may give complementary information, the 
+class imbalance problem and noisy data issues23. Dietterich has identi-
+fied three main reasons for using ensemble learning: the first being 
+statistical, the second computational and the third representational15. 
+Moreover, EDL models combine the strengths of DL and ensemble 
+learning to yield a model with improved generalization performance.
+Researchers are increasingly interested in EDL frameworks 
+because of their ability to combine a wide variety of models and sev -
+eral feature representation methods24. Traditional ML approaches and 
+DL methods for AD detection have been extensively investigated and 
+reviewed25; nevertheless, exploring an EDL architecture/framework for 
+the specific objective of AD detection remains relatively unexplored. In 
+this Review we explore the foundations and latest developments in EDL, 
+organizing the contributions reported so far in this area into coherent 
+categories. The ultimate goal of this categorization is to establish a ref-
+erential guide to encourage research efforts in the rapidly growing field 
+of EDL for AD. T o this end, we provide a solid rationale for using EDL for 
+AD detection and subsequently examine existing EDL applications in 
+this domain. Finally, we delve into the primary hurdles encountered 
+in this area and propose potential research directions (emphasizing 
+explainability, causality and uncertainty estimation) that can inspire 
+researchers to pursue further research and development endeavors 
+to enhance AD diagnosis in clinical practice.
+Fundamentals of EDL
+The ML community has paid a substantial amount of attention to 
+ensemble learning, which combines the outputs of several ML base 
+models to improve their generalization performance26. Classical ensem-
+ble learning builds on combining conventional ML models27. Despite its 
+reported successes, the main limitation of classical ensemble learning 
+is the nature of the conventional ML models used, as the performance 
+depends on handcrafted features that are often challenging to build 
+and insufficiently expressive26. DL aims to use hierarchical architec-
+tures to learn high-level abstractions from data. Research has shown 
+the superiority of DNNs over shallow architectures across a variety of 
+tasks28,29, and they have proven to be effective at identifying complex 
+structures in high-dimensional data and are thus successfully applied 
+to complex tasks in diverse domains29.
+The success of DL has given rise to a new era in EDL research. The 
+usual approach for developing an ensemble deep model is to use DNNs 
+in the classical ensemble learning framework, that is, replace conven-
+tional ML models with DL models30. A few fundamental challenges that 
+EDL addresses are small sample sizes, unequal class distributions, high 
+complexity, and noisy and heterogeneous data produced from multiple 
+domains. Deep models have high variance because they are very flexible, 
+and there is a possibility that they might face local loss minima problems 
+while being trained. T o address these issues, researchers have shown 
+that integrating the results of numerous DL models yields better gener-
+alization performance than a single DL model31. EDL methods are suit-
+able in practice, despite their increased complexity, for several reasons:
+•	 Improved robustness. The combination of multiple DL models 
+may capture a wider range of patterns and reduce model-specific 
+errors, leading to more reliable and robust predictions.
+•	 Straightforward measurement of uncertainty. By measuring 
+the level of disagreement between their base models, ensembles 
+twisted protein fibers. The tangles interfere with the internal structure 
+of nerve cells, impairing their communication and adversely affecting 
+their overall health. Accumulation of amyloid-β plaques and neurofi-
+brillary tangles disrupts the intricate network of connections between 
+neurons, and, over a longer period of time, this disruption of electrical 
+signals affects essential processes such as learning, memory and cogni-
+tive ability. Early AD detection is a great challenge, as it often progresses 
+slowly and its symptoms may be subtle in the early stages.
+In clinical settings, the early detection of AD is crucial, as it allows 
+for timely intervention and management of the disease, reducing 
+healthcare costs and potentially slowing its progression and improv-
+ing the quality of life of patients. A range of tests and assessments are 
+available to identify cognitive impairment and assess the likelihood 
+of developing AD, including neuropsychological tests, brain imaging 
+and genetic testing. In essence, healthcare professionals (for exam -
+ple, doctors and radiologists) use brain imaging scans to detect the 
+early signs of AD in individuals at risk of developing the condition and 
+identify structural and functional changes in the brain caused by AD. 
+Among the different brain imaging scans, positron emission tomogra-
+phy (PET) and magnetic resonance imaging (MRI) are the most widely 
+used modalities because of their high accuracy and ability to provide 
+comprehensive information about the brain’s structure and function-
+ing. PET scans are advantageous for evaluating the functional aspects 
+of the brain, such as glucose metabolism, and can give data about the 
+presence and distribution of amyloid-β plaques in the brain. Structural 
+MRI (sMRI) scans, on the other hand, can provide a detailed view of the 
+brain’s anatomy, which can be used to assess any structural changes 
+related to AD. Radiologists can use MRI scans to measure any reduc -
+tions in the size of certain brain regions, such as the hippocampus and 
+cerebral cortex, which are commonly affected in AD. These structural 
+changes can help to verify a diagnosis and track the development of the 
+disease over time. Unfortunately, the analysis of brain scans by health-
+care professionals such as doctors and radiologists is time-consuming 
+and imposes a substantial financial burden on healthcare systems. T o 
+overcome these issues, a plethora of studies have suggested using 
+artificial intelligence (AI) tools, particularly machine learning (ML) 
+models, to tackle data-based AD diagnosis11. Several ML models12 (such 
+as random forest, support vector machines (SVMs) and naive Bayes) 
+have been used in the detection and diagnosis of AD in its early stages. 
+However, these models have limitations, such as their requirement for 
+the development of good predictors/features for modeling tasks or an 
+appropriate tuning process for the model parameters 13. Deep learn-
+ing (DL) architectures can extract highly abstract and representative 
+features from raw data, resulting in a better generalization capability. 
+Several researchers have attempted to diagnose AD using slice-based 
+and voxel-based DL models. However, DL architectures often require 
+large quantities of high-quality training data to achieve good generali-
+zation capabilities, especially when dealing with complex problems like 
+AD staging. Owing to the difficulties with data acquisition and quality 
+annotation in the medical field, the limited availability of data is often 
+considered a major hindrance to AD classification using these highly 
+parametric models14.
+In scenarios with low data availability, ensemble learning is often 
+considered as it has several benefits derived from combining the pre-
+dictions of multiple models15. In the attempt to successfully capture 
+complex patterns in data while also avoiding too detailed and noisy 
+features, single models typically fail to find the perfect balance. This 
+can lead to poor generalization when applied to unseen data. While 
+building effective ensemble learning models, a major focus of ML 
+researchers has been to mitigate the aforementioned challenges of 
+single models. Ensemble methods combine the predictions of multiple 
+individual models (known as ‘base models’ or ‘base learners’), each 
+trained on a different subset or perspective of the data16. By doing so, 
+they harness the collective wisdom of these models, effectively reduc-
+ing the risk of overfitting.
+<<PAGE 3>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667
+ 657
+Review article https://doi.org/10.1038/s44220-024-00237-x
+provide an estimation of the uncertainty associated with their pre-
+dictions, which is critical in high-risk applications where decisions 
+are made based on the output of these models (as in AD diagnosis).
+•	 Effective management of class imbalance. By aggregating mul-
+tiple models, one can ensure that the minority class in severely 
+imbalanced datasets is well represented in the ensemble, leading 
+to improved generalization performance and lower class bias. 
+T echniques such as bagging can also assist in balancing class dis-
+tributions within the ensemble.
+•	 Easy incorporation of new information. T o incorporate new 
+knowledge, ensembles can be updated by retraining or adding 
+new models. This flexibility makes ensembles useful in dynamic 
+environments where data are subject to exogenous factors that 
+imprint variability on them.
+•	 Reduced variance. Ensembles reduce variance and provide reliable 
+outcomes, which is important in situations where DL models exhibit 
+high variance and produce unstable or inconsistent predictions.
+•	 Complex data patterns. Ensembles are effective at capturing 
+complex and nonlinear relationships in data.
+Moreover, diversity in DL models can be achieved in many ways, 
+for example with different network architectures and layer configura-
+tions, different weight initialization schemes, different activation func-
+tions, regularization techniques (dropout, weight regularization and 
+batch normalization), hyperparameter settings (learning rate, solvers 
+and mini-batch sizes), and randomization. Improving the robustness 
+and generalization performance of DNNs relies heavily on achieving 
+diversity in networks. This can be done by using a variety of techniques. 
+Often, a combination of these methods is used to maximize diversity 
+and successfully address complex and dynamic data patterns.
+In general, key ensemble strategies can be categorized into homo-
+geneous and heterogeneous ensemble approaches32. T o develop an 
+ensemble model, a pool of learners is strategically generated and aggre-
+gated. An ensemble model composed of base learners (trained over 
+different subsets of data) from the same family is known as a homogene-
+ous ensemble model (Fig. 1a). By contrast, a heterogeneous ensemble 
+model is composed of base learners (trained over the same data) from 
+different families (Fig. 1b). Diversity among the base learners of homo-
+geneous models can be induced using techniques such as bootstrapping 
+the samples or sampling the feature space so that each base learner 
+can be trained over different training sets. Heterogeneous ensemble 
+models, on the other hand, possess intrinsic diversity due to the base 
+learners belonging to different families. A homogeneous approach 
+might be subject to the same algorithmic biases and constraints. This 
+may restrict the capacity to capture a wide range of patterns within a 
+dataset. Therefore, when it is unclear which model is most appropriate 
+for a given scenario, heterogeneous ensembles are often very helpful. By 
+contrast, heterogeneous ensembles pose greater implementation and 
+fine-tuning challenges compared to homogeneous ensembles, which 
+offer faster development and deployment. Selecting between homo-
+geneous and heterogeneous ensembles should consider the particular 
+problem and dataset at hand, as well as the available resources, base 
+learners and other constraints of the scenario under consideration. 
+In ref. 33, a series of classifiers are trained on the intermediate feature 
+representation in vertical voting. The horizontal voting network is 
+trained on a selectively stable epoch range, and the predictions of the 
+top-level feature representation of the selected epochs are assembled. 
+T emporal ensembles34 use a different augmentation of input features, 
+regularization and training epochs to generate the ensembles, whereas 
+ensembles for image classification 35 and disease prediction 36 train 
+multiple networks. Training multiple DL architectures in an ensemble 
+requires optimizing millions or billions of parameters, leading to high 
+computational complexity, which may not be feasible in practice.
+T o improve the feasibility of deep ensemble models, a heterogene-
+ous ensemble, wherein traditional models are used in tandem with DL 
+architectures, enjoys the benefits of lower complexity. Heterogeneous 
+deep network fusion37 uses different data, model and decision fusion 
+perspectives to generate an ensemble. T o reduce the computational 
+MRI PET Others Multimodal
+Base model
+M
+a
+Datasets
+Deep feature learners
+Base model
+M
+Base model
+M
+… Base model
+M
+Decision models
+Base 
+classifier C
+Base 
+classifier C
+Base 
+classifier C
+…
+…
+Base 
+classifier C
+b
+Ensemble output
+Fusion strategy
+Majority
+voting StackingAveraging Others
+Bootstrapping Boosting Feature sampling Randomization …
+Diversification
+mechanism
+MRI PET Others Multimodal
+Base model
+M1
+Datasets
+Deep feature learners
+Base model
+M2
+Base model
+M3
+… Base modelMn
+Decision models
+Base 
+classifier C1
+Base 
+classifier C2
+Base 
+classifier C3
+…
+…
+Base 
+classifier Cn
+Ensemble output
+Fusion strategy
+Majority
+voting StackingAveraging Others
+Fig. 1 | Ensemble deep learning strategies. a,b, Schematic diagrams 
+illustrating the different approaches by which deep learning ensembles can be 
+constructed. a, In homogeneous ensembles, the ensemble must incorporate a 
+diversification mechanism for the homogeneous learners to model differently 
+the input dataset(s). b, By contrast, heterogeneous ensembles do not need this 
+diversification mechanism, since the base models and/or the base classifiers are 
+different from each other.
+<<PAGE 4>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667 658
+Review article https:/ /doi.org/10.1038/s44220-024-00237-x
+cost, implicit ensemble models have also been developed in which a 
+single model is trained to achieve a performance similar to that of mul-
+tiple models. Here, random deactivation of the neurons and layers is 
+performed while training the network. DropOut38 randomly deactivates 
+the neurons, DropConnect39 randomly drops the connection links, and 
+Stochastic Depth40 randomly drops the residual blocks for generating 
+the implicit ensemble predictions. SwapOut 41 generalizes DropOut 
+and Stochastic Depth. Other implicit ensemble approaches include 
+knowledge distillation42 and Gradual (regularized) DropIn43. Usually, 
+such strategies are significantly more computationally affordable than 
+training several DL models.
+The idea of stacking44 is to learn multiple models and combine their 
+outputs by training a meta-model. Unlike homogeneous approaches 
+(for example, bagging and boosting), which directly aggregate the out-
+puts of several base models to achieve the final prediction, stacking is a 
+special kind of ensemble learning strategy that combines several base 
+learners (level-0 models) via training of a meta-model (level-1 model). 
+In addition, stacking applies several base algorithms to the same data to 
+generate models with unique perspectives on the input data. The meta-
+model can encompass any ML method, with the objective of acquiring 
+knowledge on the most effective way to amalgamate the outputs gener-
+ated by the underlying models. As a result, stacking ensembles can be 
+homogeneous or heterogeneous, depending on whether the level-0 
+and level-1 models are from the same or different families.
+AD applications of EDL
+The categorization of and insights into AD-based EDL methods 
+implemented by various research articles are discussed and shown 
+in Table 1. The categorization is made based on the data accessing 
+approach for each model, that is, slice-based or voxel-based. Slice-
+based approaches deal with models that have an input data approach 
+that is a two-dimensional (2D) slice instead of an entire 3D MRI scan. 
+Table 1 | Classification of the EDL-based approaches for AD detection reviewed in this study
+Ensemble type/input approach DL architectures Modalities used
+Single modality Multi 
+modalityMRI Others
+Homogeneous/slice-based
+VGG-19 50 – –
+CNN-based 13 – 52
+CNN + RVFL – – 53
+PartialNet 48,49 – –
+VGG-16 46 – –
+Vision transformer – – 55
+AlexNet-based – 51 –
+ResNet-50 47 – 54
+Homogeneous/voxel-based
+3D CNN-based 14,71,72 – –
+3D DenseNet 73,74 – –
+Autoencoder-based CNN 12 78 –
+3D ResNet-10 75 – –
+Deep NN – – 79
+Dilated CNN – – 80
+CNN + LSTM – – 81
+edRVFL 76,77 – –
+Heterogeneous/slice-based
+VGG-16 + AlexNet + GoogleNet 57 – –
+ResNet-50 + NasNet + MobileNet 58 – –
+VGG-16 + GAN + ResNet-50 59 – –
+VGG-19 + Inception-
+ResNetv2 + ResNet152v2 + EfficientNetB5 + EfficientNetB6
+60 – –
+CNN + MLP – – 67
+DenseNet-121 + DenseNet-161 + DenseNet-169 61 – –
+DenseNet-201 + ResNet-50 62 – –
+MobileNet + LSTM 63 – –
+DNN + SVM + Softmax 64 – –
+AlexNet + Inception-v3 + ResNet-18 – – 68
+AlexNet + Inception-v2 – 65 –
+AlexNet + LDA + SVM – 66 –
+Heterogeneous (stacking)/slice-based
+VGG-16 – – 69
+GoogleNet + ResNet-50 + DenseNet – – 70
+Heterogeneous (stacking)/voxel-based
+3D CNN-based – 82 –
+DBN – – 83
+<<PAGE 5>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667
+ 659
+Review article https://doi.org/10.1038/s44220-024-00237-x
+Voxel-based approaches consist of models in which the entire 3D neu-
+roimage is adopted directly in the models or where features are instead 
+extracted from 3D scans. In delineating the data formats pertinent to 
+the 3D voxel-based methodology versus the 2D slice-based approach, it 
+is noteworthy that the former predominantly access neuroscans in the 
+Neuroimaging Informatics T echnology Initiative (NIfTI) format as well 
+as in the Digital Imaging and Communications in Medicine (DICOM) 
+format, whereas the latter relies on the extraction of slices from NIfTI 
+scans, which are typically rendered in standard picture formats. Con-
+tinuing the trajectory of feature extraction, in the realm of 3D-data 
+feature learning, DL models use 3D convolutional architectures, incor-
+porating specialized layers for this purpose. Conversely, in 2D slice data, 
+deep learners rely on models underpinned by 2D convolutional layers. 
+These models may include pretrained models like AlexNet, ResNet and 
+similar exemplars. Figure 2 visualizes the feature learning processes 
+of the slice-based and voxel-based approaches.
+The slice-based approach primarily focuses on the analysis of 
+individual image slices, potentially providing a more granular assess-
+ment of regional variations within the brain. This approach may be 
+particularly useful in scenarios in which localized abnormalities hold 
+clinical importance. By contrast, voxel-based approaches consider 
+information at a finer spatial resolution, capturing nuances within each 
+voxel. This method enables a comprehensive examination of the entire 
+brain volume, potentially revealing global patterns and relationships 
+that may not be as readily apparent in a slice-based analysis. The choice 
+between slice-based and voxel-based EDL approaches depends on sev-
+eral crucial factors. First, it is contingent on the availability and nature 
+of the neuroimaging data. A voxel-based approach may be preferable if 
+the dataset primarily comprises volumetric scans. Second, computa-
+tional resources have an important role. Voxel-based analyses require 
+higher computational effort due to the increased data scales, whereas 
+slice-based approaches are in general more computationally efficient. 
+Finally, the selection should align with the research objectives. A slice-
+based analysis offers detailed insights into specific brain regions, 
+whereas a voxel-based approach provides a comprehensive view of 
+the entire brain volume. Considering these factors, we aim to make 
+an informed choice that best aligns with the unique characteristics 
+and goals of the study, ultimately advancing the understanding of 
+AD. The main drawback of using slice-based DLs on 3D MRI scans is 
+that they are unable to recognize the dependencies between voxels 
+in MRI volumes. When 3D MRI scans are transformed into 2D image 
+slices, there is a loss of data, particularly regarding features related to 
+the sizes and shapes of brain regions, which may cause a reduction in 
+detail, potentially causing confusion about the image 45. By contrast, 
+the complexity of 3D DLs (voxel-based approaches) makes them dif-
+ficult to train, as they require a large number of parameters, leading to 
+a risk of overfitting45. This issue holds when constructing EDL models 
+for 3D MRI-scan data-based or slice-based DL-based models; never -
+theless, the increased robustness of EDL models may counteract the 
+aforementioned issue to an extent.
+Slice-based homogeneous EDL approach for AD detection
+Single modality. In the larger landscape of AD detection, innovative 
+methodologies continue to surface, each unveiling novel dimensions 
+for refined classification. By embracing diverse data modalities and 
+strategic ensemble approaches, the journey toward effective diag -
+nostic tools for AD making progress. As evidenced by Tanveer et al.46, 
+integrating VGG-16-based models within a heterogeneous framework 
+is paving the way for efficient AD detection. Their model’s emphasis on 
+transfer learning ameliorates the computational constraints without 
+compromising performance metrics. In pursuing improved diagnos-
+tic tools, Maji et al. 47 have investigated single-modality approaches, 
+unraveling avenues for enhanced classification using MRI data. 
+Their approach traverses different MRI planes, utilizing an ensemble  
+of plane-specific features for accurate classification. Meanwhile,  
+Pan et al. 13 have introduced a two-stage ensemble approach with a 
+homogeneous EDL framework. In their research, convolutional neural 
+network (CNN) algorithms are trained over different 2D MRI slices, 
+including sagittal, coronal and transverse orientations. This led to 
+the creation of three classifier ensembles, with optimal base models 
+chosen through validation. The subsequent integration of these ensem-
+bles through a majority voting mechanism yielded a robust ensemble 
+classifier. Another investigation, by Razzak et al. 48,49, capitalized on 
+the strengths of DenseNet and its variants to implement PartialNet. 
+3D T1W-MRI 
+retrieved from the 
+ADNI dataset
+2D slice extraction
+(JPG, PNG)
+Slice-based feature learning
+3D MRI
+(NIfTI, DICOM) 3D feature maps Feature array
+Feature array
+Voxel-based feature learning
+3D MRI
+(NIfTI, DICOM)
+…
+…
+…
+…
+…
+2D feature maps
+Fig. 2 | Feature learning approaches from 3D MRI scans. Two different 
+approaches prevail in the literature. On one hand, voxel-based feature learning 
+refers to the discretization of the 3D MRI data in tiny volumes (voxels), which are 
+the unit of information over which 3D feature maps are subsequently learned. 
+On the other hand, slice-based feature learning proceeds by extracting 2D slices 
+from 3D MRI data, followed by learning 2D features from such extracted slices.
+<<PAGE 6>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667 660
+Review article https:/ /doi.org/10.1038/s44220-024-00237-x
+This ensemble network, layered in a hierarchical pipeline, leverages 
+MRI inputs for AD detection. Integrating diverse depths and deep 
+supervision within PartialNet contributes to its potential advantages. 
+An inventive strategy has surfaced in the form of slice-wise ensembling, 
+as proposed by Wang et al.50; their methodology harnesses multiple 
+VGG-19-based models to yield preliminary predictions for distinct 
+slices. These predictions converge within an AlexNet-based model, 
+culminating in a refined final prediction. Although their performance 
+metrics show promise, that particular study’s scope was constrained 
+by the use of a limited dataset.
+In a distinct avenue, the exploration of AD detection has been 
+extended to PET imaging. Zheng et al. 51 have proposed an ensemble 
+technique using the AlexNet algorithm. By leveraging 62 anatomical 
+brain slices and automated anatomical labeling cortical parcellation, 
+they fine-tuned a pretrained AlexNet to capture pertinent features. 
+Converting DL and anatomical data provides a pathway to enhanced 
+AD detection via PET imaging.
+Multimodality. Venturing into the domain of AD detection, research-
+ers have embarked on a journey of innovation through multimodal 
+methodologies. The fusion of diverse data sources—genetic markers 
+and MRI and PET scans—has unveiled a promising path to achieving 
+enhanced classification accuracy. In pursuing a holistic understanding,  
+Zeng et al. 52 pioneered a distinctive MRI and single nucleotide poly -
+morphism (SNP)-based multimodal strategy. This approach delves into 
+the intricate landscape of genome biomarker prediction by combining 
+genetic insights with neuroimaging data. Similarly, in ref. 53, MRI and 
+18FDG PET scans are combined to harness the synergy of these modali-
+ties. That method, involving wavelet-transform-driven slice fusion, 
+culminates in feature learning and classification fusion via CNN and 
+random vector functional link (RVFL) classifiers. Although this has 
+potential, a challenge is apparent as a result of dataset constraints and 
+model complexity. Meanwhile, Zhang and Shi54 have pivoted toward 
+a modified ResNet-50 model, orchestrating feature harmonization 
+between MRI and PET scans. Their algorithm dynamically allocates 
+fusion ratios by introducing an attention model, navigating the intri-
+cate interplay between depth and feature space. This landscape, pro-
+pelled by interwoven data and forward-looking models, has great 
+potential. The march toward comprehensive AD detection has also 
+gained momentum through the use of genetic markers, neuroimag -
+ing data and cutting-edge architectures, and a leap into the frontier 
+of modern models has been made by Tang et al. 55. Their venture into 
+vision transformer ensembles marks a decisive move, unifying insights 
+drawn from MRI and PET datasets.
+Homogeneous ensemble techniques are trained using a single 
+type of base classifier, which may lead to a bias toward certain aspects 
+of a dataset56. T o ensure that the classification error converges to its 
+asymptotic value, a homogeneous ensemble uses a large number of 
+classifiers. As a result, classifiers generally require a large amount of 
+memory, and inference consumes substantial computing power for 
+every test case.
+Slice-based heterogeneous EDL approach for AD detection
+Single modality. In AD detection, a range of strategies use MRI data for 
+early diagnosis. Choi and Lee57 have presented an ensemble of AlexNet, 
+GoogleNet and VGG-16 models, using three-plane projections. Com-
+plexity emerges, yet computational concerns persist as a result of unde-
+fined slice selection and a probability-based classification approach. 
+Ji et al.58 adopted a three-model ensemble of ConvNet with ResNet, 
+NASNet and MobileNet. In their approach, each pretrained CNN-based 
+model receives 20 slices, and commendable accuracy for three-class 
+classification was achieved. However, challenges with slice selection 
+clarity arose. Kang et al.59 propose a multimodal ensemble with GAN, 
+VGG-16 and ResNet-50, but the non-consecutive 2D slices led to infor-
+mation loss, as only the coronal plane was used for ensemble learning.
+Leveraging transfer learning, Sadat et al.60 report the implemen-
+tation of five efficient CNN models—VGG-19, Inception-ResNetv2, 
+ResNet152v2, EfficientNetB5 and EfficientNetB6—alongside a custom 
+model. A weighted-average ensemble of all six classifiers enhanced 
+performance. Another work explores transfer learning through mul-
+tiple DenseNet variants 61, in which the majority of voting combines 
+insights from three MRI planes. Jabason et al.62 merged DenseNet-201 
+and ResNet-50 for each view, leveraging pretrained weights to achieve 
+commendable performance. Khanna 63 combined CNN, LSTM and 
+MobileNet for single-modal data, while, using tri-transfer learning, 
+Yang et al.64 fused SVM, softmax and DNN-based classifiers.
+Other than the T1-weighted MRI modality, some works incorporate 
+other data types, such as functional MRI (fMRI) and magnetoencepha-
+lography (MEG). Sethuraman et al.65 tackled fMRI data with customized 
+AlexNet and Inception-v2 ensembles. Traditional classifiers intersected 
+their decision-making, but there were classification challenges. Fol -
+lowing this trend, Giovannetti et al.66 merged MRI and MEG data, using 
+deep transfer modeling and ensemble classification with an AlexNet-
+based feature extractor. The model exhibits satisfactory performance, 
+although a major limitation arises from the utilization of a small dataset 
+for training and testing purposes.
+Multimodality. In the quest to improve AD detection, a range of strat-
+egies are converging in the exploration of multimodal approaches, 
+seamlessly merging different data sources to achieve improved accu-
+racy. Ying et al. 67 paved the way with a CNN–multilayer perceptron 
+ensemble model that integrates MRI and SNP information. The intrinsic 
+synergy of this multimodal approach augments the feature scale by 
+introducing complementary insights. However, there are challenges as 
+a result of the relatively constrained dataset used for training and test-
+ing. Ismail et al.68 introduced MultiAz-Net, an ensemble of three DNN 
+models that weave information from PET and MRI fused images. That 
+architecture’s threefold process—image fusion, feature extraction and 
+classification—implemented precisely. T o optimize the model layers, a 
+multi-objective grasshopper optimization algorithm was introduced. 
+This intricate landscape of multimodal methodologies has led to great 
+advances in efforts to enhance AD detection. Indeed, by harmonizing 
+the distinct data types, these endeavors are bringing us closer to more 
+accurate diagnostic tools for AD.
+Heterogeneous ensembles are able to harness the benefits of 
+their different base models to learn the distinctive characteristics of 
+the training data and provide greater generalization performance 
+than their homogeneous counterparts. However, the development of 
+a heterogeneous ensemble poses a number of challenges that must 
+be carefully addressed, including the selection of diverse and com -
+plementary base models, determination of an optimal set of weights 
+to combine the outputs of the base models, and the identification and 
+selection of an optimal subset of classifiers from the ensemble.
+Slice-based stacking EDL approach for AD detection
+Multimodality. The methodologies designed to harness the poten -
+tial of multimodal data provide a tapestry of strategies to enhance 
+accuracy. Yang et al.69 investigated the fusion of MRI and PET scans, 
+creating an ensemble by means of a VGG-16-based model. This inte -
+gration uses two distinct data sources—the Alzheimer’s Disease 
+Neuroimaging Initiative (ADNI) and the Japanese-ADNI. Despite 
+the promise of this approach, the constrained feature set is a chal -
+lenge. A direct comparison of performance has proved to be diffi -
+cult because of the substantial disparities in the models used and 
+the dataset characteristics. Despite this, it is worth noting that the 
+stated accuracy is relatively modest when contrasted with alterna -
+tive slice-based models, which have achieved superior levels of accu-
+racy. Fang et al.70, with a similar aim, opted for an ensemble route that 
+combined the pretrained networks GoogleNet, ResNet and DenseNet 
+across the MRI and PET domains. The integration of AdaBoost as the 
+<<PAGE 7>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667
+ 661
+Review article https://doi.org/10.1038/s44220-024-00237-x
+final prediction classifier offers potential, but introduces higher  
+computational demands.
+Voxel-based homogeneous EDL approach for AD detection
+Single modality. Within the realm of AD detection, using EDL algo -
+rithms for single-modality MRI analysis has unveiled a series of diverse 
+strategies to enhance diagnostic accuracy. Ahmed et al. 14 navigated 
+the intricacies of ensemble approaches by using CNNs for multiple 
+datasets—the Genetic and Rare Diseases (GARD) dataset for training 
+and ADNI for testing. With patch-based classification, the authors 
+extracted patches from various regions of interest (ROIs) within sMRI 
+data. Although commendable, this strategy’s full potential is yet to be 
+extended to whole-brain computation. With a view to understanding 
+progressive mental deterioration, the authors of ref. 71 introduced a 
+DL approach involving ensemble learning methods and DNNs. Using 
+CNNs with dual region inputs will culminate in understanding the 
+brain region correlations leading to AD. AdaBoost further enhanced 
+the saliency of region pairs towards AD correlation.
+Suk et al.72 have harnessed the power of deep ensemble learning of 
+sparse regression models, weaving multiple sparse regression models 
+trained with different regularization parameters into the framework. 
+The integration of CNN yields nonlinear weights, enhancing AD ver -
+sus cognitively healthy, MCI versus cognitively healthy, and progres-
+sive MCI versus stable MCI classifications. Wang et al.73 curated MRIs 
+through gradient drift and grad-warping, removing extraneous tissues 
+before alignment with a standard template. Through 3D DenseNet mod-
+els and probability-based fusion techniques, their ensemble approach 
+diagnoses AD and MCI, highlighting the potential of this fusion method. 
+Similarly, Ruiz et al. 74 have explored 3D densely connected neural 
+networks, ensembling them to predict early MCI, late MCI and AD. 
+Simplicity emerged as the key to success, achieved by training with 
+fewer parameters that amplify gradient and data flow. However, the 
+accuracy was relatively low when compared to the other single-modal 
+homogeneous approach, so there is still scope for improvement.
+The homogeneous ensemble model proposed in ref. 12 uses 11 
+autoencoders designed for various template-based preprocessed 
+images. Its limitations stem from the relatively small dataset and random 
+selection of MRI scans, suppressing the full potential of the ensemble 
+methodology. Exploring a novel direction, Chen and Xia75 introduced a 
+modified 3D pretrained network-based model, integrating deep feature 
+extraction and ensembling based on relevant brain regions. Although 
+innovative, the computational cost of this approach is higher. Malik 
+and Tanveer76 have pioneered an EDL model leveraging volume-based 
+analysis through T1-weighted MRI scans from the ADNI dataset. Deep 
+RVFL networks, coupled with a graph embedding technique, are used 
+for the feature learning and classification. This approach, however, 
+may find limitations in large multidimensional datasets. Ganaie and 
+Tanveer77 echoed this pursuit, presenting an ensemble deep RVFL 
+network coupled with the LUPI technique for feature classification.
+Beyond the intricacies of ensemble learning, Colbaugh et al. 78 
+embraced transfer learning via stacked autoencoders, refining predic-
+tions to optimize the use of target data. This approach’s effectiveness 
+in blood-borne microRNA-based AD diagnosis highlights its potential. 
+This foray into voxel-based methods introduces the potential for the 
+extraction of high-dimensional 3D information from brain scans. How-
+ever, this comes hand in hand with high computation loads, suggesting 
+challenges for handling local information intricacies within these scans.
+Multimodality. In an endeavor to improve AD diagnosis, multimodal 
+EDL approaches have been investigated. A cascade of strategies, inter-
+woven with DNNs, reflects the pursuit of improved diagnostic accuracy.
+Lu et al.79 embraced a multimodal ensembling approach, meticu-
+lously extracting patches from both MRI and PET scans. The model’s 
+training navigates the fusion of insights from both modalities through 
+multiscale feature extraction. An ensemble of six DNNs facilitates 
+classification training, ultimately channeling into an ensemble prob-
+ability-based classifier for decisive calculation. Despite its promise, 
+reconciling the classification probability output with the source MRI 
+and PET scans poses nonlinear transformation challenges.
+In a similar bid, Zhang et al.80 have presented a unique multimodal 
+cross-attention AD diagnostic (MCAD) paradigm. This model lev -
+erages sMRI, FDG-PET and cerebrospinal fluid (CSF) biomarkers to 
+enhance AD diagnosis. Modality interactions are effectively captured 
+by integrating cascaded dilated convolutions and CSF encoders, refin-
+ing the diagnostic process. Diversifying these strategies, El-Sappagh  
+et al.81 crafted an ensemble involving CNN and Bi-LSTM for multimodal 
+heterogeneous AD classification. Incorporating MRI and PET as inputs, 
+this approach makes us of joint learning through CNN and Bi-LSTM lay-
+ers. Although classification and regression are executed using reduced 
+features, the computational demands of the model are increased by 
+including the Bi-LSTM.
+Voxel-based stacking EDL approach for AD detection
+Single modality. Another heterogeneous model for voxel-based EDL is 
+proposed in ref. 82. The authors use two sparse autoencoders followed 
+by a deep belief network as a feature extractor. A probability-based 
+classifier is used as the final decision-making tool. The performance 
+of the EDL model was compared to six ensemble learning approaches. 
+The investigation indicates that the proposed approach excels in AD 
+classification accuracy.
+Multimodality. A collection of deep belief networks was constructed 
+and proposed by Ortiz et al. 83, with the ultimate forecast selected 
+using a voting mechanism. In that study, two DL architectures were 
+developed and evaluated, along with four distinct voting systems. Their 
+findings demonstrated the effectiveness of the proposed classifica -
+tion framework, which leverages unsupervised learning to compute 
+discriminative features.
+In various contexts demanding automated learning models, it 
+is customary to encounter data sourced from diverse origins, often 
+offering complementary insights. In the diagnosis of AD, a researcher 
+leverages inputs such as electroencephalogram (EEG) readings (captur-
+ing 1D time-series data) and neuroscans from MRI or PET scans (yielding 
+2D spatial data). Other considerations include the levels of specific 
+chemicals in CSF , as well as demographic factors such as age, gender 
+and educational attainment of the subject, which manifest as scalar 
+and categorical values. Attempting to amalgamate these disparate 
+features into a singular training set for a classifier proves unwieldy. 
+The solution to this often lies in using an EDL approach, where each 
+distinct modality undergoes independent training with dedicated 
+homogeneous or heterogeneous learners. Subsequently, verdicts 
+rendered by each learning model can be harmonized by utilizing any 
+of the combination methodologies discussed previously (namely bag-
+ging, boosting or stacking).
+Challenges and future research directions
+Although the field has reached a certain level of maturity, our critical 
+analysis has uncovered several research areas that still require fur-
+ther exploration and attention from the scientific community. In light 
+of these findings, we now present a comprehensive outline of these 
+challenges as well as potential research directions that offer prom-
+ising avenues for effectively addressing them. Figure 3  provides a  
+visual overview.
+Integration of medical knowledge-driven features with  
+data-driven features
+Incorporating medical knowledge-based features such as genetic, 
+environmental and behavioral variables into brain-driven features 
+extracted from neuroimaging data for the detection of AD is a cur -
+rent research focus. The aim is to develop more accurate detection 
+<<PAGE 8>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667 662
+Review article https:/ /doi.org/10.1038/s44220-024-00237-x
+frameworks to identify clinically homogeneous groups of people with 
+AD and to improve our understanding of the underlying disease pro-
+cesses84,85. ML has been used in a number of studies to blend medical 
+knowledge-based features, brain imaging, neuropsychological tests 
+and other biomarkers to predict the stages of AD86,87. The integration 
+of these two types of feature can enhance AD research and diagnosis 
+in several ways:
+•	 Improved diagnostic accuracy. Medical knowledge-driven fea-
+tures can provide a strong foundation for understanding AD’s 
+clinical manifestations and diagnostic criteria. By incorporating 
+data-driven features, such as neuroimaging biomarkers or genetic 
+risk factors, the accuracy of diagnostic models can be enhanced, 
+leading to more precise and early detection of the disease.
+•	 Enhanced risk prediction. Integrating medical knowledge-driven 
+features with data-driven features allows for the development 
+of comprehensive risk-prediction models. By considering both 
+established risk factors (for example, age and family history) and 
+emerging biomarkers identified through data analysis, clinicians 
+can better assess an individual’s risk of developing AD.
+•	 Mechanistic insights. AD is a complex disorder with multiple 
+underlying mechanisms. Integrating medical knowledge-driven 
+features with data-driven features can help uncover novel disease 
+mechanisms, identify potential therapeutic targets and guide the 
+development of new treatment approaches.
+•	 Longitudinal monitoring. Combining medical knowledge-driven 
+features with data-driven features enables the monitoring of dis-
+ease progression and treatment response over time. By integrating 
+clinical assessments, neuroimaging data and other biomarkers, 
+researchers and clinicians can track changes in patients’ cognitive 
+abilities, brain structure and biochemical profiles, providing valu-
+able insights into the effectiveness of interventions.
+T o realize the above integration, several research areas in ML and 
+AI should receive greater attention from the community, including 
+physics-informed neural networks, the exploitation of knowledge 
+graphs and semantic databases for ML, multimodal data fusion and, 
+in general, all learning mechanisms that allow the incorporation of 
+expert knowledge during data modeling. A current research focus 
+is incorporating medical knowledge-based features such as genetic, 
+environmental and behavioral variables into brain-driven features 
+extracted from neuroimaging data for the detection of AD. The aim is 
+to develop more accurate detection frameworks to identify clinically 
+homogeneous groups of people with AD and to improve our under -
+standing of the underlying disease processes. ML has been used in a 
+number of studies to blend medical knowledge-based features, brain 
+imaging, neuropsychological tests and other biomarkers to predict 
+the stages of AD.
+Multimodal data analysis
+This second challenge hinges on effectively incorporating new data 
+modalities into AD characterization, using multiple data sources for 
+this purpose. As the understanding of AD expands, it is becoming 
+increasingly crucial to integrate diverse data types beyond traditional 
+clinical assessments and neuroimaging. New data modalities, such as 
+neuroimaging biomarkers and omics data (genomics, proteomics and 
+metabolomics), offer valuable insights into disease progression and 
+the underlying mechanisms. Incorporating these data modalities via 
+EDL is relevant for AD characterization to complement feature analysis 
+and improve generalization. However, challenges remain around data 
+quality, computational cost, standardization and the need for robust 
+analytical frameworks to leverage the potential of these emerging 
+data sources.
+EDL techniques can be used to analyze these data modalities effec-
+tively. EDL combines the power of ensemble learning and DL, enabling 
+the study of diverse data modalities in AD research. The following 
+are some examples of emerging data modalities and how they can be 
+approached through the utilization of EDL:
+•	 Neuroimaging data. Different neuroimaging modalities, such as 
+MRI, PET and fMRI, offer detailed information about brain struc-
+ture, metabolism and functional connectivity. DL models that 
+use ensemble techniques are predominantly built on MRI data, 
+as these scans are more accessible than PET or fMRI scans. PET, 
+however, measures glucose metabolism to provide metabolic 
+information, and fMRI reveals alterations in brain activity that are 
+associated with the onset of early AD symptoms. Incorporating all 
+this information together will improve the accuracy of AD diag -
+nosis. EDL can be utilized to integrate structural, metabolic and 
+functional data by training multiple DL models to extract relevant 
+features from different imaging modalities. The ensemble of mod-
+els can capture complementary aspects of AD-related changes, 
+leading to improved disease characterization and prediction.
+•	 Omics data. Integrating multiple omics data modalities, such as 
+genomics, proteomics and metabolomics, provides a holistic AD 
+view. Genomic studies investigate the association between genetic 
+variations and gene expression patterns associated with AD risk 
+and progression. Proteomics is the comprehensive investigation 
+of protein structure, functionality and information transmission 
+within the cellular milieu of an organism. Metabolomics inves -
+tigates small chemicals that are produced during metabolism, 
+including amino acids, fatty acids and carbohydrates. Integrat -
+ing genomics, proteomics and metabolomics data using EDL will 
+help us to learn from each modality, collecting information that 
+performs better, and improving AD prediction.
+In the field of AD diagnosis, the practice of using 2D slice data 
+over 3D voxel data within EDL provides a spectrum of opportunities 
+Integration of medical
+knowledge-driven features
+with data-driven features
+Enhanced decision-making,
+contextual understanding,
+trustworthiness
+Multimodal data analysis
+Eﬀectively integrate data
+from multiple modalities
+Computational eﬀiciency
+Techniques to remove
+duplicate or less influential
+models
+Model explainability
+Insights into the features and
+patterns that the models are
+using to make their predictions
+Novel architectures
+and training strategies
+Explore novel architectures
+and training strategies
+specifically designed for
+Alzheimer's disease diagnosis
+Region of interest-based
+analysis
+Relevant region extraction,
+statistical feature calculations,
+and analysis
+Ensemble
+deep learning for
+Alzheimer’ s disease
+Detection,
+characterization
+and estimation
+Fig. 3 | Challenges and future directions of ensemble deep learning for AD 
+diagnosis. Visual representation of the six open issues and research directions 
+stemming therefrom identified in the crossroads between ensemble deep 
+learning and AD diagnosis, including issues related to the data modeling process 
+itself (for example, multimodality, training and computational efficiency), the 
+integration of expert knowledge and the explainability and trustworthiness of 
+these models.
+<<PAGE 9>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667
+ 663
+Review article https://doi.org/10.1038/s44220-024-00237-x
+and hurdles. On the positive side, 3D voxel data allow for the seamless 
+integration of contextual information and heighten sensitivity to subtle 
+structural changes. However, they also introduce a set of challenges, 
+including higher computational requirements, intricacies in data 
+preprocessing, and the need to effectively integrate data from a range 
+of imaging modalities. The path forward requires a focus on refined 
+fusion methodologies, leveraging transfer learning and pretraining, 
+and optimizing both hardware and software components. Successfully 
+navigating the intricacies of 3D voxel data, particularly in the context of 
+multimodality, is a pivotal avenue for forthcoming research in EDL for 
+AD. This endeavor holds promise for markedly improving the precision 
+and dependability of diagnostic models.
+The retina is an anatomical outgrowth of the brain with many of 
+the same characteristics, such as an embryologic origin, a compli -
+cated neurotransmitter pathophysiology, a precise neural cell layer, 
+blood vessels, microvasculature and microglia. Researchers have 
+investigated the visual changes in individuals with AD, such as altered 
+contrast sensitivity, aberrant color vision and visual-field defects, 
+among other prognostic factors. In the mouse model, researchers 
+have also found protein aggregation involving amyloid-β and tau 
+proteins in the retina. Structural changes have also been identified, 
+including decreased choroidal thickness, increased macular thickness 
+and volume, and a thicker retinal nerve fiber layer. The use of retinal 
+biomarkers in conjunction with neuroimaging modalities using EDL 
+for their fusion and modeling can aid in the early identification and 
+monitoring of AD.
+Leveraging EDL techniques allows researchers to effectively analyze 
+these new data modalities in AD characterization. The ensemble nature 
+of EDL enables the capture of complementary information, robustness 
+against noise, and improved generalization. However, it is crucial to note 
+that the application of EDL to AD characterization necessitates careful 
+model selection, hyperparameter tuning and validation to ensure reli-
+able results and the interpretability of ensemble predictions.
+Computational efficiency
+Training an ensemble of independent models with homogeneous or 
+heterogeneous techniques is a reasonably easy way to benefit from 
+parallel processing. However, although it is simple to parallelize, the 
+amount of computing required during training time is expensive if 
+the individual models are large deep architectures and the datasets 
+are huge. Therefore, applying computationally expensive complex 
+EDL models for the diagnosis of AD may not be feasible. Knowledge 
+distillation has become increasingly popular in this area to transfer 
+domain-specific knowledge and/or knowledge captured by complex 
+ML models to simpler models that are easier to understand and eventu-
+ally trust42,88. This is a ML technique used to transfer knowledge from a 
+complex or deep model to a simpler, computationally lighter and/or 
+more interpretable model. Therefore, to overcome the problems with 
+AD detection, a great opportunity lies in the design of appropriate EDL-
+based architectures. We refer to ensemble designs as ‘incremental’ , in 
+that new data can be learned efficiently and diversification between 
+the knowledge captured by the models in the ensemble should be con-
+trolled in an intelligent way to avoid constructing ensembles by ‘brute 
+force’ (that is, let bagging or sampling induce diversity at random, 
+without any control). This latter strategy makes sense when the learn-
+ers can learn quickly (for example, trees in a random forest model), 
+but with DNNs, the ensembling technique has to diversify knowledge 
+more intelligently89.
+Model explainability
+DL models have shown outstanding performance in various tasks90. 
+However, explaining their actions is difficult because of their hierarchi-
+cal nonlinearity and black-box behavior. Deep models are challenging 
+to interpret, which raises serious questions regarding their reliability in 
+crucial prediction tasks such as AD detection91. The mixing of numerous 
+deep models exacerbates this problem. T o increase model transpar-
+ency during both the design and evaluation processes, interpretability 
+and explainability methodologies should be adopted92. Therefore, it is 
+highly desirable to develop EDL frameworks that are easy to understand 
+and meet the requirements for a trustworthy actionability of their 
+outcomes in clinical practice93.
+In AD, it is important to analyze which parts of the brain are more 
+likely to be affected by the disease in addition to making a diagnosis. 
+Model interpretability is therefore crucial as we proceed from predic-
+tive to preventative aspects, increasing the utility and trust of the 
+clinical practitioner in the model. Furthermore, model interpretability 
+can accelerate manual annotation processes by easing the inspection 
+of visual predictors within medical data, concentrating annotation 
+efforts invested by medical experts on those instances characterized 
+by the highest uncertainty and less precise explanations. The interac-
+tion between diagnostic models relying on EDL and practitioners can 
+exploit the inherent capability of these models to aggregate the uncer-
+tainty and explanations of their compounding DL models.
+Novel architectures and training strategies
+Determining an optimal single or hybrid architecture is essential for 
+attaining the best performance in a given area and application94. DL has 
+made great progress in learning from enormous amounts of data. How-
+ever, DNNs exhibit poor generalization and inconsistent performance 
+over small datasets. The primary feature of ensemble approaches is 
+stability. A range of EDL techniques that specifically address the chal-
+lenges of small datasets by utilizing this crucial property have allowed 
+the use of DL with ensemble techniques in AD detection. With modern 
+ensemble techniques and a broad spectrum of DL models, there is 
+great potential to design novel architectures that are suited to coping 
+with issues associated with small datasets for AD detection. Learning 
+how to adjust the parameters in DNN architectures is a developing 
+field in computer science. Plenty of parameters in DNNs need to be 
+updated. An increase in the number of hidden nodes also increases 
+the likelihood that the algorithm will get stuck in the local optimum. 
+Novel training algorithms can extract features and reduce the loss 
+of information to overcome both the local optima and the curse of 
+dimensionality issues 95. Existing medical data are not completely 
+utilized by ML, mainly because they exist in data silos, and access to 
+the data is restricted owing to privacy issues. However, EDL will not 
+reach its full potential without access to enough data. Federated learn-
+ing96 can offer a solution to the high demands of EDL for AD disease 
+characterization and estimation, allowing several remote models in 
+different hospitals and medical centers to leverage each other’s mod-
+eled knowledge while guaranteeing the privacy of locally captured 
+medical data. Federated learning comprises different algorithms 
+to collect, distribute, aggregate and update locally learned models, 
+sharing information about the model’s parameters themselves while 
+keeping data localized and private, and avoiding sharing them during 
+the process.
+DNNs, which use gradient-based training procedures, possess 
+several additional difficulties: getting stuck in local minima, having 
+millions or billions of tunable parameters, and slow training conver-
+gence. T o address these issues, multiple approaches can be used, such 
+as randomization-based neural nets, forward–forward methods for 
+neural training, and deep ensemble decision trees, often known as 
+deep forest (gcForest)97, which pose new challenges in terms of their 
+architectural optimization, epistemic uncertainty and interpretabil-
+ity. As well as a lower training latency, pretrained features alongside 
+these alternative models can also offer reduced inductive biases when 
+compared to a neural network trained from scratch over a new data-
+set. Exploring the tradeoffs between the complexity, performance 
+and explainability of the different EDL flavors, including the more 
+interpretable ensembles of decision trees, is an uncharted avenue 
+for future research.
+<<PAGE 10>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667 664
+Review article https:/ /doi.org/10.1038/s44220-024-00237-x
+Region of interest-based analysis and association with 
+cognitive decline
+Over the past few years, EDL models have been extensively utilized to 
+distinguish between individuals with AD and individuals who are cogni-
+tively healthy. It is imperative to take into account any other medically 
+relevant aspects. One such area of focus is the prediction of conversion 
+from MCI to AD, differentiating between stable and progressive MCI. 
+Notably, the US Food and Drug Administration (FDA) has approved 
+aducanumab (sold under the brand name Aduhelm) as a treatment 
+for AD. Aducanumab can be given to individuals with mild dementia 
+or MCI. It reduces amyloid plaques in the brain. However, it is vital to 
+determine the fitness of aducanumab for individuals with MCI, as it 
+is particularly recommended for those at risk of dementia caused by 
+AD (termed progressive MCI). Thus, accurately identifying individuals 
+with MCI who are at risk of progressing to dementia through the use 
+of EDL models could prove to be of great value in clinical settings. In 
+addition, an encouraging research direction is to use EDL models to 
+detect people with significant memory concern98 in the early stages. 
+Recognizing the early signs of cognitive decline has a pivotal role in 
+early detection, predictive value, research cohort selection and inter-
+vention opportunities for AD.
+In addition to AD diagnosis, EDL models can also be used in other 
+aspects of AD research, such as the analysis of white-matter hyperin-
+tensities99. The presence and severity of white-matter hyperintensities 
+is associated with an increased risk of developing AD or experienc -
+ing cognitive decline. EDL models aim to improve the accuracy and 
+reliability of AD diagnosis by leveraging multiple DL architectures 
+and combining their predictions. The ROI-based approach allows 
+for a targeted investigation of specific brain regions implicated in 
+AD pathology. Despite their potential, there is still room for further 
+exploration and optimization of ensemble methods for ROI-based 
+analysis in AD diagnosis. Future research in this area can delve into 
+selecting relevant and the most affected brain regions. It can unveil 
+variations in the affected brain regions based on disease progression. 
+Therefore, future research efforts can be directed toward case studies 
+investigating the impact of different brain regions and shedding light 
+on the intricate relationship between brain atrophy and demographic 
+factors. For example, accumulation of amyloid-β plaques in the brain 
+has been hypothesized as an early damaging event in the pathogenesis 
+of AD. The deposition of plaques and neurofibrillary tangles mostly 
+occurs in specific brain regions, including the hippocampus, entorhi-
+nal cortex, amygdala and basal forebrain. These regions are known to 
+have an important role in memory, learning and emotional behavior. 
+ROI-based analysis can assist in the prediction of conversion from 
+MCI to AD, differentiating between stable and progressive MCI. ROIs 
+are identified in a voxel-based study by using brain atlases such as the 
+Harvard–Oxford atlas and the automated anatomical labeling atlas 
+using the FreeSurfer toolbox. In a slice-based study, 2D slices can be 
+extracted from a 3D volume image and segmented into white mat -
+ter, gray matter and CSF for region-based analysis. Using statistical 
+analysis, such as P values, the most significant ROIs can be detected for 
+AD staging. The most significant ROIs can be used for predicting the 
+transition from MCI to AD using EDL. In this effort, rather than using 
+multimodal information, experiments are performed on sMRI only, 
+but with more significant information.
+For AD diagnosis, the practice of using 2D slice data over 3D voxel 
+data within EDL comes with a spectrum of opportunities and hurdles. 
+On the positive side, 3D voxel data allow for the seamless integration 
+of contextual information and increase sensitivity to subtle structural 
+changes. Nonetheless, they also pose a set of challenges, including 
+increased computational requirements, intricacies in data preprocess-
+ing, and the need for effectively integrating data from various imaging 
+modalities. The path forward requires a focus on refined fusion meth-
+odologies such as cross-modal attention mechanisms or deep feature 
+fusion architectures, thereby effectively combining information from 
+multiple modalities, leveraging transfer learning and pretraining, and 
+optimizing both hardware and software components. Successfully 
+navigating the complexities of 3D voxel data, particularly in the con-
+text of multimodality, is a pivotal avenue for forthcoming research in 
+EDL for AD. This endeavor holds promise for markedly amplifying the 
+precision and dependability of diagnostic models.
+Concluding remarks
+AD is one of the mainsprings of fatality, particularly in developing 
+nations. As the precise prognosis of AD in clinics is complex, using 
+a computer-based diagnosis approach in conjunction with medical 
+specialists has been investigated to effectively identify AD. Among 
+the different modeling choices adopted for this purpose, ensemble DL 
+techniques have gained momentum in recent years for AD prediction 
+systems. Their superior generalization capabilities and the incorpora-
+tion of diverse data modalities enabled by their ensemble nature have 
+motivated the community to steer their attention toward this family 
+of models.
+This Review has elaborated on the confluence between AD and 
+EDL, explaining the fundamentals of this disease, its prodrome and 
+contemporary diagnostic standards and associated biomarkers such as 
+MRI, PET and fMRI. We have examined how these multiple neuroimag-
+ing modalities have been modeled via EDL to improve the prediction 
+of AD. In this context, pretrained convolutional DL ensembles have 
+mainly been explored in the literature and have achieved as yet unri-
+valed performances. We have shown that neuroimaging can be used 
+together with other parameters, such as neuropsych tests and genetic 
+data, and assembled together within a deep ensemble to achieve more 
+accurate modeling and meticulous assessment of the disease. This 
+flexibility to accommodate different modalities and other benefits 
+derived from their ensemble structure (for example, a straightforward 
+procedure for confidence estimation) are essential for practicing EDL 
+in practical medical settings.
+A payoff of EDL is the increased modeling complexity, espe -
+cially when modeling neuroimaging data. In this regard, slice-based 
+approaches are more economical than voxel-based approaches owing 
+to their potential to handle 2D neuroscans, with their low computa -
+tional power compared to 3D scans. On an overarching note, our critical 
+literature analysis suggests that an efficient multimodal longitudinal 
+method should be targeted as the ultimate goal for an AD prediction 
+system relying on EDL. Issues from data being siloed, their scarcity 
+or the presence of class imbalance can be effectively resolved by EDL 
+techniques, with a proper tradeoff between these benefits and the 
+increased computational power these models demand in practice.
+We hope that our Review has sparked interest in EDL techniques for 
+AD detection, setting a landmark to assess where we currently stand, 
+and suggesting fresh research directions along which to coherently 
+advance in years to come.
+References
+1. Huang, Y. et al. A machine learning approach to brain epigenetic 
+analysis reveals kinases associated with Alzheimer’s disease. Nat. 
+Commun. 12, 4472 (2021).
+2. DeTure, M. A. & Dickson, D. W. The neuropathological diagnosis of 
+Alzheimer’s disease. Mol. Neurodegener. 14, 1–18 (2019).
+3. Gaugler, J. et al. Alzheimer’s disease facts and figures. Alzheimers 
+Dementia 18, 700–789 (2022).
+4. Lee, G., Nho, K., Kang, B., Sohn, K.-A. & Kim, D. Predicting 
+Alzheimer’s disease progression using multi-modal deep learning 
+approach. Sci. Rep. 9, 1952 (2019).
+5. Seitz-Holland, J. et al. Major depression, physical health and 
+molecular senescence markers abnormalities. Nat. Mental Health 
+1, 200–209 (2023).
+6. Scheltens, P. Mild cognitive impairment—amyloid and beyond. 
+Nat. Rev. Neurol. 9, 493–495 (2013).
+<<PAGE 11>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667
+ 665
+Review article https://doi.org/10.1038/s44220-024-00237-x
+7. Lyketsos, C. G. et al. Prevalence of neuropsychiatric symptoms 
+in dementia and mild cognitive impairment: results from the 
+cardiovascular health study. JAMA 288, 1475–1483 (2002).
+8. Eikelboom, W. S. et al. Neuropsychiatric and cognitive symptoms 
+across the Alzheimer disease clinical spectrum: cross-sectional 
+and longitudinal associations. Neurology 97, e1276–e1287 (2021).
+9. Pinyopornpanish, K. et al. Impact of behavioral and psychological 
+symptoms of Alzheimer’s disease on caregiver outcomes. Sci. 
+Rep. 12, 14138 (2022).
+10. Yu, B., Shan, Y. & Ding, J. A literature review of MRI techniques 
+used to detect amyloid-beta plaques in Alzheimer’s disease 
+patients. Ann. Palliat. Med. 10, 10062–10074 (2021).
+11. Rathore, S., Habes, M., Iftikhar, M. A., Shacklett, A. & Davatzikos, 
+C. A review on neuroimaging-based classification studies and 
+associated feature extraction methods for Alzheimer’s disease 
+and its prodromal stages. NeuroImage 155, 530–548 (2017).
+12. Hedayati, R., Khedmati, M. & Taghipour-Gorjikolaie, M. Deep 
+feature extraction method based on ensemble of convolutional 
+auto encoders: application to Alzheimer’s disease diagnosis. 
+Biomed. Signal Process. Control 66, 102397 (2021).
+13. Pan, D. et al. Early detection of Alzheimer’s disease using 
+magnetic resonance imaging: a novel approach combining 
+convolutional neural networks and ensemble learning. Front. 
+Neurosci. 14, 259 (2020).
+14. Ahmed, S., Kim, B. C., Lee, K. H. & Jung, H. Y., Alzheimer’s Disease 
+Neuroimaging Initiative. Ensemble of ROI-based convolutional 
+neural network classifiers for staging the Alzheimer disease 
+spectrum from magnetic resonance imaging. PLoS ONE 15, 
+e0242712 (2020).
+15. Dietterich, T. G. Ensemble methods in machine learning. In Proc. 
+International Workshop on Multiple Classifier Systems, (eds Kittler, 
+J. & Roli, F.) Vol. 1857, 1–15 (Springer, 2000).
+16. Dong, X., Yu, Z., Cao, W., Shi, Y. & Ma, Q. A survey on ensemble 
+learning. Front. Comput. Sci. 14, 241–258 (2020).
+17. Grewal, J. et al. Application of a neural network whole 
+transcriptome-based pan-cancer method for diagnosis of primary 
+and metastatic cancers. JAMA Netw. Open 2, e192597 (2019).
+18. Karim, M. R., Rahman, A., Jares, J. B., Decker, S. & Beyan, O. A 
+snapshot neural ensemble method for cancer-type prediction 
+based on copy number variations. Neural Comput. Appl. 32, 
+15281–15299 (2020).
+19. Bartoszewicz, J. M., Seidel, A., Rentzsch, R. & Renard, B. Y. 
+DeePaC: predicting pathogenic potential of novel DNA with 
+reverse-complement neural networks. Bioinformatics 36,  
+81–89 (2020).
+20. Cao, Z., Pan, X., Yang, Y., Huang, Y. & Shen, H.-B. The lncLocator: 
+a subcellular localization predictor for long non-coding RNAs 
+based on a stacked ensemble classifier. Bioinformatics 34, 
+2185–2194 (2018).
+21. Zohora, F. T. et al. DeepIso: a deep learning model for peptide 
+feature detection from LC-MS map. Sci. Rep. 9, 17168 (2019).
+22. Singh, J., Hanson, J., Paliwal, K. & Zhou, Y. RNA secondary 
+structure prediction using an ensemble of two-dimensional  
+deep neural networks and transfer learning. Nat. Commun. 10, 
+5407 (2019).
+23. Polikar, R. in Ensemble Machine Learning: Methods Applications 
+1–34 (Springer, 2012).
+24. Cao, Y., Geddes, T. A., Yang, J. Y. H. & Yang, P. Ensemble deep 
+learning in bioinformatics. Nat. Mach. Intell. 2, 500–508 (2020).
+25. Ebrahimighahnavieh, M. A., Luo, S. & Chiong, R. Deep learning 
+to detect Alzheimer’s disease from neuroimaging: a systematic 
+literature review. Comput. Methods Programs Biomed. 187, 
+105242 (2020).
+26. Yang, Y., Lv, H. & Chen, N. A survey on ensemble learning under 
+the era of deep learning. Artif. Intell. Rev. 56, 5545–5589 (2023).
+27. Guo, C., Liu, M. & Lu, M. A dynamic ensemble learning algorithm 
+based on K-means for ICU mortality prediction. Appl. Soft 
+Comput. 103, 107166 (2021).
+28. Bengio, Y., Courville, A. & Vincent, P. Representation learning: 
+a review and new perspectives. IEEE Trans. Pattern Anal. Mach. 
+Intell. 35, 1798–1828 (2013).
+29. LeCun, Y., Bengio, Y. & Hinton, G. Deep learning. Nature 521, 
+436–444 (2015).
+30. Ganaie, M. A., Hu, M., Malik, A., Tanveer, M. & Suganthan, P. N. 
+Ensemble deep learning: a review. Eng. Appl. Artif. Intell. 115, 
+105151 (2022).
+31. Simonyan, K. & Zisserman, A. Very deep convolutional networks 
+for large-scale image recognition. Preprint at https://arxiv.org/
+abs/1409.1556 (2014).
+32. Matloob, F. et al. Software defect prediction using ensemble 
+learning: a systematic literature review. IEEE Access 9,  
+98754–98771 (2021).
+33. Xie, J., Xu, B. & Chuang, Z. Horizontal and vertical ensemble with 
+deep representation for classification. Preprint at https://arxiv.org/
+abs/1306.2759 (2013).
+34. Laine, S. & Aila, T. Temporal ensembling for semi-supervised 
+learning. International Conference on Learning Representations 
+(ICLR) 2017.
+35. Ciregan, D., Meier, U. & Schmidhuber, J. Multi-column deep neural 
+networks for image classification. In Proc. 2012 IEEE Conference on 
+Computer Vision and Pattern Recognition 3642–3649 (IEEE, 2012).
+36. Grassmann, F. et al. A deep learning algorithm for prediction 
+of age-related eye disease study severity scale for age-related 
+macular degeneration from color fundus photography. 
+Ophthalmology 125, 1410–1420 (2018).
+37. Tabik, S. et al. MNIST-NET10: a heterogeneous deep networks 
+fusion based on the degree of certainty to reach 0.1% error rate. 
+Ensembles overview and proposal. Inf. Fusion 62, 73–80 (2020).
+38. Srivastava, N. et al. Dropout: a simple way to prevent neural 
+networks from overfitting. J. Mach. Learn. Res. 15, 1929–1958 
+(2014).
+39. Wan, L., Zeiler, M., Zhang, S., Cun, Y. L. & Fergus, R. Regularization 
+of neural networks using DropConnect. In Proc. 30th International 
+Conference on Machine Learning Vol. 28-3 (eds Dasgupta, S. & 
+McAllester, D.) 1058–1066 (PMLR, 2013).
+40. Huang, G., Sun, Y., Liu, Z., Sedra, D. & Weinberger, K. Q. Deep 
+networks with stochastic depth. In Proc. European Conference on 
+Computer Vision 646–661 (Springer, 2016).
+41. Singh, S., Hoiem, D. & Forsyth, D. Swapout: Learning an ensemble 
+of deep architectures. In 30th Conf. Neural Information Processing 
+Systems (2016).
+42. Hinton, G., Vinyals, O. & Dean, J. Distilling the knowledge in a 
+neural network. Preprint at https://arxiv.org/abs/1503.02531 
+(2015).
+43. Smith, L. N., Hand, E. M. & Doster, T. Gradual dropin of layers 
+to train very deep neural networks. In Proc. IEEE Conference on 
+Computer Vision and Pattern Recognition 4763–4771 (IEEE, 2016).
+44. Wolpert, D. H. Stacked generalization. Neural Netw. 5, 241–259 
+(1992).
+45. Ebrahimi, A., Luo, S. & Chiong, R., Alzheimer’s Disease 
+Neuroimaging Initiative Deep sequence modelling for 
+Alzheimer’s disease detection using MRI. Comput. Biol. Med. 
+134, 104537 (2021).
+46. Tanveer, M. et al. Classification of Alzheimer’s disease using 
+ensemble of deep neural networks trained through transfer 
+learning. IEEE J. Biomed. Health Informatics 26, 1453–1463 (2022).
+47. Maji, K., Sharma, R., Verma, S. & Goel, T. RVFL classifier based 
+ensemble deep learning for early diagnosis of Alzheimer’s 
+Disease. In Proc. 29th Neural Information Processing Part III 
+616–626 (Springer, 2023).
+<<PAGE 12>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667 666
+Review article https:/ /doi.org/10.1038/s44220-024-00237-x
+48. Razzak, I. et al. Multiresolutional ensemble PartialNet for 
+Alzheimer detection using magnetic resonance imaging data.  
+Int. J. Intell. Syst. 37, 6613–6630 (2022).
+49. Razzak, I., Naz, S., Alinejad-Rokny, H., Nguyen, T. N. & Khalifa, F.  
+A cascaded mutliresolution ensemble deep learning framework 
+for large scale Alzheimer’s disease detection using brain MRIs. 
+Proc. IEEE/ACM Trans. Comput. Biol. Bioinformatics 1–9 (2022); 
+https://doi.org/10.1109/TCBB.2022.3219032
+50. Wang, R., Li, H., Lan, R., Luo, S. & Luo, X. Hierarchical ensemble 
+learning for Alzheimer’s disease classification. In Proc. 2018  
+7th International Conference on Digital Home (ICDH) 224–229  
+(IEEE, 2018).
+51. Zheng, C., Xia, Y., Chen, Y., Yin, X. & Zhang, Y. Early diagnosis of 
+Alzheimer’s disease by ensemble deep learning using FDG-PET. In 
+Proc. International Conference on Intelligent Science and Big Data 
+Engineering 614–622 (Springer, 2018).
+52. Zeng, A. et al. Discovery of genetic biomarkers for Alzheimer’s 
+disease using adaptive convolutional neural networks ensemble 
+and genome-wide association studies. Interdiscip. Sci. Comput. 
+Life Sci. 13, 787–800 (2021).
+53. Sharma, R. et al. Conv-ERVFL: convolutional neural network 
+based ensemble RVFL classifier for Alzheimer’s disease diagnosis. 
+IEEE J. Biomed. Health Informatics 27, 4995–5003 (2023).
+54. Zhang, T. & Shi, M. Multi-modal neuroimaging feature fusion 
+for diagnosis of Alzheimer’s disease. J. Neurosci. Methods 341, 
+108795 (2020).
+55. Tang, C. et al. CsAGP: detecting Alzheimer’s disease from 
+multimodal images via dual-transformer with cross-attention and 
+graph pooling. J. King Saud Univ. Inf. Sci. 101618 (2023).
+56. Haque, M. N., Noman, N., Berretta, R. & Moscato, P. 
+Heterogeneous ensemble combination search using genetic 
+algorithm for class imbalanced data classification. PLoS ONE 11, 
+e0146116 (2016).
+57. Choi, J. Y. & Lee, B. Combining of multiple deep networks 
+via ensemble generalization loss, based on MRI images, for 
+Alzheimer’s disease classification. IEEE Signal Process. Lett. 27, 
+206–210 (2020).
+58. Ji, H., Liu, Z., Yan, W. Q. & Klette, R. Early diagnosis of Alzheimer’s 
+disease using deep learning. In Proc. 2nd International Conference 
+on Control and Computer Vision 87–91 (ACM, 2019).
+59. Kang, W. et al. Multi-model and multi-slice ensemble learning 
+architecture based on 2D convolutional neural networks  
+for Alzheimer’s disease diagnosis. Comput. Biol. Med. 136,  
+104678 (2021).
+60. Sadat, S. U. et al. Alzheimer’s disease detection and classification 
+using transfer learning technique and ensemble on convolutional 
+neural networks. In Proc. 2021 IEEE International Conference on 
+Systems, Man and Cybernetics (SMC) 1478–1481 (IEEE, 2021).
+61. Islam, J. & Zhang, Y. An ensemble of deep convolutional neural 
+networks for Alzheimer’s disease detection and classification. 
+Preprint at https://arxiv.org/abs/1712.01675 (2017).
+62. Jabason, E., Ahmad, M. O. & Swamy, M. Classification of 
+Alzheimer’s disease from MRI data using an ensemble of hybrid 
+deep convolutional neural networks. In Proc. 2019 IEEE 62nd 
+International Midwest Symposium on Circuits and Systems 
+(MWSCAS) 481–484 (IEEE, 2019).
+63. Khanna, M. Multi-level classification of Alzheimer’s disease using 
+DCNN and ensemble deep learning techniques. Signal Image 
+Video Process. 17, 3603–3611 (2023).
+64. Yang, Y., Li, X., Wang, P., Xia, Y. & Ye, Q. Multi-source transfer 
+learning via ensemble approach for initial diagnosis of Alzheimer’s 
+disease. IEEE J. Transl. Eng. Health Med. 8, 1400310 (2020).
+65. Sethuraman, S. K. et al. Predicting Alzheimer’s disease using deep 
+neuro-functional networks with resting-state fMRI. Electronics 12, 
+1031 (2023).
+66. Giovannetti, A. et al. Deep-MEG: spatiotemporal cnn features and 
+multiband ensemble classification for predicting the early signs 
+of Alzheimer’s disease with magnetoencephalography. Neural 
+Comput. Appl. 33, 14651–14667 (2021).
+67. Ying, Q. et al. Multi-modal data analysis for Alzheimer’s disease 
+diagnosis: an ensemble model using imagery and genetic 
+features. In Proc. 2021 43rd Annual International Conference of 
+the IEEE Engineering in Medicine and Biology Society (EMBC) 
+3586–3591 (IEEE, 2021).
+68. Ismail, W. N., PP, F. R. & Ali, M. A. A meta-heuristic multi-objective 
+optimization method for Alzheimer’s disease detection based on 
+multi-modal data. Mathematics 11, 957 (2023).
+69. Yang, L. et al. Deep learning based multimodal progression 
+modeling for Alzheimer’s disease. Stat. Biopharm. Res 13,  
+337–343 (2021).
+70. Fang, X., Liu, Z. & Xu, M. Ensemble of deep convolutional neural 
+networks based multi-modality images for Alzheimer’s disease 
+diagnosis. IET Image Process. 14, 318–326 (2020).
+71. Ambastha, A. K., Leong, T.-Y. & Alzheimer’s Disease Neuroimaging 
+Initiative. A deep learning approach to neuroanatomical 
+characterisation of Alzheimer’s disease. In Proc. MEDINFO 2017: 
+Precision Healthcare through Informatics 1249–1249 (IOS Press, 
+2017).
+72. Suk, H.-I., Lee, S.-W. & Shen, D., Alzheimer’s Disease Neuroimaging 
+Initiative. Deep ensemble learning of sparse regression models 
+for brain disease diagnosis. Med. Image Anal. 37, 101–113 (2017).
+73. Wang, H. et al. Ensemble of 3D densely connected convolutional 
+network for diagnosis of mild cognitive impairment and 
+Alzheimer’s disease. Neurocomputing 333, 145–156 (2019).
+74. Ruiz, J., Mahmud, M., Modasshir, M., Kaiser, M. S. & Alzheimer’s 
+Disease Neuroimaging Initiative. 3D DenseNet ensemble in 
+4-way classification of Alzheimer’s disease. In Proc. International 
+Conference on Brain Informatics 85–96 (Springer, 2020).
+75. Chen, Y. & Xia, Y. Iterative sparse and deep learning for  
+accurate diagnosis of Alzheimer’s disease. Pattern Recognit. 116, 
+107944 (2021).
+76. Malik, A. & Tanveer, M. Graph embedded ensemble deep 
+randomized network for diagnosis of Alzheimer’s disease. 
+IEEE/ACM Trans. Comput. Biol. Bioinformatics https://doi.org/ 
+10.1109/TCBB.2022.3202707 (2022).
+77. Ganaie, M. A. & Tanveer, M. Ensemble deep random vector 
+functional link network using privileged information for 
+Alzheimer’s disease diagnosis. IEEE/ACM Trans. Comput. Biol. 
+Bioinformatics https://doi.org/10.1109/TCBB.2022.3170351 (2022).
+78. Colbaugh, R., Glass, K. & Gallegos, G. Ensemble transfer learning 
+for Alzheimer’s disease diagnosis. In Proc. 2017 39th Annual 
+International Conference of the IEEE Engineering in Medicine and 
+Biology Society (EMBC) 3102–3105 (IEEE, 2017).
+79. Lu, D., Popuri, K., Ding, G. W., Balachandar, R. & Beg, M. F. 
+Multimodal and multiscale deep neural networks for the early 
+diagnosis of Alzheimer’s disease using structural MR and FDG-PET 
+images. Sci. Rep. 8, 5697 (2018).
+80. Zhang, J. et al. Multi-modal cross-attention network for 
+Alzheimer’s disease diagnosis with multi-modality data.  
+Comput. Biol. Med. 162, 107050 (2023).
+81. El-Sappagh, S., Abuhmed, T., Islam, S. R. & Kwak, K. S. 
+Multimodal multitask deep learning model for Alzheimer’s 
+disease progression detection based on time series data. 
+Neurocomputing 412, 197–215 (2020).
+82. An, N., Ding, H., Yang, J., Au, R. & Ang, T. F. Deep ensemble 
+learning for Alzheimer’s disease classification. J. Biomed. 
+Informatics 105, 103411 (2020).
+83. Ortiz, A., Munilla, J., Gorriz, J. M. & Ramirez, J. Ensembles of deep 
+learning architectures for the early diagnosis of the Alzheimer’s 
+disease. Int. J. Neural Syst. 26, 1650025 (2016).
+<<PAGE 13>>
+Nature Mental Health | Volume 2 | June 2024 | 655–667
+ 667
+Review article https://doi.org/10.1038/s44220-024-00237-x
+84. Donini, M. et al. Combining heterogeneous data sources for 
+neuroimaging based diagnosis: re-weighting and selecting what 
+is important. Neuroimage 195, 215–231 (2019).
+85. Khanna, S. et al. Using multi-scale genetic, neuroimaging and 
+clinical data for predicting Alzheimer’s disease and reconstruction 
+of relevant biological mechanisms. Sci. Rep. 8, 11173 (2018).
+86. Qiu, S. et al. Multimodal deep learning for Alzheimer’s disease 
+dementia assessment. Nat. Commun. 13, 3404 (2022).
+87. Venugopalan, J., Tong, L., Hassanzadeh, H. R. & Wang, M. 
+D. Multimodal deep learning models for early detection of 
+Alzheimer’s disease stage. Sci. Rep. 11, 3254 (2021).
+88. Buciluǎ , C., Caruana, R. & Niculescu-Mizil, A. Model compression. 
+In Proc. 12th ACM SIGKDD International Conference on Knowledge 
+Discovery and Data Mining 535–541 (ACM, 2006).
+89. Cheng, W. X., Suganthan, P. N. & Katuwal, R. Time series 
+classification using diversified ensemble deep random vector 
+functional link and Resnet features. Appl. Soft Comput. 112, 
+107826 (2021).
+90. Bengio, Y., Lecun, Y. & Hinton, G. Deep learning for AI. Commun. 
+ACM 64, 58–65 (2021).
+91. Li, X. et al. Interpretable deep learning: Interpretation, 
+interpretability, trustworthiness and beyond. Knowl. Inf. Syst. 64, 
+3197–3234 (2022).
+92. Ali, S. et al. Explainable artificial intelligence (XAI): what we know 
+and what is left to attain trustworthy artificial intelligence. Inf. 
+Fusion 99, 101805 (2023).
+93. Díaz-Rodríguez, N. et al. Connecting the dots in trustworthy 
+artificial intelligence: from AI principles, ethics and key 
+requirements to responsible AI systems and regulation. Inf. Fusion 
+99, 101896 (2023).
+94. Kadmon, J. & Sompolinsky, H. Optimal architectures in a solvable 
+model of deep networks. In Proc. Advances in Neural Information 
+Processing Systems Vol. 29 (NIPS, 2016).
+95. Liu, W. et al. A survey of deep neural network architectures and 
+their applications. Neurocomputing 234, 11–26 (2017).
+96. Rieke, N. et al. The future of digital health with federated learning. 
+NPJ Digit. Med. 3, 119 (2020).
+97. Zhou, Z.-H. & Feng, J. Deep forest. Natl Sci. Rev. 6, 74–86 (2019).
+98. Rabin, L. A., Smart, C. M. & Amariglio, R. E. Subjective cognitive 
+decline in preclinical Alzheimer’s disease. Annu. Rev. Clin. 
+Psychol. 13, 369–396 (2017).
+99. Dadar, M. et al. Performance comparison of 10 different 
+classification techniques in segmenting white matter 
+hyperintensities in aging. NeuroImage 157, 233–249 (2017).
+Acknowledgements
+This study was funded by the National Supercomputing Mission 
+under DST and Miety, the Government of India under grant no. 
+DST/NSM/R&D_HPC_Appl/ 2021/03.29 and the Science and 
+Engineering Research Board (SERB), Government of India, under 
+the Ramanujan Fellowship Scheme, grant no. SB/S2/RJN-001/2016. 
+J.D.S. acknowledges funding support from the Spanish Centro 
+para el Desarrollo Tecnológico Industrial (CDTI) through the AI4ES 
+project, as well as from the Department of Education of the Basque 
+Government (consolidated research group MATHMODE, IT1456-
+22). C.T.L. acknowledges funding support from the Australian 
+Research Council (ARC, DP220100803), Australian National Health 
+and Medical Research Council (NHMRC) Ideas Grant APP2021183, 
+and the UTS Human-Centric AI Centre, sponsored by GrapheneX 
+(2023–2031). We also extend our sincere appreciation to M. A. 
+Ganaie, D. Pranjal and H. Kolukuluru for their help in the initial stages 
+of this work.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Correspondence and requests for materials should be addressed to 
+M. Tanveer.
+Peer review information Nature Mental Health thanks the 
+anonymous reviewer(s) for their contribution to the peer review  
+of this work.
+Reprints and permissions information is available at  
+www.nature.com/reprints.
+Publisher’s note Springer Nature remains neutral with  
+regard to jurisdictional claims in published maps and  
+institutional affiliations.
+Springer Nature or its licensor (e.g. a society or other partner)  
+holds exclusive rights to this article under a publishing  
+agreement with the author(s) or other rightsholder(s); author  
+self-archiving of the accepted manuscript version of this article is 
+solely governed by the terms of such publishing agreement and 
+applicable law.
+© Springer Nature America, Inc. 2024

@@ -1,0 +1,49 @@
+{
+ "roles": {
+  "Diagnose: representation": 13,
+  "Guide: SAE/concept": 18,
+  "Guide: attribution/saliency": 12,
+  "Guide: influence/data attribution": 6,
+  "Localize": 15,
+  "MU \u2192 XAI (unlearning as explanation)": 5,
+  "Mechanistic / integrated": 10,
+  "Monitor": 3,
+  "Stress-test: residual/recovery": 20,
+  "Verify / audit": 15
+ },
+ "models": {
+  "Other or unspecified": 28,
+  "Vision classifier": 11,
+  "Large language model": 49,
+  "Diffusion / text-to-image": 22,
+  "Multimodal LLM / VLM": 5,
+  "Graph neural network": 2
+ },
+ "n": 117,
+ "rules": [
+  [
+   "Multimodal LLM / VLM",
+   "multimodal|vision[- ]language|\\bmllm|\\bvlm|\\bclip\\b"
+  ],
+  [
+   "Diffusion / text-to-image",
+   "diffusion|text-to-image|image generation|generative model"
+  ],
+  [
+   "Large language model",
+   "language model|\\bllm|\\bgpt|llama|transformer-based language"
+  ],
+  [
+   "Graph neural network",
+   "graph neural|\\bgnn"
+  ],
+  [
+   "Vision classifier",
+   "image classif|\\bcnn|resnet|\\bvit\\b|vision transformer|cifar|imagenet|convolutional"
+  ],
+  [
+   "Other or unspecified",
+   "."
+  ]
+ ]
+}

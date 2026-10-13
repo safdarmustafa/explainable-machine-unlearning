@@ -1,0 +1,26 @@
+% Supplementary information for the Review. Compile separately.
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{caption}
+\DeclareCaptionLabelSeparator{pipe}{\ $\vert$\ }
+\captionsetup{labelfont=bf,labelsep=pipe,font=small,justification=raggedright,singlelinecheck=false}
+\captionsetup[figure]{name={Supplementary Fig.}}
+\begin{document}
+\section*{Supplementary information}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/supp_fig1.pdf}
+\caption{\textbf{Distribution of the 117 core studies that use explainability for machine unlearning.}
+a, Role in the unlearning lifecycle, assigned to each study during literature selection.
+b, Model type, assigned by keyword rules applied to titles and abstracts in the order shown
+(multimodal LLM or vision--language model; diffusion or text-to-image; large language model;
+graph neural network; vision classifier); studies matching none of the rules are listed as
+other or unspecified. Literature was collected from OpenAlex and arXiv on 13 October 2026.}
+\end{figure}
+
+\end{document}

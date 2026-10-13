@@ -1,0 +1,2222 @@
+<<PAGE 1>>
+Nature Mental Health
+nature mental health
+https://doi.org/10.1038/s44220-026-00632-6
+Review article
+Depression and anxiety characterization and 
+detection with multimodal deep learning
+ 
+Tianchi Lu    1,10, Ling Cho    1,10, Zhenyu Qiu1, Yiran Wang2, Wenjin Niu1, 
+Yat Wah Leung1, Yuchen Wang    1,3, He Zhang1, Wing Chung Chang4,5, 
+M. Tanveer    6, Zhaolei Zhang    7,8, LI Xiangtao    9  & Ka-Chun Wong    1 
+Depression and anxiety are among the most prevalent mental disorders, 
+necessitating accurate characterization for effective diagnosis and 
+treatment. Multimodal deep learning has emerged as an effective 
+approach to enhance diagnostic precision by integrating diverse data 
+sources, including electronic health records, physiological signals 
+and neuroimaging. This Review provides an overview of the recent 
+advancements in multimodal deep learning for depression and anxiety 
+estimation. Key neural network architectures—such as convolutional 
+neural networks for image analysis, recurrent and transformer models 
+for sequential and textual data, and graph neural networks for capturing 
+complex neuroimaging connectivity patterns—are examined. Challenges 
+in data fusion, feature extraction and model interpretability are discussed, 
+alongside strategies to improve generalizability through transfer learning. 
+Future challenges and opportunities are discussed: large-scale datasets, 
+standardized evaluation protocols and interdisciplinary collaboration to 
+bridge the gap between multimodal deep learning and clinical relevance. 
+By summarizing current practices and identifying critical challenges, this 
+Review highlights the transformative potential of multimodal deep learning 
+in advancing the characterization and detection of depression and anxiety.
+Depression and anxiety disorders pose a public health challenge, con-
+tributing to substantial global disability and mortality. Epidemiological 
+estimates indicate that over 250 million people worldwide experience 
+depressive disorders, while anxiety disorders affect approximately 
+280 million individuals, leading to annual economic losses exceeding 
+US $900 billion due to healthcare costs, workplace absenteeism and 
+reduced productivity1,2. The COVID-19 pandemic has further exac-
+erbated this crisis, in which major depressive disorder and anxiety 
+disorder diagnoses were increased by approximately 20–25% within 
+a single year of 2020, disproportionately impacting adolescents 
+and marginalized populations in low-resource settings1. Despite its 
+growing burden, fewer than 30% of affected individuals in low- and 
+middle-income countries receive adequate treatment2,3, contributing 
+to a social issue gap that results in over 700,000 suicides annually1,2.
+Existing assessment tools, such as the Patient Health 
+Questionnaire-9 (PHQ-9) and Generalized Anxiety Disorder-7 (GAD-
+7) scales, are widely used in community surveys to screen for prob -
+able depression and anxiety or to identify individuals who require 
+Received: 21 March 2025
+Accepted: 10 March 2026
+Published online: xx xx xxxx
+ Check for updates
+1Department of Computer Science, City University of Hong Kong, Hong Kong, China. 2Department of Psychiatry, The Chinese University of Hong Kong, 
+Hong Kong, China. 3Center for Virology and Vaccine Research, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA, USA. 
+4Department of Psychiatry, School of Clinical Medicine, LKS Faculty of Medicine, University of Hong Kong, Hong Kong, China. 5State Key Laboratory 
+of Brain Cognitive Sciences, University of Hong Kong, Hong Kong, China. 6OPTIMAL Research Lab, Department of Mathematics, Indian Institute of 
+Technology Indore, Simrol, India. 7Department of Molecular Genetics, University of Toronto, Toronto, Ontario, Canada. 8Banting and Best Department 
+of Medical Research, University of Toronto, Toronto, Ontario, Canada. 9School of Artificial Intelligence, Jilin University, Jilin, China. 10These authors 
+contributed equally: Tianchi Lu, Ling Cho.  e-mail: lixt314@jlu.edu.cn; kc.w@cityu.edu.hk
+<<PAGE 2>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+learning to address the current challenges in depression and anxiety 
+research. Notably, as shown in Fig. 2b,c, it is apparent that data modali-
+ties play a critical role in detection performance. Multimodal deep 
+learning is particularly advantageous in this regard, as it can leverage 
+diverse data features to capture mechanistic insights with system-wide 
+patterns. Furthermore, the importance of data modalities is also evi-
+dent in Fig. 2d,e. Fig. 2d shows a visualization of the frequency of indi-
+vidual words, in which the terms such as ‘feature’ and ‘features’ appear 
+with high frequency, indicating a focus on data characteristics. Fig. 2e 
+shows an analysis of the frequencies of bigrams and trigrams, in which 
+specific multimodal features such as ‘social media’ and ‘audio video’ 
+also emerge with notable frequency, further underscoring the critical 
+role of diverse data modalities.
+The effort to integrate heterogeneous sources of information in 
+mental health research is strongly aligned with the Research Domain 
+Criteria (RDoC) framework, proposed by the National Institute of 
+Mental Health19–21. RDoC advocates for a dimensional and cross-cutting 
+approach to mental disorders, organizing research across multiple 
+levels of analysis—including genes, molecules, neural circuits, behavior 
+and self-reporting—rather than relying solely on traditional diagnostic 
+categories22,23. This framework provides a conceptual foundation for 
+multimodal data integration, encouraging the identification of mecha-
+nistic biomarkers that span biological and psychological domains24,25. 
+The dimensional perspective of RDoC complements multimodal deep 
+learning, supporting the development of next-generation models that 
+are grounded, transdiagnostic and capable of capturing the complexity 
+of depression and anxiety across multiple modalities.
+This Review investigates the recent advancements in multimodal 
+deep learning for the characterization and detection of depression 
+and anxiety, focusing on the integration of multimodal biomark -
+ers, addressing the challenges in clinical validation and proposing 
+strategies for effective implementation. As described in this Review, 
+depression has been more extensively studied than anxiety, reflecting 
+a broader research focus on understanding and modeling its com -
+plex behavioral and neurophysiological manifestations. We critically 
+evaluate persistent barriers such as cultural biases in behavioral data, 
+inconsistencies in the interpretation of neurophysiological signals, 
+and the lack of standardized frameworks for translating computational 
+predictions into clinical practices. The analysis emphasizes the role of 
+transfer learning in improving model generalizability across diverse 
+populations, particularly in low-resource settings in which cultural 
+symptom expression and biomarker profiles may diverge substan -
+tially from training datasets. Compared with previous reviews, our 
+work offers a comprehensive overview of multimodal deep learning 
+for depression and anxiety, with new comparative tables, a synthesis 
+of consistent brain findings, and a focused discussion on the latest 
+methodological and translational challenges. We identify several criti-
+cal priorities for advancing the field: the curation and open sharing of 
+large-scale, diverse and culturally representative multimodal datasets; 
+the development of robust evaluation protocols that address data 
+heterogeneity, bias and missing modalities; and the establishment of 
+ethical and privacy-preserving frameworks, such as federated learn-
+ing, for real-world deployment of predictive models. The ‘Discussion’ 
+further explores how multimodal deep learning can enable person -
+alized mental health care—through continuous risk stratification, 
+dynamic treatment adaptation and integration of explainable AI—while 
+underscoring the need for prospective validation studies to bridge the 
+gap between algorithmic performance and translational impact. By 
+synthesizing recent advances, benchmarking resources and outlining 
+further clinical evaluation 4,5. These self-reported measures are less 
+influenced by inter-rater variability or clinical judgement, as they are 
+directly completed by patients or participants. Structured clinical 
+interviews, such as the Mini-International Neuropsychiatric Inter -
+view (MINI), improve diagnostic accuracy but are labor-intensive, 
+time-consuming and require specialized training, making them unsuit-
+able for large-scale screening6. For research purposes, the Diagnostic 
+and Statistical Manual of Mental Disorders (DSM) is often referenced, 
+while the Structured Clinical Interview for DSM7 remains the preferred 
+method for diagnostic ascertainment, as it is a semi-structured inter-
+view administered by trained clinical staff. While clinician diagnoses 
+are often considered a reference standard in clinical settings, they can 
+be subject to inter-rater variability and are similarly constrained by the 
+need for important human resources.
+Advances in artificial intelligence (AI) have greatly improved the 
+characterization and detection of depression and anxiety by leveraging 
+diverse data sources that more accurately capture patient behaviors; 
+for instance, natural language processing models, such as Bidirectional 
+Encoder Representations from Transformers (BERT), analyze patterns 
+in patients’ written and verbal communication to infer their psycho -
+logical states8–10. Meanwhile, devices such as electroencephalography 
+(EEG) systems monitor brain activity to identify abnormal patterns 
+linked to depression and anxiety11. However, single-data-source (uni-
+modal) approaches often fail to capture the complexity of mental 
+disorders. For example, text-based models can misinterpret cultural 
+differences in communication as signs of mental disorders 12, while 
+physiological models struggle to separate anxiety-related brain activity 
+from typical stress responses. These challenges stem from a reliance 
+on isolated data modalities, rather than integrating insights from 
+interconnected brain, behavior and environment that collectively 
+shape mental health ultimately13.
+The recognized inadequacies of unimodal methodologies 
+have motivated a growing emphasis on multimodal deep learning 
+frameworks in contemporary research endeavors. For example, it 
+integrates physiological and imaging data (for example, EEG and func-
+tional magnetic resonance imaging (fMRI)) in neurology to better 
+understand complex biological systems 11,14. Multimodal deep learn -
+ing combines brain scans (MRI and fMRI), behavioral signals (speech 
+and text) and physiological measures (EEG and electrocardiogra -
+phy (ECG)), using algorithms to uncover the connections between 
+them. We summarize the key aspects of current multimodal deep 
+learning approaches in Fig. 1 , which outlines popular deep learning 
+models, potential feature strategies, evaluation metrics and clini -
+cal trials. Specifically, three-dimensional convolutional neural net -
+works (CNNs) 15 are often proposed for MRI scans to detect neural 
+changes linked to depression, such as cortical thinning in the anterior 
+cingulate cortex. Transformer-based models process speech pat -
+terns to identify negative thought processes, such as rumination. 
+Cross-modal attention mechanisms align data modalities, linking 
+brain abnormalities (for example, disrupted frontolimbic activity in 
+fMRI16) to behavioral symptoms—such as self-criticism in language or 
+reduced vocal expression. Multimodal approaches also differentiate 
+short-term emotional responses from chronic conditions by integrat-
+ing diffusion tensor imaging 17, improving the accuracy of long-term 
+disorder identification18.
+Figure 2 provides a statistical overview of deep learning 
+approaches in depression and anxiety detection, highlighting the 
+gradual increase in the proportion of multimodal approaches over 
+recent years. This trend reflects a growing interest in multimodal deep 
+Fig. 1 | Overview of multimodal deep learning approaches for depression 
+and anxiety detection. The key components of multimodal deep learning 
+frameworks for depression and anxiety detection include primary modalities 
+in diagnosis (for example, audio, text, video, computerized tomography (CT), 
+EEG and physiological signals; a); common embedding techniques (for example, 
+word, acoustic and visual embeddings; b); multimodal fusion strategies (early, 
+intermediate and late fusion; c); deep learning feature extractors (for example, 
+CNN, RNN, transformer and GNN; d); and randomized controlled trials to validate 
+deep learning performance in clinical settings (e). h, hidden state; t, time step;  
+x, model input; y, output time.
+<<PAGE 3>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+A
+...
+N×
+Transformer
+h0
+x1
+y1
+h1
+x2
+y2
+h2
+x3
+y3
+h3
+x4
+y4
+h4
+RNN
+GNN
+Pre-trained 
+video encoder
+Pre-trained 
+text encoder
+Vision
+input
+Text
+input
+Concat
+Q
+K
+V
+Self-
+attention
+GNN
+CNN
+Input 
+layer
+Convolutional
+layer
+Pooling
+Fully 
+connected
+Output
+c  Multimodal fusion
+Early fusion 
+(feature-level fusion)
+Intermediate fusion
+(hybrid approach)
+Late fusion 
+(decision-level fusion)
+a  Modalities
+d  Deep neural network architectures
+b  Unimodal embedding
+... ...
+Embedded vision 
+patches
+Embedded text 
+tokens
+Patch vector Text vector
+Embedded signal 
+e  Turing test for clinical trial
+Vision
+input
+Text
+input
+Audio
+input
+Signal
+input
+Deep learning
+classifications
+Clinical 
+diagnosis
+Signal vector
+...
+Audio vector
+Embedded audio
+...
+Electronic 
+health records
+(questionnaire)
+Behavioral data
+(text, video, audio)
+Neuroimaging
+(MRI, CT)
+Physiological 
+signals
+(sensor data)
+Random 
+assignment
+Human 
+judgement
+Controlled 
+group
+Treatment 
+group
+Discharge
+Follow-up
+Test set
+OutputOutputOutput
+Training set
+Normal
+Disorder
+Multi-head 
+attention
+Feed forward
+Add and norm
+Add and norm
+Transformer
+Multimodal
+feature fusion
+Transformer
+CNN
+RNN
+Transformer
+GNN
+CNN
+RNN
+Transformer
+GNN
+Feature fusion Decision fusion
+(averaging/
+weighted 
+voting)
+<<PAGE 4>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+actionable future directions, this Review provides a roadmap for lever-
+aging multimodal deep learning to advance the characterization and 
+detection of depression and anxiety, balancing the recent technological 
+innovation with ethical and translational considerations.
+Data modalities for depression and anxiety 
+characterization
+Characterizing depression and anxiety has increasingly relied on mul-
+timodal data due to the complex and multifaceted nature of mental 
+disorders. These disorders often affect various aspects of human behav-
+ior, including verbal, non-verbal and physiological signals, rendering 
+single-modality approaches insufficient for comprehensive detection 
+and diagnosis. Multimodal approaches provide an approach to inte-
+grate diverse information, capturing broad symptoms. For example, 
+text data can reveal linguistic markers such as negative sentiment or 
+cognitive distortions, which are strongly associated with depression 
+and anxiety26,27. Similarly, audio features such as tone, pitch and speech 
+rate can provide insights into emotional states28, while visual data, 
+such as facial expressions and body language, capture non-verbal 
+cues (for example, diminished emotional expressivity or agitation)29. 
+Each modality offers unique advantages, and their combination lev-
+erages complementary information to enhance characterization 
+and detection30.
+Visual modality
+Visual modalities include facial expressions, eye movements, body 
+posture and fMRI to assess emotional and psychological states. Facial 
+action coding systems detect depression-related expressions such as 
+reduced smile intensity and flat affect29. Deep learning models, particu-
+larly CNNs, extract features from images and videos, identifying subtle 
+cues of depression and anxiety. Time-series analyses of facial dynamics 
+and head movements also correlate with anxiety symptoms31. Beyond 
+behavioral cues, fMRI reveals altered functional connectivity in depres-
+sion, particularly in the prefrontal cortex and amygdala. Integrating 
+visual features with fMRI via CNNs and graph neural networks (GNNs) 
+further improves the characterization and detection32,33.
+Text modality
+T extual data, including written communication and speech transcrip-
+tions, reveal linguistic markers. Individuals with depression often 
+display negative sentiment, repetitive language and heightened 
+self-focus (for example, frequent use of ‘I’ or ‘me’)34. More recently, 
+transformer-based natural language processing models such as BERT 
+and GPT have enabled fine-grained analysis of indicators in text data-
+sets, such as forum posts and clinical notes35,36.
+Audio modality
+Audio-based modalities focus on speech characteristics such as pitch, 
+rhythm and pause patterns, which are often altered in individuals with 
+depression or anxiety. Depressed individuals typically exhibit mono-
+tonic pitch, slower speech and reduced energy37,38. Audio features such 
+as Mel-frequency cepstral coefficients (MFCCs) and spectral properties 
+have been widely used in machine learning models for classification39,40. 
+Deep learning approaches enhance classification accuracy by modeling 
+nonlinear acoustic patterns41,42.
+Signal modality
+Electrophysiological signals, including EEG and ECG, provide physi-
+ological biomarkers for mental-state assessment 43. EEG studies 
+reveal depression-related alterations in frontal alpha asymmetry and 
+gamma-band synchronization deficits44. ECG-based approaches lever-
+age heart rate variability features in which individuals with depression 
+exhibit a reduced low frequency/high frequency component ratio45. 
+Deep learning architectures can directly process raw biosignals: CNNs 
+capture spatial patterns in EEG spectral topography46 and transformer 
+networks model temporal dynamics in ECG sequences47. In addition, 
+structured signals from neuroimaging, such as functional connectivity 
+patterns in fMRI, can be transformed into graph representations for 
+graph-based learning models33,48.
+Fundamentals of multimodal deep learning
+This section explores the core concepts, methodologies and applica-
+tions of multimodal deep learning in depression and anxiety diagnosis.
+Overview of multimodal deep learning
+Multimodal deep learning integrates data from diverse modalities to 
+enhance model performance49. Single modality examines data from 
+only one domain, thus can potentially miss information in other modali-
+ties. Specialized neural networks are used to process each modality. At 
+the same time, fusion techniques (early, late and intermediate fusion) 
+and cross-modal learning (for example, attention mechanisms, shared 
+representations) were proposed to enhance the integration between 
+modalities, addressing the aforementioned issue50,51. This approach 
+is especially effective in depression and anxiety diagnosis, leverag-
+ing textual and neuroimaging data for system-wide understanding52.
+Advantages and limitations of different deep learning modules
+Multimodal deep learning leverages complementary information from 
+multiple modalities, enabling accuracy, automated feature extrac-
+tion and scalability. Each deep learning module has its own strengths 
+and limitations.
+• Transformers excel at capturing long-range dependencies in text 
+and audio embedding, enabling them to be highly effective for 
+sequential data processing. However, their high computational 
+cost remains a challenge53. Transformers are particularly suitable 
+for handling lengthy clinical transcripts, interviews or long-form 
+patient self-reports, and are increasingly adopted in audio and 
+even visual data scenarios in which modeling global context is 
+essential.
+• CNNs are well suited for processing images and videos to extract 
+spatial features efficiently, but they struggle with capturing tempo-
+ral dependencies54. CNNs are widely adopted for visual modalities 
+such as facial expression analysis, MRI and fMRI images, and are 
+also commonly applied to audio spectrograms in speech analysis.
+• Recurrent neural networks (RNNs), in particular long short-term 
+memory networks (LSTMs) and gated recurrent units (GRUs), 
+are effective in modeling sequential patterns but can suffer 
+from vanishing gradient issues, which limits their ability to learn 
+long-range dependencies55. RNNs are typically adopted for ana -
+lyzing time-series data, such as speech and physiopsychological 
+signals, as well as for relatively short text sequences.
+• GNNs are naturally formulated for modeling graph-structured 
+data, such as social interactions and neuroimaging, but require 
+fine-tuned architectures and careful design considerations 56. 
+These models substantially reduce the need for manual feature 
+engineering and scale well for big-data applications 57. GNNs are 
+especially advantageous for graph modalities such as fMRI or 
+EEG, for which data can be represented as connectivity graphs to 
+capture the correlations between brain regions.
+Fig. 2 | Overview of multimodal deep learning in depression and anxiety. a, The 
+number of articles published in peer-reviewed journals. MDL, multimodal deep 
+learning; DL, deep learning; D or A, depression or anxiety. b, A chord diagram 
+of topics and associated words generated through latent Dirichlet allocation. 
+OCD, obsessive–compulsive disorder; Dbs, deep brain stimulation; Fus, focused 
+ultrasound stimulation; Asd, autism spectrum disorder. c, A word cloud in which 
+term size reflects frequency. d,e, The most frequent terms (d) and the most 
+common phrases of length two to three (e).
+<<PAGE 5>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+Anxiety disorder
+Brain 
+imaging
+Brain and 
+mood
+Depression
+disorder
+Mental 
+health 
+data
+Accuracy
+Across
+Adverse
+Aim
+Analysis
+Anxiety
+Asd
+Brain
+Classification
+Clinical
+Data
+Dataset
+Dbs
+Deep
+Depression
+Detection
+Develop
+Disorder
+Disorders
+Energy
+Events
+Feature
+Features
+Fus
+Fusion
+Health
+Illness
+Imaging
+Information
+Learning
+Machine
+MDD
+Measures
+Mental
+Model
+Models
+Multimodal
+Network
+Neural
+Neuroimaging
+OCD
+Patients
+Risk
+Screening
+Severity
+Social
+Stimulation
+Users
+ Number of papers (log scale)
+105
+104
+103
+102
+101
+100
+2021 2022
+Year
+2023 2024
+Top-20 bigrams/trigramsTop-20 most common words
+N-grams
+Words
+Frequency
+0 20 40 60 80 100
+Deep learning
+Depression detection
+Depression
+Data
+Model
+Multimodal
+Learning
+Features
+Deep
+Detection
+Mental
+Models
+Accuracy
+Methods
+Brain
+Neural
+Analysis
+Dataset
+Result
+Network
+Health
+Feature
+Mental health
+Machine learning
+Neural network
+State art
+Social media
+Convolutional neural
+Multimodal data
+Learning models
+Feature extraction
+Learning model
+Multimodal
+Convolutional neural 
+networks
+Deep learning model
+Audio visual
+Emotion recognition
+Short term
+Depression anxiety
+Mental disorder
+1000 200
+Frequency
+300 400
+88,547
+MDL + D or A
+DL + D or A
+D or A
+88,326 82,392 78,729
+467 625 696 614
+31
+50 63 66
+a b
+e
+c
+d
+
+<<PAGE 6>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+In multimodal settings, these models are often combined to inte-
+grate diverse data types, such as fusing visual, textual and acoustic 
+features for comprehensive depression detection. Typically, CNNs are 
+applied to extract visual features, RNNs or transformers are adopted 
+for sequential text or audio, and GNNs handle graph-based connectiv-
+ity data, with dedicated fusion strategies to combine these modali -
+ties. However, challenges remain, including the need for large labeled 
+datasets and substantial computational resources 58. On the basis of 
+the characteristics of these foundational models, we have illustrated 
+an example in Fig. 3. Despite these limitations, multimodal deep learn-
+ing remains a promising advancement in personalized depression and 
+anxiety diagnosis59.
+Multimodal deep learning for depression and 
+anxiety detection
+This section summarizes the recent advances in multimodal deep learn-
+ing for depression and anxiety detection. We organize it into three 
+subsections: depression detection, anxiety detection and integrated 
+detection. Specific models, datasets and other relevant details are sum-
+marized in Table 1. In the ‘Evaluation’ column of Table 1, two primary 
+evaluation methods are highlighted: cross-validation (CV), which is 
+suitable for small datasets, and independent test (Ind. test), which 
+reflects performance on entirely unseen data. The same abbreviations 
+are also used in Tables 3 and 4. In addition, we also emphasize the impor-
+tance of behavioral data and neuroimaging data in advancing detection 
+and analysis. Furthermore, we summarize the distribution of models, 
+modalities and tasks in Supplementary Fig. 1, highlighting the trends 
+and focus areas in recent research efforts.
+Depression detection
+Depression detection involves multiple modalities; each contrib -
+utes unique insights. The following subsections discuss behavioral 
+data and neuroimaging data as the key components in advancing 
+detection methods.
+Behavioral data in depression detection.  Recent advancements in 
+depression detection have increasingly focused on leveraging behav-
+ioral data through multimodal deep learning approaches. The primary 
+modalities include video, audio and text, as they capture crucial behav-
+ioral cues such as facial expressions, speech patterns and linguistic 
+features. Key datasets such as DAIC-WOZ (Distress Analysis Interview 
+Corpus–Wizard of Oz)60, E-DAIC (Extended DAIC)61 and D-vlog (Depres-
+sion Video Log)62 have served as the benchmarks for training and evalu-
+ating models. We summarize these relevant datasets in Table 2 , and 
+provide a detailed comparison of model performance on commonly 
+used benchmark behavioral datasets in Table 3.
+Video-based approaches analyze facial expressions, head 
+movements and eye gazes to detect depression-related behavioral 
+patterns63,64. Audio-based methods focus on speech characteristics 
+such as prosody, pitch variation and vocal quality, which have been 
+found to correlate with depressive symptoms 65. T ext-based models 
+process linguistic content from spoken or written responses, captur-
+ing sentiment, syntactic patterns and semantic coherence, which can 
+indicate depressive states66,67. There are also human-in-the-loop studies 
+that integrate structured questionnaire responses, such as PHQ-8 and 
+PHQ-9 scores, to enhance predictive performance68.
+Multimodal fusion remains a central challenge, with various strate-
+gies explored to improve information integration across modalities. While 
+early approaches relied on concatenation-based or feature-level fusion65, 
+recent efforts incorporate attention mechanisms and hierarchical fusion 
+techniques to weight the relative importance of different modalities 
+dynamically68,69. Cross-attention mechanisms with intermediate fusion 
+have been particularly effective in capturing the interactions between 
+modalities, leading to improved performance in depression detection67.
+CCN
+GCN
+RNN
+fMRI data
+ROI signal
+Audio
+Text
+Fusion
+Fusion
+Fusion
+Patients
+Normal
+Patients
+Normal
+Aligned features and 
+classification layers (for example, MLP)
+Multi-head 
+attention
+Feed forward
+Add and norm
+Add and norm
+“I feel depressed 
+and anxious, 
+and I have intrusive 
+thoughts...”
+Transformer
+Time
+Amplitude
+Output
+C2t-1
+ht-1
+C2t
+ht
+Input
+C1t-1
+ht-1
+xt
+C1t
+ht
+Fig. 3 | An example of a multimodal deep learning framework for depression 
+and anxiety diagnosis. In this framework, CNNs are used to extract spatial 
+features from fMRI images, while GNNs capture features from region of interest 
+(ROI) signals derived from fMRI data. RNNs process audio data, such as speech, to 
+extract sequential features, and transformers extract features from text data. The 
+extracted features are then fused and aligned before being classified. C1t and C1t-
+1, cell state of layer 1 at time step t or t−1; C2t and C2t-1, cell state of layer 2 at time 
+step t or t−1; GCN, graph convolutional network; MLP, multi-layer perceptron; ht 
+and ht-1, hidden state at time step t or t−1; xt, input at time step t.
+<<PAGE 7>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+Table 1 | Multimodal deep learning for depression and anxiety detection in this Review
+Category Core model Data modality Dataset Sample mount Evaluation Reference
+Depression
+TCN + transformer + CLIP Visual + text Twitter and Reddit Twitter, 2,804; 
+Reddit, 3,763
+Ind. test Zafar et al.130
+Transformer + biLSTM + CNN Audio + visual DAIC-WOZ 189 CV Flores et al.128
+LSTM Audio + text + visual DAIC-WOZ 189 Ind. test Qureshi et al.144
+CNN + transformer Visual + pupil – 57 Ind. test Liu et al.145
+LSTM + GMM + RF Audio + visual + text Well-being – CV Ceccarelli and 
+Mahmoud146
+LSTM + CNN + cross-attention Audio + visual + text 
++ structured data
+– 671 CV Victor et al.68
+LSTM Audio + visual + text DAIC-WOZ 189 Ind. test Rohanian et al.95
+Transformer Text + traditional 
+feature
+Depression-Mixed 2,822 Ind. test Ilias et al.66
+Logistic regression, SVM, naive 
+Bayes, LSTM
+Audio + visual + text DAIC-WOZ 189 Ind. test Ansari et al.97
+LSTM Audio + visual DAIC-WOZ 189 Ind. test Afzal and Khodaei147
+LSTM + CNN + transformer Audio + visual + text DAIC-WOZ 189 CV Flores et al.148
+Multimodal hierarchical attention Text + visual – – – Li et al.69
+LSTM + attention Audio + visual + text DAIC-WOZ 189 CV Fang et al.65
+biLSTM + GNN Audio + visual + text DAIC-WOZ 189 Ind. test Xia et al.96
+GNN-enhanced transformer Audio + visual + text 
++ signal
+E-DAIC, Twitter 
+depression dataset, 
+MODMA, D-vlog
+– CV He et al.73
+Transformer Audio + visual D-vlog 961 Ind. test Tao et al.149
+Transformer Audio + visual signal 
++ visual
+E-DAIC 275 CV Li et al.150
+CNN + transformer Audio + visual – 49 CV Zhu et al.63
+CNN + temporal attention Text + audio E-DAIC 275 CV Zhang et al.151
+CNN + transformer Audio + visual E-DAIC and CD-III E-DAIC, 275; CD-III, 
+500
+CV Mohammad and 
+Mansoor152
+Transformer + biLSTM Audio + visual + text E-DAIC 275 CV Sadeghi et al.67
+RF + GMM + MLP Audio + visual E-DAIC 275 CV Zhang et al.153
+CNN + LSTM + attention Audio + visual D-vlog 961 CV Zhou et al.64
+CNN + Mamba Signal + audio D-vlog and LMVD D-vlog, 961; LMVD, 
+1,923
+CV Ye et al.154
+GNN + attention Signal + visual + 
+structured data
+MODMA 1,479 CV Xing et al.98
+GNN + attention + GRU Signal + visual SRPBS, 
+REST-meta-MDD, 
+OpenNeuro, Anding
+2,442 CV + Ind. test Liu et al.72
+CNN + transformer Signal + visual REST-meta-MDD 2,319 Ind. test Zheng et al.48
+CNN + GNN Visual + structured 
+data
+REST-meta-MDD 533 CV Wang et al.33
+GNN REST-meta-MDD 533 CV Liu and Gui32
+Anxiety
+TextCNN + CNN + GRU + Adaboost Audio + text + visual 
++ signal
+– 227 Ind. test Mo et al.78
+CNN + ML Text + visual – – Ind. test Shadid et al.79
+TextCNN + CNN Text + visual – 3,410 Ind. test Lai and Li80
+Depression 
+and anxiety
+Transformer + biLSTM + CNN Audio + text Extended DEPAC 4,209 CV Diep et al.85
+CNN-LSTM Visual + scale – 303 Ind. test Xie et al.87
+Transformer Text + audio MMPsy, DAIC-WOZ MMPsy, 12,024; 
+DAIC-WOZ, 189
+Ind. test Qin et al.88
+CNN Structured data + 
+visual
+UK Biobank 34,606 CV Ajith et al.89
+TCN, temporal convolutional network; GMM, Gaussian mixture model; RF, random forest; SVM, support vector machine; MLP, multi-layer perceptron; Mamba, selective state-space model; ML, 
+machine learning; CD-III, custom dataset for depression; SRPBS, Strategic Research Program for the Promotion of Brain Science.
+<<PAGE 8>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+Neuroimaging data in depression detection.  Depression detec -
+tion has increasingly benefited from neuroimaging, particularly  
+fMRI and EEG. While fMRI provides detailed brain imaging, wear -
+able EEG enables early screening. Datasets such as MODMA (Multi-  
+Modal Open Dataset for Mental Disorder Analysis) 70 (EEG +  
+behavioral data) support accessible assessments, whereas 
+REST-meta-MDD (resting-state fMRI meta-analysis of major 
+depressive disorder 71; the largest fMRI dataset for depression) aids 
+in precise diagnosis 32,33.
+Many studies involve GNNs with intermediate fusion to model 
+brain connectivity. Liu and Gui applied GNNs to fMRI and demographic 
+data for MDD diagnosis32, while Wang et al. combined CNN + GNN to 
+extract spatial and structural features 33. EEG–fMRI integration fur -
+ther improves classification. Zheng et al. used CNN + transformer, 
+Table 2 | Database development for depression and anxiety disorders
+Category Database Development 
+year
+Number of 
+samples
+Modals Assessment 
+tool(s)
+Database link Reference
+Depression and 
+anxiety
+DAIC-WOZ 
+(depression)
+2014 189 Audio + video 
++ text
+PHQ-8, clinical 
+interview
+https://dcapswoz.ict.usc.edu/ 60
+SMHD (multiple 
+mental disorders)
+2018 49,524 Text Self-reported 
+diagnosis 
+(Reddit), pattern 
+matching on 
+Reddit posts
+https://ir.cs.georgetown.edu/
+data/smhd/
+155
+REST-meta-MDD 
+(depression)
+2019 2,428 Visual + clinical 
+data
+Clinical diagnosis 
+(DSM-IV, ICD-
+10), structured 
+interview
+https://rfmri.org/
+REST-meta-MDD
+71
+E-DAIC 
+(depression)
+2019 275 Audio + video 
++ text
+PHQ-8, clinical 
+interview
+https://dcapswoz.ict.usc.edu/ 61
+MODMA 
+(depression)
+2020 53 Signal + audio PHQ-9, clinical 
+interview
+https://modma.lzu.edu.cn/
+data/index/
+70
+D-vlog 
+(depression)
+2022 961 Video + audio Manual 
+annotation 
+by trained 
+annotators 
+(based on video 
+content and 
+depression cues)
+https://sites.google.com/
+view/jeewoo-yoon/dataset
+62
+LMVD 
+(depression)
+2024 1,923 Video + audio Manual 
+annotation 
+by multiple 
+annotators 
+(YouTube 
+vlog content, 
+depression cues)
+https://github.com/
+helang818/LMVD/
+90
+ENIGMA (anxiety) 2024 3,343 Neuroanatomical 
+features
+Clinical diagnosis 
+(DSM-IV/V, 
+ICD-10, details 
+depend on 
+site; contact 
+consortium)
+A dataset that can be 
+accessed by contacting the 
+ENIGMA Consortium
+82
+MMPsy (anxiety 
+and depression)
+2024 11,983 Audio + text PHQ-9, GAD-7 https://github.com/shuyeit/
+mmpsy-data
+88
+Other related 
+databases
+Stress detection 
+from social media 
+(stress)
+2022 8,900 Text Automated 
+DNN-based 
+annotation 
+(textual stress/
+no-stress)
+https://github.com/senticnet/
+stress-detection
+156
+PTSD in the Wild 2024 634 Audio + video 
++ text
+Manual 
+annotation 
+based on video/
+descriptions
+http://www.lissi.fr/
+PTSD-Dataset/
+92
+PsyMo (multiple 
+mental disorders 
+from gait)
+2024 312 Gait video + 
+features
+Self-report 
+questionnaires 
+(BFI, Rosenberg 
+self-esteem, 
+BPAQ, OFER, 
+DASS-21, GHQ-12)
+https://drive.google.com/
+drive/folders/1Ldo3Yzh1Oo_
+dOByFjaWVdh5K_1pfxPkV
+94
+Bipolar Disorder 
+Corpus (bipolar 
+disorder)
+2018 95 Audio + video DSM-5 clinical 
+diagnosis, YMRS, 
+MADRS
+A dataset that can be 
+accessed by contacting the 
+authors
+93
+SMHD, self-reported mental health diagnoses; ICD-10, International Classification of Diseases, 10th Revision; DNN, deep neural network; BFI, Big Five Inventory; BPAQ, Buss–Perry Aggression 
+Questionnaire; OFER, Occupational Fatigue Exhaustion/Recovery scale; DASS-21, Depression Anxiety Stress Scale, 21-Item; GHQ-12, General Health Questionnaire, 12-Item; YMRS, Young Mania 
+Rating Scale; MADRS, Montgomery–Åsberg Depression Rating Scale.
+<<PAGE 9>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+merging EEG and fMRI features at later stages48. Liu et al. proposed a 
+GNN + attention + GRU model with intermediate fusion, integrating 
+EEG, fMRI and clinical data72. The MODMA dataset bridges behavioral 
+and neuroimaging data. He et al. used a GNN-enhanced transformer to 
+integrate audio, video, text and EEG, improving depression detection73.
+Despite the promising results achieved by current GNN-based 
+models in depression detection, there remain substantial methodologi-
+cal advances in the broader field of brain network analysis that have 
+not yet been widely applied to depression or anxiety detection tasks. 
+Notably, state-of-the-art GNN models such as BrainGNN74, BrainRGIN 
+(Brain ROI-aware Graph Isomorphism Networks), SCGT (Self-Clustering 
+Graph Transformer)75,76 and frameworks from BrainGB (brain GNN 
+benchmark)77 introduce new mechanisms such as ‘cluster-specific 
+updates’ based on the modular organization of brain connectivity. 
+While these approaches have demonstrated great potential for extract-
+ing informative brain representations, their application to depression 
+and anxiety detection remains largely unexplored. Incorporating such 
+advanced GNN architectures into depression and anxiety research may 
+offer substantial opportunities for the exploitation of fMRI and other 
+neuroimaging modalities in the future.
+Anxiety detection
+Anxiety detection remains challenging due to methodological con-
+straints and reliance on private clinical datasets78–80. Most studies focus 
+on unimodal approaches, extracting features either from behavioral 
+signals, such as physiological responses and actigraphy, or from neu-
+roimaging modalities, such as fMRI and EEG81. Despite the potential of 
+multimodal deep learning, the progress in integrating both behavioral 
+and neuroimaging data remains limited. Although resources such as 
+T oadstool’s wearable-collected electrodermal activity with ecologi-
+cal momentary assessments exist, the field has yet to fully explore 
+advanced joint representation learning. Current multimodal efforts 
+rely mainly on machine learning techniques, such as decision tree 
+ensembles or support vector machines applied to actigraphy and heart 
+rate variability82,83, rather than adopting sophisticated deep fusion 
+architectures capable of learning hierarchical representations across 
+behavioral and neural domains.
+Recent studies have begun exploring multimodal deep learn -
+ing for anxiety detection. For example, Mo et al. 78 proposed a 
+T extCNN + CNN + GRU + Adaboost model that integrates audio, text, 
+video and signal data, demonstrating the potential of combining 
+diverse modalities. Similarly, Shadid et al. 79 used a CNN + machine 
+learning architecture for text and image data, while Lai and Li80 intro-
+duced a T extCNN + CNN model, achieving promising results on a data-
+set of 3,410 samples. However, these approaches often rely on separate 
+pipelines with late-stage rule-based fusion, limiting their effectiveness 
+as multimodal deep learning.
+Integrated detection of depression and anxiety
+Integrated and simultaneous detection of depression and anxiety has 
+been gaining momentum, but it continues to face challenges similar to 
+those encountered in the detection of anxiety alone. These challenges 
+include methodological limitations, data scarcity and hand-crafted 
+features. Most studies are limited to single-modality data; and only a few 
+have specifically addressed anxious depression—a comorbid condition 
+characterized by overlapping symptoms of depression and anxiety. 
+However, these studies predominantly rely on traditional machine 
+learning methods84.
+In recent years, multimodal deep learning has been attempted 
+to detect both depression and anxiety concurrently. For example, 
+Diep et al. 85 proposed a hybrid transformer + biLSTM + CNN model 
+that integrates audio and text data from the DEPAC (Depression 
+and Anxiety Crowdsourced corpus) dataset 86, aiming to detect 
+both conditions simultaneously. Similarly, Xie et al. 87 developed a 
+CNN-LSTM model that combines video and clinical-scale data to clas-
+sify individuals into three categories: healthy, anxiety and depression.  
+Qin et al.88 introduced a transformer-based approach leveraging text 
+and audio data from the MMPsy (Multi-Modal Psychological assess-
+ment corpus) and DAIC-WOZ datasets, grouping individuals into 
+either a ‘depression or anxiety’ category or a ‘healthy’ category, with-
+out explicitly distinguishing between the two conditions. In addition, 
+Ajith et al.89 proposed a CNN model that incorporates questionnaire 
+data and fMRI information from the UK Biobank dataset, providing 
+a multimodal perspective.
+Table 3 | Performance comparisons between multimodal deep learning-based depression detectors
+Dataset Accuracy AUC-ROC F1 Recall Precision RMSE MAE Evaluation Reference
+DAIC-WOZ
+0.70 – – – – – – CV Flores et al.128
+0.61 – 0.48 – – 4.24 3.29 Ind. test Qureshi et al.144
+0.68 0.75 0.71 – – 6.05 4.83 Ind. test Rohanian et al.95
+0.98 – 0.98 – – – – Ind. test Ansari et al.97
+– – – – – 5.2 3.89 CV Afzal and Khodaei147
+– – 0.71 – – – – CV Flores et al.148
+– – – – – 3.18 3.68 CV Fang et al.65
+0.72 – 0.82 0.81 0.83 – – Ind. test Xia et al.96
+E-DAIC
+– – – – – – 4.79 CV He et al.73
+– – – – – 4.8 4.58 CV Li et al.150
+0.81 – 0.82 0.81 0.81 4.89 4.62 Ind. test Zhang et al.151
+0.92 – – 0.91 0.9 – – Ind. test Mohammad and 
+Mansoor152
+– – – – – 4.02 2.85 CV Sadeghi et al.67
+0.86 – 0.92 – – 20.06 – Ind. test Zhang et al.153
+D-vlog
+– – 0.74 0.72 0.76 – – CV He et al.73
+– – 0.74 0.76 0.72 – – Ind. test Tao et al.149
+– – 0.66 0.66 0.67 – – CV Zhou et al.64
+0.69 – 0.76 0.87 0.68 – – CV Ye et al.154
+<<PAGE 10>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+Multimodal benchmark dataset for depression 
+and anxiety detection
+T o enhance research accessibility, we collected and summarized pub-
+licly available depression and anxiety datasets from diverse literature 
+sources. Our curation systematically documents the key character-
+istics, including diagnostic tasks (for example, depression/anxiety 
+detection), modality composition (audio, visual, textual, structured 
+data, neuroimaging) and sample scales (ranging from hundreds to 
+tens of thousands of instances). Each dataset includes standardized 
+metadata: collection protocols, participant demographics, annotation 
+criteria and modality synchronization specifications.
+Table 2 provides a structured summary of datasets, categorizing 
+them on the basis of diagnostic focus and modality types. This compila-
+tion enables the rapid comparative analysis of technical approaches 
+across different diagnostic objectives and multimodal configurations, 
+while maintaining original dataset sources for scientific reproducibility.
+Multimodal benchmark datasets for depression detection
+Several multimodal datasets support and make their unique contribu-
+tions to depression detection research; each of which offers unique 
+contributions. DAIC-WOZ60 and E-DAIC61 are foundational benchmarks 
+from the DAIC project. DAIC-WOZ includes multimodal data (audio, 
+text, video) from 189 participants interacting with a virtual agent, while 
+E-DAIC extends this to 275 participants with enhanced preprocessing 
+and annotations. D-vlog62 and LMVD (a large-scale multimodal vlog 
+dataset for depression recognition)90 focus on vlogs, with D-vlog featur-
+ing 961 YouTube videos (816 participants) and LMVD collecting 1,923 
+videos (1,475 participants) across 4 platforms, incorporating Chinese 
+(62%) and English (38%) content. LMVD enhances visual granularity 
+(17 facial action units, 6-dimensional head pose, 12-dimensional gaze) 
+and acoustic analysis, providing a large-scale ecological resource for 
+multimodal depression research.
+Beyond behavioral data, MODMA 70 integrates EEG and behav -
+ioral signals, supporting early detection through physiological and 
+multimodal analysis. Meanwhile, REST-meta-MDD71, the largest fMRI 
+dataset for depression, provides crucial neuroimaging insights into 
+altered brain connectivity patterns. T ogether, these datasets advance 
+multimodal depression detection, offering diverse, comprehensive 
+and clinically relevant resources.
+Multimodal benchmark datasets for anxiety detection
+Anxiety detection research is supported by two key datasets: DEPAC86 
+and MMPsy88. DEPAC is an English-language multimodal corpus with 
+2,674 audio samples from 571 participants, recording 5 speech tasks 
+and GAD-7 scores for anxiety severity. It includes 220 acoustic and 
+328 linguistic features, enabling benchmarking without raw audio. 
+ENIGMA (Enhancing Neuroimaging Genetics through Meta-analysis)82 
+is a neuroimaging database on youth anxiety disorders. MMPsy is the 
+first large-scale Mandarin benchmark for adolescents’ anxiety, featur-
+ing 7,736 anxiety-oriented samples from 10,000+ Chinese students. It 
+combines 60-second audio clips, transcripts and GAD-7 scores, with 
+acoustic features (F0 (fundamental frequency), MFCCs (Mel-frequency 
+cepstral coefficients) and Jitter) and BERT-based textual representa-
+tions. Both datasets prioritize privacy and ecological validity, offering 
+diverse resources to advance anxiety detection across age groups. 
+Unfortunately, to the best of our efforts, there is not any other open 
+benchmark dataset in other languages. This reflects the research gaps 
+and future directions for other languages from different cultures.
+Other benchmark mental disorder datasets
+T o deepen the understanding of depression and anxiety, it is essential 
+to study related mental disorders such as post-traumatic stress dis-
+order (PTSD)91 and bipolar disorder91, which often co-occur or share 
+overlapping symptoms. For example, PTSD often manifests itself with 
+symptoms related to depression and anxiety, while bipolar disorder 
+includes depressive episodes alongside manic states. Datasets such 
+as the PTSD corpus92 and BD corpus93 provide multimodal data (for 
+example, speech, physiological signals and behavioral markers) that 
+allow researchers to explore the shared mechanisms and patterns of 
+comorbidity between these conditions. In addition, PsyMo (Psychologi-
+cal Traits from Motion)94 provides new modalities such as video and 
+biomechanical movement characteristics, which inspires researchers 
+to detect psychological traits from a different angle. Through those 
+studies, researchers can uncover potential biomarkers, refine diag-
+nostic tools, and develop system-wide approaches to detect and treat 
+depression and anxiety, ultimately improving patient outcomes.
+Performance results on benchamark datasets
+We present a comparative analysis of multimodal deep learn -
+ing models applied to behavioral and neuroimaging datasets for 
+depression detection.
+For behavioral datasets (Table 3), the models trained on DAIC-WOZ, 
+E-DAIC and D-vlog leverage multimodal data, including text, speech 
+and video-based features, to enhance depression detection. Among 
+these, word-level multimodal fusion models such as those proposed 
+by Rohanian et al.95 and Xia et al.96 achieve F1 (F-series with β = 1) scores 
+up to 0.82, outperforming traditional techniques. This superior per-
+formance can be attributed to their effective fusion strategies, which 
+enhance the interaction between modalities by capturing comple -
+mentary information from text, audio and video. Their approaches 
+enable the model to integrate diverse features across modalities, lead-
+ing to a more robust representation of depression-related patterns. 
+In terms of error metrics, root mean square error (RMSE) and mean 
+absolute error (MAE) provide additional insights into the precision 
+of depression severity estimation. The model by Fang et al.65 achieves 
+low RMSE (3.18) and MAE (3.68), reflecting its accurate estimation of 
+depression severity scores. This precision stems from two key factors: 
+(1) the use of multi-level attention mechanisms, which capture hierar-
+chical features during both initial feature extraction and subsequent 
+fusion, and (2) a regression-based approach that learns PHQ-8 scores 
+Table 4 | Performance comparisons between multimodal deep learning-based depression detectors based on 
+neuroimaging data
+Dataset Accuracy AUC-ROC F1 score Recall Precision RMSE MAE Evaluation Reference
+REST-meta-MDD
+0.71 0.74 – – – – – CV Liu et al.72
+0.78 – 0.79 0.82 0.80 – – CV Liu and Gui32
+0.65 0.67 0.66 0.69 0.64 – – CV Wang et al.33
+0.75 0.81 – 0.69> 0.81 – – Ind. test Zheng et al.48
+MODMA
+– – 0.88 0.90 0.90 – – CV He et al.73
+0.97 – 0.96 0.95 0.96 – – Ind. test Xing et al.98
+AUC-ROC, area under the receiver operating characteristic curve.
+<<PAGE 11>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+directly, enabling finer-grained depression severity estimation. In 
+addition, the DPD (Depression Detection) Net model73 achieves com-
+petitive results on the D-vlog dataset, demonstrating the robustness 
+of transformer-based approaches. Transformers excel in capturing 
+long-range dependencies in sequential data, making them particu -
+larly suitable for analyzing social media content in D-vlog. Notably, 
+Ansari et al.97 proposed a multimodal fusion framework that combines 
+audio, video and textual data using principal component analysis 
+for feature selection, achieving an exceptionally high accuracy of 
+98% on DAIC-WOZ. Their approach leverages principal component 
+analysis to reduce feature dimensionality while retaining the most 
+relevant information, leading to improved model performance. By 
+integrating multimodal data and applying feature-level fusion, their 
+framework effectively captures depression-related patterns across 
+different modalities. These advancements underscore the growing 
+efficacy of multimodal approaches in addressing the complex nature 
+of depression detection within behavioral datasets.
+For neuroimaging datasets (Table 4 ), the models trained on 
+REST-meta-MDD and MODMA integrate fMRI, structural MRI (sMRI) 
+and EEG data for enhanced depression detection. Graph-based deep 
+learning models demonstrate notable improvements, particularly 
+when applied to EEG data. For instance, Xing et al.98 achieve an accu-
+racy of 0.97 and an F1 score of 0.96 on MODMA, surpassing traditional 
+neuroimaging-based classifiers. Their success can be attributed to 
+the adaptive graph learning framework, which effectively models the 
+nonlinear relationships in EEG signals, as well as the integration of 
+neuroimaging and behavioral modalities, providing a comprehensive 
+representation of depression-related patterns. In REST-meta-MDD, 
+Liu and Gui32 use multimodal fusion techniques, achieving an accu -
+racy of 0.78 and an F1 score of 0.79, highlighting the effectiveness of 
+integrating functional connectivity networks (fMRI) and structural 
+brain imaging (sMRI). The integration of these modalities allows a 
+comprehensive representation of brain activity and structure, which is 
+critical for capturing the neural correlates of depression. These results 
+highlight the potential utility of advanced neuroimaging techniques 
+and multimodal frameworks in enhancing precision and robustness in 
+detection of depression. Importantly, those studies not only improved 
+classification accuracy but also revealed consistent neural patterns 
+implicated in depression and anxiety. For example, both Liu and Gui32 
+and Xing et al. 98 found that abnormalities in the prefrontal cortex, 
+anterior cingulate cortex and amygdala are the key discriminative 
+features for depression—consistent with large-scale studies using 
+REST-meta-MDD71. Similarly, multimodal approaches have repeat -
+edly identified the amygdala, insula and prefrontal regions as cen -
+tral to anxiety-related neurocircuitry 82. EEG-based models further 
+support these findings by highlighting robust electrophysiological 
+markers, such as frontal alpha asymmetry and altered gamma activity 
+in depression43,99. Although heterogeneity remains, these convergent 
+results suggest that advanced multimodal deep learning frameworks 
+can both enhance diagnostic performance and cross-validate the neural 
+signatures established in psychiatric neuroscience.
+Future challenges and directions
+This survey summarizes the current state of multimodal deep learning 
+for depression and anxiety characterization and detection, highlighting 
+the advancements in feature extraction, fusion techniques and model 
+architectures for translational impacts. Despite the progress, several 
+critical challenges remain, limiting clinical deployment. T o bridge 
+this gap, we identify the key obstacles and propose future research 
+directions. Figure 4 provides an overview of these challenges, to be 
+addressed in detail below.
+Data-related challenges
+Large-scale benchmark datasets. The development of robust mod-
+els for depression and anxiety diagnosis hinges on the availability of 
+large-scale, diverse benchmark datasets, yet existing datasets remain 
+constrained in both size and diversity. For instance, widely used data-
+sets such as DAIC-WOZ60 and E-DAIC contain only 189 and 275 samples, 
+Data-related challenges Model and integration challenges
+The importance of large-scale 
+benchmark datasets
+The need for large-scale, diverse 
+datasets in mental health diagnosis
+Privacy, data silos and solutions for 
+collaborative learning
+Overcoming privacy barriers in mental 
+health datasets with federated learning 
+and meta-learning
+Dataset bias and algorithmic mitigation
+Addressing structural biases in 
+large-scale multimodal datasets for 
+improved generalization
+Interpretability and explainability
+The role of model interpretability and 
+explainability in clinical trials
+Advanced feature fusion techniques
+Enhancing multimodal fusion with 
+attention mechanisms, GNNs and 
+contrastive learning
+Foundation models and transfer 
+learning
+Advancing depression and anxiety 
+detection through adaptation and 
+multimodal strategies
+Future challenges 
+and directions
+Diverse data modalities and features
+Enhancing mental health detection with 
+multimodal data and advanced feature 
+extraction
+Handling missing data in 
+multimodal datasets
+Strategies for handling missing data in 
+multimodal mental health datasets
+Fig. 4 | The major challenges for multimodal deep learning in depression and 
+anxiety are grouped into two main categories. Data-related challenges (left), 
+including the need for large-scale diverse datasets, privacy and collaborative 
+learning, handling of missing data, dataset bias, and integration of more 
+modalities, such as genetic data; and model and integration challenges (right), 
+covering foundation models and transfer learning, advanced data fusion 
+strategies, model interpretability and explainability, and clinical translation. 
+Addressing these challenges requires coordinated cross-disciplinary 
+collaboration and institutional engagement.
+<<PAGE 12>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+respectively; it severely limits their utility for training models capable of 
+generalization. Similarly, social media-derived datasets such as D-vlog 
+(961 samples)62 and LMVD (1,923 samples)90, while larger, fail to cover 
+the broad range of linguistic, cultural and behavioral variability across 
+languages and cultures. Even datasets of greater scale, such as MMPsy88, 
+which includes 12,000 samples for anxiety detection, fall short of 
+capturing the complexity of cohort-dependent scenarios, particularly 
+for detecting nuanced emotional states across diverse populations.
+The success of large-scale pretrained models such as GPT-4 (ref. 
+100) and domain-specific systems such as DeepSeek-R1 (ref. 101) 
+underscores the critical need for datasets that mirror complexities and 
+variability. T o achieve similar breakthroughs in depression and anxiety 
+detection, a multipronged approach to dataset expansion is required. 
+For example, social media platforms, including Twitter, Reddit and 
+YouTube, provide a wealth of user-generated content that not only 
+reflects emotional patterns in text but also offers rich audio-visual data 
+for multimodal analysis. Annotation efforts could focus on extracting 
+depressive or anxious traits from this multimodal content to enhance 
+dataset quality. In parallel, wearable devices that monitor physiologi-
+cal signals, such as heart rate variability, galvanic skin response and 
+sleep patterns, can yield continuous data streams that complement 
+self-reported symptoms. Collaborations with mental health apps and 
+telemedicine platforms can further provide anonymized datasets 
+enriched with clinical assessments, structured surveys, and in-app 
+behavioral data. By complying with privacy regulations, such as the 
+EU’s General Data Protection Regulation 102 and the US Health Insur-
+ance Portability and Accountability Act103, these collaborations could 
+enable the systematic collection of diversely sourced datasets critical 
+for improving model generalization and effectiveness across different 
+ethnicities and cultures.
+Privacy, data silos and solutions for collaborative learning.  The 
+development of large-scale, diverse benchmark datasets for depression 
+and anxiety research is severely constrained by privacy regulations, 
+ethical considerations and institutional barriers. Strict frameworks 
+such as the General Data Protection Regulation and Health Insurance 
+Portability and Accountability Act protect patient confidentiality but 
+also prevent direct sharing or centralized pooling of sensitive health 
+data across clinics, hospitals or international borders. As a result, data 
+remain siloed within individual institutions, leading to fragmented 
+datasets and limited sample sizes, which in turn restrict the develop-
+ment of robust and generalizable deep learning models.
+T o address these privacy and data-sharing challenges, two 
+advanced collaborative learning paradigms have been proposed: 
+federated learning and meta-learning.
+Federated learning for privacy-preserving collaboration. Federated 
+learning directly targets the privacy and data-sharing barriers that are 
+critical in depression and anxiety research due to the sensitive nature 
+of data104,105. Federated learning enables collaborative model training 
+across multiple institutions without sharing raw data, thus supporting 
+the expansion of dataset sizes and diversity while maintaining patient 
+privacy. For behavioral datasets, federated learning can standardize 
+data collection protocols (for example, interview settings, equipment 
+specifications) across institutions, ensuring consistency in data quality. 
+Each institution trains local models on its dataset, transmitting only 
+model updates (for example, gradients) to a central server for aggre-
+gation. Privacy-preserving techniques such as differential privacy fur-
+ther protect sensitive information throughout this process106. Recent 
+advances in federated learning have enabled large-scale, multi-site 
+collaboration for depression and anxiety prediction tasks while fully 
+complying with privacy laws and ethical standards. Federated learning 
+also facilitates the integration of heterogeneous data modalities—such 
+as neuroimaging, speech and electronic health records—across dis -
+tributed clinical environments, without centralized data pooling. This 
+approach not only mitigates the limitations of small datasets but also 
+facilitates the development of generalizable models for depression 
+and anxiety detection.
+For neuroimaging datasets such as EEG or fMRI, federated learn-
+ing can similarly standardize data collection and preprocessing across 
+institutions. By training local models on distributed data and sharing 
+only model updates, federated learning allows the global model to 
+capture population-level variability without exposing sensitive imag-
+ing data. For example, federated learning can ensure consistency in 
+EEG electrode placement, sampling rates or fMRI preprocessing (for 
+example, motion correction), enabling the integration of diverse data-
+sets from multiple institutions. This capability is critical for improving 
+the generalizability of neuroimaging-based models for depression and 
+anxiety detection, as it captures the variability across populations while 
+maintaining strict privacy controls.
+Meta-learning for low-resource, distributed scenarios. Meta-learning 
+offers a complementary solution, especially for learning with minimal 
+data, which is a common limitation in privacy-constrained and institu-
+tionally siloed research settings. Unlike transfer learning, meta-learning 
+aims to train models that can generalize to new tasks with only a few 
+samples107. For example, model-agnostic meta-learning or prototypi-
+cal networks can first train on related tasks (for example, emotion 
+recognition from datasets such as CMU-MOSEI (CMU Multimodal 
+Opinion Sentiment and Emotion Intensity)108 or IEMOCAP (Interactive 
+Emotional Dyadic Motion Capture)109) to learn task-agnostic patterns. 
+These models can then be efficiently transferred and fine-tuned to 
+depression or anxiety detection tasks with minimal data requirement. 
+This approach is particularly well suited for small-sample scenarios, as 
+it captures generalizable patterns across tasks while effectively adapt-
+ing to the unique distributions of unseen data. Recent studies have 
+demonstrated that meta-learning can substantially boost diagnostic 
+performance in mental health classification tasks for which only limited 
+labeled samples are available. Moreover, meta-learning provides a prin-
+cipled framework for few-shot adaptation to new domains, populations 
+or languages, which is critical for developing inclusive and generaliz-
+able mental health AI. By leveraging meta-learning, future research 
+can improve diagnostic performance even in data-constrained and 
+privacy-sensitive settings, enabling the development of adaptable 
+and scalable models.
+Diverse data modalities and features.  Incorporating additional 
+modalities into depression and anxiety detection can enhance pre -
+dictive accuracy by capturing the complex and multifaceted nature of 
+mental disorders. Beyond traditional modalities such as text, audio and 
+basic physiological signals, complex data sources such as neuroimag-
+ing, biochemical markers, genetic information and expanded physi -
+ological signals offer opportunities for deeper pathological insights.
+T o provide a comprehensive reference for feature engineering, 
+we summarize in Supplementary Table 1 the most commonly used 
+features for each input modality in recent literature. While the field 
+has developed a rich set of features for each data type, there remain 
+critical areas—especially in molecular, physiological and neuroimaging 
+domains—in which further work on advanced and clinically relevant 
+feature extraction is needed.
+Molecular data. Molecular data, such as cortisol levels, inflammatory 
+markers and genetic variations, provide valuable insights into the 
+physiological mechanisms underlying depression and anxiety110. For 
+instance, the genetic variations linked to depression can be processed 
+using models such as DNABERT111,112 to extract sequence-level features 
+from specific loci associated with mental disorders, which can then be 
+integrated into multimodal frameworks. In particular, single nucleotide 
+polymorphisms, which are the most common type of genetic varia -
+tion among individuals, have been extensively studied in relation to 
+<<PAGE 13>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+depression and anxiety113,114. However, most existing multimodal deep 
+learning models have yet to incorporate single nucleotide polymor -
+phism or broader genetic data, despite their potential value. The avail-
+ability of large-scale genetic datasets—such as the Psychiatric Genomics 
+Consortium and UK Biobank—makes it increasingly feasible to integrate 
+genetic information with clinical, physiological or neuroimaging data 
+for multimodal analysis. This dimension is important and should not 
+be overlooked in future research.
+Physiological signals. Similarly, expanded physiological signals—such 
+as heart rate variability, skin conductance and respiratory patterns—
+can be captured through wearable devices and processed using signal 
+processing techniques such as spectral analysis or wavelet transforms 
+to derive stress-related features115. These signals can enable real-time 
+monitoring for early detection and timely intervention. Although the 
+features such as heart rate variability and skin conductance are widely 
+used, ongoing research should continue to refine signal processing 
+methods and explore additional physiological markers that enhance 
+detection sensitivity and specificity.
+Neuroimaging. A particularly critical challenge lies in the extraction 
+and selection of important features from neuroimaging data, espe -
+cially fMRI. Although fMRI time-series data are among the richest 
+sources for understanding brain function, most state-of-the-art deep 
+learning models reduce these data to static functional connectivity 
+matrices—typically using Pearson correlation—thereby discarding valu-
+able temporal dynamics. Moreover, these approaches could assume a 
+fixed functional connectivity matrix for all individuals or conditions, 
+which overlooks the dynamic and phenotype-specific nature of brain 
+connectivity. Both limitations may hinder the discovery of subtle neural 
+patterns relevant to depression and anxiety. Recent advances, such as 
+spatiotemporal GNNs and dynamic connectivity models (for example, 
+DSAM (Dynamic Spatio-T emporal Attention Model)116 and jICA ( joint 
+independent component analysis)117), were proposed to address these 
+problems by learning dynamic and individual-specific connectivity 
+directly from raw fMRI time series. These developments highlight 
+the need to move beyond static representations and motivate future 
+research toward dynamic, individualized and subtle feature extraction 
+in neuroimaging-based multimodal frameworks.
+Handling missing data in multimodal datasets.  Missing data fre -
+quently occurs in the real world, as participants may be unwilling 
+or unable to provide all types of data due to device issues, privacy 
+concerns or incomplete assessments. This leads to situations in which 
+individual records lack one or more modalities, posing challenges for 
+both model training and inference.
+T o address this, several strategies are widely adopted. Imputation 
+methods estimate missing modalities on the basis of observed data, 
+using techniques ranging from simple statistical approaches to deep 
+generative models such as variational autoencoders or generative 
+adversarial networks. Modality dropout 118 randomly masks modali-
+ties during training, enabling models to remain robust when modali-
+ties are missing during testing. Late fusion combines decisions from 
+separate unimodal models, allowing the system to make predictions 
+as long as at least one modality is present 30. In addition, hierarchical 
+and attention-based models can dynamically adjust to missingness 
+by weighting available modalities or using explicit modality masks119.
+T ogether, these strategies enhance the flexibility and reliability of 
+multimodal models, ensuring that they remain effective.
+Dataset bias and algorithmic mitigation.  A persistent challenge 
+in large-scale datasets is the presence of multiple structural biases. 
+For example, the REST-meta-MDD dataset comprises over 2,400 par-
+ticipants from 25 research groups across China 71, but sample sizes 
+are highly unbalanced across regions and sites, and demographic 
+distributions are uneven—most participants are adults, with a pre -
+dominance of female patients. Furthermore, the heterogeneity in 
+MRI scanner models and acquisition protocols can incur additional 
+site-related confounding factors. These factors can bias model training, 
+leading deep learning algorithms to learn site-specific, region-specific 
+or subgroup-specific patterns rather than generalizable neurobiologi-
+cal features.
+Similar limitations are observed in other benchmark datasets, 
+such as ENIGMA (substantial inter-site variability) 82, DAIC-WOZ and 
+D-vlog (language and platform effects)60,62, and MMPsy (cohort-specific 
+sampling)88. T o address such biases from an algorithmic perspective, 
+recent approaches include statistical harmonization (for example, 
+ComBat)120, domain adaptation, site-invariant representation learning 
+and fairness-aware model training59. These strategies can mitigate the 
+impact of demographic and site-related bias, improve generalizability 
+and enhance the robustness of multimodal deep learning models 
+across diverse populations.
+Model and integration challenges
+Foundation models and transfer learning. Foundation models hold 
+substantial promises in addressing data scarcity and improving gener-
+alization in depression and anxiety detection by leveraging hierarchical 
+transfer learning and multimodal pretraining strategies. However, 
+their adaptation to specialized tasks in this domain presents several 
+challenges, including aligning multimodal representations, handling 
+data scarcity and ensuring robustness across diverse contexts.
+Recent advances have demonstrated the feasibility and effec -
+tiveness of adapting foundation models to mental health contexts; 
+nonetheless, successful clinical implementation remains limited. 
+Below, we highlight the representative examples across text, speech, 
+and multimodal domains.
+Text-based models. Models such as BERT 9 and RoBERTa121 have been 
+fine-tuned on mental health datasets, including DAIC-WOZ and Red-
+dit’s mental health subforums. For instance, Rohanian et al.95 achieved 
+state-of-the-art performance on DAIC-WOZ depression detection by 
+fine-tuning BERT with task-specific data, while Ilias et al. 66 applied 
+transformer-based models to stress and depression identification 
+on social media. Domain-adaptive pretraining on weakly labeled text 
+(for example, Reddit posts, blog entries) further improves the capture 
+of linguistic markers such as absolutist language or expressions of 
+hopelessness122,123. Cross-lingual adaptation extends these advances 
+to non-English datasets, enhancing inclusivity 124,125. Dynamic mask-
+ing techniques help capture subtle psychological constructs, such 
+as cognitive distortions in depression or hypervigilance in anxiety.
+Speech-based models. Self-supervised pretrained models such as Wav-
+2Vec 2.0 (ref. 126) and HuBERT127 have been adapted for depression and 
+anxiety detection by fine-tuning on datasets such as DAIC-WOZ and 
+E-DAIC. Flores et al. 128 demonstrated that Wav2Vec 2.0-based mod-
+els outperform traditional feature-based methods for depression 
+screening using audio data from DAIC-WOZ. Unsupervised pretraining 
+on large-scale unlabeled speech data, followed by semi-supervised 
+fine-tuning, improves robustness in low-resource or real-world clini-
+cal contexts. Incorporating multi-task learning—such as joint emotion 
+and depression recognition—further boosts the generalization across 
+populations and accents.
+Vision and multimodal models . Visual-language models such as 
+CLIP (Contrastive Language–Image Pre-Training)129 can be fine-tuned 
+to align text encoders with depression- or anxiety-specific visual cues 
+(for example, reduced eye contact, slouched posture). Zafar et al. 130 
+explored the use of CLIP-based multimodal fusion for detecting 
+user-level depression on Twitter and Reddit, illustrating the potential of 
+such models for integrating visual and textual data, although real-world 
+<<PAGE 14>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+clinical validation is still limited. Adapter-based fine-tuning reduces 
+computational cost while maintaining domain-specific performance, 
+making these models feasible for deployment in resource-constrained 
+or clinical settings.
+Despite these advances, most applications of foundation mod -
+els remain concentrated in research settings, and large-scale clinical 
+deployment is rare. Key challenges include the domain gap between 
+pretraining data and clinical samples, limited annotated clinical data-
+sets for robust fine-tuning, and difficulties in handling missing or noisy 
+modalities during multimodal integration. Future research should 
+focus on (1) developing more effective domain adaptation and multi-
+modal alignment strategies, (2) leveraging weakly labeled or unlabeled 
+data for pretraining, and (3) conducting prospective clinical studies to 
+validate the real-world utility of these models.
+Advanced feature fusion techniques. While contemporary approaches 
+to depression and anxiety detection increasingly incorporate multi-
+modal fusion paradigms, there remains substantial potential to enhance 
+integration strategies. Traditional methods, such as simple feature 
+concatenation, fail to effectively model the intricate interdependencies 
+between behavioral, linguistic and physiological signals. T o address 
+these limitations, advanced fusion methods should be considered.
+Attention mechanisms, including cross-attention and 
+self-attention, are well known for their effective feature-fusion ability 
+across modalities8,131. For example, neuroimaging data such as EEG 
+or fMRI can first undergo feature extraction (for example, frequency 
+bands for EEG or regional connectivity patterns for fMRI), in which 
+cross-attention aligns temporal and spatial features to enhance joint 
+learning. In social media datasets such as D-vlog or LMVD, text embed-
+dings generated by large language models can be aligned with speech 
+embeddings (via speech-to-text pipelines) under cross-attention, 
+enabling models to integrate textual sentiment and audio features 
+for comprehensive assessments. Self-attention further extracts 
+hierarchical patterns within each modality, such as functional con -
+nectivity in fMRI or speech dynamics, which can be fused to encode 
+contextual understanding.
+GNNs offer a robust approach to model cross-modal relation -
+ships by representing data entities as nodes and their interactions 
+as edges132. In text analysis, related GNNs such as GraphRAG133 utilize 
+large language models to extract entities (for example, depression, 
+anxiety, stress, fatigue and sleep) and infer relationships between them 
+from unstructured text in datasets such as D-vlog. These relationships 
+are then summarized to construct graphs in which nodes represent 
+key entities and edges capture their inferred connections. GNNs can 
+process these graphs to extract topological features, emphasizing 
+the interplay between depression, anxiety and related factors. For 
+neuroimaging, datasets such as Rest-meta-MDD provide fMRI data 
+with structural information, such as functional connectivity patterns, 
+which can be converted into graphs from contact maps or distance 
+matrices. GNNs are then applied to these graphs to learn structural 
+connectivity with raw spatial fMRI data, enabling fused representations 
+for downstream diagnostics.
+Finally, contrastive multimodal fusion leverages contrastive learn-
+ing to strengthen the feature fusion process by aligning representa -
+tions across modalities, ensuring that related features (for example, 
+emotional tone in text and facial expressions) are closely aligned while 
+unrelated ones are pushed further apart 134. This process enhances 
+cross-modal consistency and ensures better discrimination between 
+samples. Contrastive learning can also incorporate inter-sample dis-
+tance metrics to explicitly maximize the separation between different 
+samples, optimizing for feature distinctiveness. In addition, while not 
+the primary focus, attention mechanisms can complement contrastive 
+learning by emphasizing salient features within each modality; and 
+GNNs can help model relationships across modalities, enabling the 
+fusion process to be effective.
+Interpretability and explainability. In clinical trials, model interpret-
+ability is critical for building trust and guiding diagnosis and treatment. 
+Clinicians require interpretable models to understand why a prediction 
+was made, as this directly impacts clinical decision-making. Explain -
+ability methods—such as SHAP (Shapley Additive Explanations), LIME 
+(Local Interpretable Model-Agnostic Explanations) and attention/sali-
+ency maps—provide information on which characteristics (for example, 
+specific linguistic patterns, neuroimaging regions or physiological 
+signals) contribute to a decision, thus helping clinicians validate the 
+results and identify potential model errors135–138.
+Recent studies have moved beyond retrospective analyses and 
+have begun to evaluate these explainability methods in real clinical set-
+tings; for instance, SHAP and LIME have been applied to interpret EEG 
+and neuroimaging-based diagnostic models for neurological diseases 
+such as depression, epilepsy and Alzheimer’s disease, elucidating the 
+clinical relevance of explained features139–141. Similarly, attention and 
+saliency maps have been assessed to ensure that deep learning mod-
+els focus on clinically meaningful brain regions or patterns, thereby 
+supporting hypothesis generation and enhancing trust 142,143. Several 
+studies report that these explainability tools improve clinician under-
+standing, trust and even facilitate the identification of novel mental 
+health markers.
+Looking ahead, there is a clear opportunity and urgent need to 
+rigorously evaluate explainability approaches in the context of depres-
+sion and anxiety, as prospective and large-scale clinical validations 
+remain costly and limited. Future work should prioritize prospective 
+studies, standardized evaluation protocols, and systematic integration 
+of clinician feedback into the model development and deployment 
+cycle, to fully realize the translational potential of interpretable AI for 
+mental health care.
+Last but not least, translational validation will remain as a corner-
+stone of future research to ensure AI reliability in clinical applications. 
+As AI systems become increasingly complex, interpretability is crucial 
+not only for human trust but also for designing robust and clinically 
+meaningful validation studies. Randomized controlled trials could be 
+designed to evaluate AI systems, particularly for stratifying patients 
+on the basis of predicted outcomes rather than diagnoses alone. By 
+integrating clinician feedback on model explanations within these 
+trials, researchers can ensure that AI decisions are transparent, action-
+able and aligned with clinical needs. By integrating multimodal data 
+and advancing interpretability techniques, future AI systems could 
+enable a deeper understanding of the complex interplay between brain, 
+behavior and environment.
+Conclusion
+Depression and anxiety are complex disorders in need of innovative 
+characterization and detection approaches. Multimodal deep learning 
+integrates text, audio, video, physiological signals and neuroimaging 
+to capture their multifaceted nature. While advancements in fusion 
+techniques, model architectures and training strategies (for example, 
+attention-based fusion, contrastive learning, federated learning) show 
+promises, they remain relatively under-explored in depression and 
+anxiety characterization and detection.
+A major barrier is the lack of large-cohort, standardized and 
+diverse datasets across different ethnicities and cultures. Existing 
+datasets are often small, modality limited and culturally biased, hinder-
+ing the potential of multimodal deep learning. In addition, insufficient 
+collaboration and data sharing complicate the issues. Other key chal-
+lenges include privacy constraints that lead to data silos, difficulties 
+in handling missing modalities, and the presence of structural and 
+demographic biases in available datasets. There is also a clear need 
+for more advanced feature extraction and fusion methods—such as 
+dynamic GNNs and explainable contrastive frameworks—to better 
+capture the complexity of multimodal data. Furthermore, the success-
+ful clinical translation of these models depends on the development of 
+<<PAGE 15>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+interpretable AI systems, robust evaluation protocols and prospective 
+validation in diverse healthcare settings.
+We urge the prioritization of open collaboration, sharing datasets, 
+methodologies and tools to accelerate progress. Efforts to implement 
+privacy-preserving collaborative learning (for example, federated 
+learning), address missing data and mitigate bias will be essential 
+for building robust and generalizable systems. Expanding diverse 
+multimodal datasets and fostering research transparency are crucial 
+for developing multimodal deep learning approaches. Ultimately, 
+addressing these challenges will be essential to enhance diagnostic 
+accuracy, enable personalized and equitable care, and realize the full 
+potential of AI-driven mental health solutions for depression and anxi-
+ety characterization and detection.
+Reporting summary
+Further information on research design is available in the Nature Port-
+folio Reporting Summary linked to this article.
+References
+1. World Health Organization. Mental Disorders (WHO, 2022).
+2. World Health Organization. Anxiety Disorders (WHO, 2023).
+3. Alonso, J. et al. Treatment gap for anxiety disorders is global: 
+results of the World Mental Health Surveys in 21 countries. 
+Depress. Anxiety 35, 195–208 (2018).
+4. Kroenke, K., Spitzer, R. L. & Williams, J. B. The PHQ-9: validity 
+of a brief depression severity measure. J. Gen. Intern. Med. 16, 
+606–613 (2001).
+5. Spitzer, R. L., Kroenke, K., Williams, J. B. & Löwe, B. A brief 
+measure for assessing generalized anxiety disorder: the GAD-7. 
+Arch. Intern. Med. 166, 1092–1097 (2006).
+6. Sheehan, D. V. et al. The Mini-International Neuropsychiatric 
+Interview (MINI): the development and validation of a structured 
+diagnostic psychiatric interview for DSM-IV and ICD-10. J. Clin. 
+Psychiatry 59, 22–33 (1998).
+7. First, M. B. Structured Clinical Interview for the DSM (SCID). In The 
+Encyclopedia of Clinical Psychology (eds. Cautin, R. L. &  
+Lilienfeld, S. O) https://onlinelibrary.wiley.com/doi/10.1002/ 
+9781118625392.wbecp351 (John Wiley & Sons, 2015).
+8. Vaswani, A., Shazeer, N., Parmar, N. et al. Attention is all you need. 
+In Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) (eds. Guyon, I. 
+et al.) 30 (2017).
+9. Devlin, J., Chang, M.-W., Lee, K. & Toutanova, K. BERT: pre-training 
+of deep bidirectional transformers for language understanding. 
+In Proc. 2019 Conf. North American Chapter of the Association 
+for Computational Linguistics: Human Language Technologies 
+(NAACL-HLT) Vol. 1 (Long and Short Papers) 4171–4186 
+(Association for Computational Linguistics, 2019); https://doi.org/ 
+10.18653/v1/N19-1423
+10. Guntuku, S. C., Yaden, D. B., Kern, M. L., Ungar, L. H. &  
+Eichstaedt, J. C. Detecting depression and mental illness on social 
+media: an integrative review. Curr. Opin. Behav. Sci. 18, 43–49 
+(2017).
+11. Torous, J. et al. The growing field of digital psychiatry: current 
+evidence and the future of apps, social media, chatbots, and 
+virtual reality. World Psychiatry 20, 318–335 (2021).
+12. Guntuku, S. C., Ramsay, J. R., Merchant, R. M. & Ungar, L. H. 
+Language of ADHD in adults on social media. J. Atten. Disord. 23, 
+1475–1485 (2019).
+13. Insel, T. R. Digital phenotyping: technology for a new science of 
+behavior. JAMA 318, 1215–1216 (2017).
+14. Tse, N. Y. et al. A mega-analysis of functional connectivity and 
+network abnormalities in youth depression. Nat. Ment. Health 2, 
+1169–1182 (2024).
+15. LeCun, Y., Bengio, Y. & Hinton, G. Deep learning. Nature 521, 
+436–444 (2015).
+16. Mayberg, H. S. et al. Deep brain stimulation for treatment-resistant 
+depression. Neuron 45, 651–660 (2005).
+17. Basser, P. J., Mattiello, J. & LeBihan, D. MR diffusion tensor 
+spectroscopy and imaging. Biophys. J. 66, 259–267 (1994).
+18. Kessler, R. C. et al. Lifetime prevalence and age-of-onset 
+distributions of DSM-IV disorders. Arch. Gen. Psychiatry 62, 
+593–602 (2005).
+19. Insel, T. R. et al. Research Domain Criteria (RDoC): toward a new 
+classification framework for research on mental disorders. Am. J. 
+Psychiatry 167, 748–751 (2010).
+20. Cuthbert, B. N. The RDoC framework: facilitating transition from 
+ICD/DSM to dimensional approaches that integrate neuroscience 
+and psychopathology. World Psychiatry 13, 28–35 (2014).
+21. Cuthbert, B. N. & Insel, T. R. Toward the future of psychiatric 
+diagnosis: the seven pillars of RDoC. BMC Med. 11, 126 (2013).
+22. Casey, B., Oliveri, M. & Insel, T. A neurodevelopmental 
+perspective on the Research Domain Criteria (RDoC) framework. 
+Biol. Psychiatry 76, 350–353 (2014).
+23. Morris, S. E. & Cuthbert, B. N. Research Domain Criteria: cognitive 
+systems, neural circuits, and dimensions of behavior. Dialogues 
+Clin. Neurosci. 14, 29–37 (2012).
+24. Woo, C.-W., Chang, L. J., Lindquist, M. A. & Wager, T. D. Building 
+better biomarkers: brain models in translational neuroimaging. 
+Nat. Neurosci. 20, 365–377 (2017).
+25. Shen, L. & Thompson, P. M. Brain imaging genomics: integrated 
+analysis and machine learning. Proc. IEEE 108, 125–162 (2019).
+26. Tausczik, Y. R. & Pennebaker, J. W. The psychological meaning of 
+words: LIWC and computerized text analysis methods. J. Lang. 
+Soc. Psychol. 29, 24–54 (2010).
+27. Al-Mosaiwi, M. & Johnstone, T. In an absolute state: elevated use 
+of absolutist words is a marker specific to anxiety, depression, and 
+suicidal ideation. Clin. Psychol. Sci. 6, 529–542 (2018).
+28. Cummins, N. et al. A review of depression and suicide risk 
+assessment using speech analysis. Speech Commun. 71, 10–49 
+(2015).
+29. Cohn, J. F. et al. Detecting depression from facial actions and vocal 
+prosody. In 2009 3rd International Conf. Affective Computing and 
+Intelligent Interaction and Workshops 1–7 (IEEE, 2009).
+30. Baltrušaitis, T., Ahuja, C. & Morency, L.-P. Multimodal machine 
+learning: a survey and taxonomy. IEEE Trans. Pattern Anal. Mach. 
+Intell. 41, 423–443 (2019).
+31. Girard, J. M., Cohn, J. F., Mahoor, M. H., Mavadati, S. &  
+Rosenwald, D. P. Social risk and depression: evidence from 
+manual and automatic facial expression analysis. In 2013 10th 
+IEEE International Conf. and Workshops on Automatic Face and 
+Gesture Recognition (FG) 1–8 (IEEE, 2013).
+32. Liu, S. & Gui, R. Fusing multi-scale fmri features using a 
+brain-inspired multi-channel graph neural network for major 
+depressive disorder diagnosis. Biomed. Signal Process. Control. 
+90, 105837 (2024).
+33. Wang, Q., Li, L., Qiao, L. & Liu, M. Adaptive multimodal 
+neuroimage integration for major depression disorder detection. 
+Front. Neuroinform. 16, 856175 (2022).
+34. Pennebaker, J. W., Mehl, M. R. & Niederhoffer, K. G. Psychological 
+aspects of natural language use: our words, our selves. Annu. Rev. 
+Psychol. 54, 547–577 (2003).
+35. Tadesse, M. M., Lin, H., Xu, B. & Yang, L. Detection of 
+depression-related posts in Reddit social media forum. IEEE 
+Access 7, 44883–44893 (2019).
+36. Teodorescu, D., Cheng, T., Fyshe, A. & Mohammad, S. Language 
+and mental health: measures of emotion dynamics from text 
+as linguistic biosocial markers. In Proc. 2023 Conf. Empirical 
+Methods in Natural Language Processing (eds. Bouamor, H. et al.) 
+3117–3133 (Association for Computational Linguistics, 2023); 
+https://doi.org/10.18653/v1/2023.emnlp-main.188
+<<PAGE 16>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+37. France, D. J., Shiavi, R. G., Silverman, S., Silverman, M. & Wilkes, M. 
+Acoustical properties of speech as indicators of depression and 
+suicidal risk. IEEE Trans. Biomed. Eng. 47, 829–837 (2000).
+38. Harlev, D., Singer, S., Goldshalger, M., Wolpe, N. & Bergmann, E. 
+Acoustic speech features are associated with late-life depression 
+and apathy symptoms: preliminary findings. Alzheimers Dement. 
+17, e70055 (2025).
+39. Low, L.-S. A., Maddage, N. C., Lech, M., Sheeber, L. B. & Allen, N. B.  
+Detection of clinical depression in adolescents’ speech during 
+family interactions. IEEE Trans. Biomed. Eng. 58, 574–586 (2010).
+40. Little, B. et al. Deep learning-based automated speech detection 
+as a marker of social functioning in late-life depression. Psychol. 
+Med. 51, 1441–1450 (2021).
+41. Hershey, S. et al. CNN architectures for large-scale audio 
+classification. In 2017 IEEE International Conf. Acoustics, Speech 
+and Signal Processing (ICASSP) 131–135 (IEEE, 2017).
+42. Fraiwan, M., Fraiwan, L. & Alkhodari, M. et al. Recognition of 
+pulmonary diseases from lung sounds using convolutional neural 
+networks AND long short-term memory. J. Ambient Intell. Human 
+Comput. 13, 4759–4771 (2022).
+43. Katmah, R. et al. A review on mental stress assessment methods 
+using EEG signals. Sensors 21, 5043 (2021).
+44. Fitzgerald, P. J. & Watson, B. O. Gamma oscillations as a biomarker 
+for major depression: an emerging topic. Transl. Psychiatry 8, 177 
+(2018).
+45. Schiweck, C., Piette, D., Berckmans, D., Claes, S. & Vrieze, E. Heart 
+rate and high frequency heart rate variability during stress as 
+biomarker for clinical depression. a systematic review. Psychol. 
+Med. 49, 200–211 (2019).
+46. Chen, S., Yu, Y. & Pan, J. MadNet: EEG-based depression detection 
+using a deep convolution neural network framework with 
+multi-dimensional attention. In International Conf. Artificial Neural 
+Networks 283–294 (Springer, 2023).
+47. Yan, G., Liang, S., Zhang, Y. & Liu, F. Fusing transformer model 
+with temporal features for ECG heartbeat classification. In 2019 
+IEEE International Conf. Bioinformatics and Biomedicine (BIBM) 
+898–905 (IEEE, 2019).
+48. Zheng, G. et al. An attention-based multi-modal mri fusion 
+model for major depressive disorder diagnosis. J. Neural Eng. 20, 
+066005 (2023).
+49. Gao, J., Li, P., Chen, Z. & Zhang, J. A survey on deep learning for 
+multimodal data fusion. Neural Comput. 32, 829–864 (2020).
+50. Ramachandram, D. & Taylor, G. W. Deep multimodal learning: a 
+survey on recent advances and trends. IEEE Signal Process. Mag. 
+34, 96–108 (2017).
+51. Tsai, Y.-H. H., Liang, P. P., Zadeh, A., Morency, L.-P. & 
+Salakhutdinov, R. Multimodal transformer for unaligned 
+multimodal language sequences. In Proc. Conf. Computational 
+Linguistics (ACL) 6558–6569 (2019).
+52. Cai, C., He, Y., Sun, L., Lian, Z., Liu, B., Tao, J., Xu, M. & Wang, K. 
+Multimodal sentiment analysis based on recurrent neural network 
+and multimodal attention. In Proc. 2nd Multimodal Sentiment 
+Analysis Challenge 61–67 (Association for Computing Machinery, 
+2021); https://doi.org/10.1145/3475957.3484454.
+53. Tay, Y., Dehghani, M., Bahri, D. & Metzler, D. Efficient transformers: 
+a survey. ACM Comput. Surv. 55, 1–28 (2022).
+54. Liu, Z., Mao, H., Wu, C.-Y., Feichtenhofer, C., Darrell, T. & Xie, S. A 
+ConvNet for the 2020s. In 2022 IEEE/CVF Conf. Computer Vision 
+and Pattern Recognition (CVPR) 11966–11976 (IEEE/CVF, 2022); 
+https://doi.org/10.1109/CVPR52688.2022.01167
+55. Su, Y. & Kuo, C. J. Recurrent neural networks and their memory 
+behavior: a survey. APSIPA Trans. Signal Inf. Process. https://doi.
+org/10.1561/116.00000123 (2022).
+56. Sharma, K. et al. A survey of graph neural networks for social 
+recommender systems. ACM Comput. Surv. 56, 1–34 (2024).
+57. Bommasani, R. et al. On the opportunities and risks of foundation 
+models. Preprint at https://arxiv.org/abs/2108.07258 (2021).
+58. Shen, S., Yao, Z., Li, C., Darrell, T., Keutzer, K. & He, Y. Scaling 
+vision-language models with sparse mixture of experts. In 
+Findings of the Association for Computational Linguistics: EMNLP 
+2023 (eds. Bouamor, H. et al.) 11329–11344 (Association for 
+Computational Linguistics, 2023); https://doi.org/10.18653/
+v1/2023.findings-emnlp.758
+59. Sahili, Z. A., Patras, I. & Purver, M. Multimodal machine learning 
+in mental health: a survey of data, algorithms, and challenges. 
+Preprint at https://arxiv.org/abs/2407.16804 (2024).
+60. DeVault, D. et al. Simsensei Kiosk: a virtual human interviewer 
+for healthcare decision support. In Proc. 2014 International Conf. 
+Autonomous Agents and Multi-agent Systems 1061–1068 (2014).
+61. Ringeval, F. et al. AVEC 2019 workshop and challenge: 
+state-of-mind, detecting depression with AI, and cross-cultural 
+affect recognition. In Proc. 9th International on Audio/Visual 
+Emotion Challenge and Workshop 3–12 (2019).
+62. Yoon, J., Kang, C., Kim, S. & Han, J. D-vlog: multimodal vlog 
+dataset for depression detection. Proc. AAAI Conf. Artif. Intell. 36, 
+12226–12234 (2022).
+63. Zhu, F., Zhang, J., Dang, R., Hu, B. & Wang, Q. MTNet: multimodal 
+transformer network for mild depression detection through fusion 
+of EEG and eye tracking. Biomed. Signal Process. Control. 100, 
+106996 (2025).
+64. Zhou, L. et al. TAMFN: time-aware attention multimodal fusion 
+network for depression detection. IEEE Trans. Neural Syst. Rehabil. 
+Eng. 31, 669–679 (2022).
+65. Fang, M., Peng, S., Liang, Y., Hung, C.-C. & Liu, S. A multimodal 
+fusion model with multi-level attention mechanism for depression 
+detection. Biomed. Signal Process. Control 82, 104561 (2023).
+66. Ilias, L., Mouzakitis, S. & Askounis, D. Calibration of 
+transformer-based models for identifying stress and depression in 
+social media. IEEE Trans. Comput. Soc. Syst. 11, 1979–1990 (2023).
+67. Sadeghi, M. et al. Harnessing multimodal approaches for 
+depression detection using large language models and facial 
+expressions. npj Ment. Health Res. 3, 66 (2024).
+68. Victor, E., Aghajan, Z. M., Sewart, A. R. & Christian, R. Detecting 
+depression using a framework combining deep multimodal 
+neural networks with a purpose-built automated evaluation. 
+Psychol. Assess. 31, 1019 (2019).
+69. Li, Z. et al. MHA: a multimodal hierarchical attention model for 
+depression detection in social media. Health Inf. Sci. Syst. 11, 6 
+(2023).
+70. Cai, H., Yuan, Z. & Gao, Y. et al. A multi-modal open dataset for 
+mental-disorder analysis. Sci. Data 9, 178 (2022).
+71. Yan, C.-G. et al. Reduced default mode network functional 
+connectivity in patients with recurrent major depressive disorder. 
+Proc. Natl Acad. Sci. USA 116, 9078–9083 (2019).
+72. Liu, S. et al. An objective quantitative diagnosis of depression 
+using a local-to-global multimodal fusion graph neural network. 
+Patterns 5, (2024).
+73. He, M., Bakker, E. M. & Lew, M. S. DPD (depression detection) net: 
+a deep neural network for multimodal depression detection. 
+Health Inf. Sci. Syst. 12, 1–17 (2024).
+74. Li, X. et al. BrainGNN: interpretable brain graph neural network for 
+fmri analysis. Med. Image Anal. 74, 102233 (2021).
+75. Thapaliya, B. et al. Brain networks and intelligence: a graph neural 
+network based approach to resting state fMRI data. Med. Image 
+Anal. 101, 103433 (2025).
+76. Thapaliya, B., Akbas, E., Sapkota, R. et al. SELF-clustering graph 
+transformer approach to model resting state functional brain 
+activity. In 2025 IEEE 22nd International Symposium on Biomedical 
+Imaging (ISBI) https://doi.org/10.1109/ISBI60581.2025.10980889 
+(IEEE, 2025).
+<<PAGE 17>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+77. Cui, H. et al. BrainGB: a benchmark for brain network analysis with 
+graph neural networks. IEEE Trans. Med. Imaging 42, 493–506 (2022).
+78. Mo, H., Hui, S. C., Liao, X., Li, Y., Zhang, W. & Ding, S. A multimodal 
+data-driven framework for anxiety screening. IEEE Trans. Instrum. 
+Meas. 73, 4003113 (2024).
+79. Shadid, M., Afnan, M. S. & Patwary, M. J. TI-Fusion: a multimodal 
+anxiety disorder detection method. In 2023 6th International Conf. 
+Electrical Information and Communication Technology (EICT) 1–6 
+(IEEE, 2023).
+80. Lai, S. & Li, Z. Detection of potential anxiety in social media based 
+on multimodal fusion with deep learning methods. In 2023 
+IEEE International Conf. Bioinformatics and Biomedicine (BIBM) 
+560–566 (IEEE, 2023).
+81. Kamakshi, K. & Rengaraj, A. Early detection of stress and anxiety 
+based seizures in position data augmented EEG signal using 
+hybrid deep learning algorithms. IEEE Access 12, 35351–35365 
+(2024).
+82. Bruin, W. B. et al. Brain-based classification of youth with 
+anxiety disorders: transdiagnostic examinations within the 
+ENIGMA-anxiety database using machine learning. Nat. Ment. 
+Health 2, 104–118 (2024).
+83. Aldayel, M. & Al-Nafjan, A. A comprehensive exploration of 
+machine learning techniques for EEG-based anxiety detection. 
+PeerJ Comput. Sci. 10, e1829 (2024).
+84. Zhou, E., Wang, W., Ma, S., Xie, X., Kang, L., Xu, S., Deng, Z., 
+Gong, Q., Nie, Z., Yao, L., Bu, L., Wang, F. & Liu, Z. Prediction of 
+anxious depression using multimodal neuroimaging and machine 
+learning. NeuroImage 285, 120499 (2024).
+85. Diep, B., Stanojevic, M. & Novikova, J. Multi-modal deep learning 
+system for depression and anxiety detection. In Empowering 
+Communities: A Participatory Approach to AI for Mental Health 
+(2022).
+86. Tasnim, M., Ehghaghi, M., Diep, B. & Novikova, J. DEPAC: a corpus 
+for depression and anxiety detection from speech. In Proc. Eighth 
+Workshop on Computational Linguistics and Clinical Psychology 
+(eds. Zirikly, A. et al.) 1–16 (Association for Computational 
+Linguistics, 2022).
+87. Xie, W. et al. Multimodal fusion diagnosis of depression and 
+anxiety based on CNN-LSTM model. Comput. Med. Imaging 
+Graph. 102, 102128 (2022).
+88. Qin, J., Liu, C., Tang, T., Liu, D., Wang, M., Huang, Q. & Zhang, 
+R. Mental-perceiver: audio-textual multi-modal learning for 
+estimating mental disorders. Proc. AAAI Conf. Artif. Intell. 39, 
+25029–25037 (2025).
+89. Ajith, M. et al. A deep learning approach for mental health quality 
+prediction using functional network connectivity and assessment 
+data. Brain Imaging Behav. 18, 630–645 (2024).
+90. He, L., Chen, K., Zhao, J., Wang, Y., Pei, E., Chen, H., Jiang, 
+J., Zhang, S., Zhang, J., Wang, Z., He, T. & Tiwari, P. LMVD: A 
+large-scale multimodal vlog dataset for depression detection in 
+the wild. Inf. Fusion 126, 103632 (2026).
+91. Diagnostic and Statistical Manual of Mental Disorders, Third Edition 
+(DSM-III) (American Psychiatric Association, 1980).
+92. Sawadogo, M.A.L., Pala, F. & Singh, G. et al. PTSD in the wild: 
+a video database for studying post-traumatic stress disorder 
+recognition in unconstrained environments. Multimed. Tools Appl. 
+83, 42861–42883 (2024).
+93. Çiftçi, E., Kaya, H., Güleç, H. & Salah, A. A. The Turkish audio-visual 
+bipolar disorder corpus. In 1st Asian Conf. Affective Computing 
+and Intelligent Interaction (ACII Asia 2018) https://doi.org/10.1109/
+ACIIAsia.2018.8470362 (IEEE, 2018).
+94. Cosma, A. & Radoi, E. PsyMo: a dataset for estimating 
+self-reported psychological traits from gait. In IEEE/CVF Winter 
+Conf. Applications of Computer Vision (WACV) 4591–4601 (IEEE, 
+2024); https://doi.org/10.1109/WACV57701.2024.00454
+95. Rohanian, M., Hough, J. & Purver, M. Detecting depression with 
+word-level multimodal fusion. In Proc. Interspeech 2019  
+1443–1447 (2019); https://doi.org/10.21437/Interspeech.2019-2283
+96. Xia, Y. et al. A depression detection model based on multimodal 
+graph neural network. Multimed. Tools Appl. 83, 63379–63395 
+(2024).
+97. Ansari, G. et al. Multimodal depression detection system using 
+machine learning. In 2023 Second International Conf. Informatics 
+(ICI) 1–7 (IEEE, 2023).
+98. Xing, T. et al. An adaptive multi-graph neural network with 
+multimodal feature fusion learning for MDD detection. Sci. Rep. 
+14, 28400 (2024).
+99. Fitzgerald, P. & Watson, B. Gamma oscillations as a biomarker 
+for major depression: an emerging topic. Transl. Psychiatry 8, 177 
+(2018).
+100. OpenAI et al. GPT-4 technical report. Preprint at https://arxiv.org/
+abs/2303.08774 (2023).
+101. Guo, D., Yang, D. & Zhang, H. et al. DeepSeek-R1 incentivizes 
+reasoning in LLMs through reinforcement learning. Nature 645, 
+633–638 (2025).
+102. Voigt, P. & von dem Bussche, A. The EU General Data Protection 
+Regulation (GDPR): A Practical Guide 2nd edn. (Springer, 2024).
+103. Moore, W. & Frye, S. Review of HIPAA Part 1: history protected 
+health information AND privacy AND security rules. J. Nucl. Med. 
+Technol. 47, 269–272 (2019).
+104. McMahan, B., Moore, E., Ramage, D., Hampson, S. & Aguera y 
+Arcas, B. Communication-efficient learning of deep networks 
+from decentralized data. In Proc. 20th International Conf. Artificial 
+Intelligence and Statistics (AISTATS) 1273–1282 (2017).
+105. Breen, L. J. et al. A co-designed systematic review and 
+meta-analysis of the efficacy of grief interventions for anxiety and 
+depression in young people. J. Affect. Disord. 335, 289–297 (2023).
+106. Khalil, S. S., Tawfik, N. S. & Spruit, M. Federated learning for 
+privacy-preserving depression detection with multilingual 
+language models in social media posts. Patterns 5, (2024).
+107. Finn, C., Abbeel, P. & Levine, S. Model-agnostic meta-learning for 
+fast adaptation of deep networks. In Proc. 34th International Conf. 
+Machine Learning (ICML) 1126–1135 (2017).
+108. Zadeh, A. B., Liang, P. P., Poria, S., Cambria, E. & Morency, L.-P. 
+Multimodal language analysis in the wild: CMU-MOSEI dataset 
+and interpretable dynamic fusion graph. In Proc. 56th Annual 
+Meeting of the Association for Computational Linguistics Vol. 1 
+(Long Papers) 2236–2246 (2018).
+109. Busso, C. et al. IEMOCAP: interactive emotional dyadic motion 
+capture database. Lang. Resour. Eval. 42, 335–359 (2008).
+110. Wray, N. R. et al. Genome-wide association analyses identify 
+44 risk variants and refine the genetic architecture of major 
+depression. Nat. Genet. 50, 668–681 (2018).
+111. Ji, Y., Zhou, Z., Liu, H. & Davuluri, R. V. DNABERT: pre-trained 
+bidirectional encoder representations from transformers model 
+for dna-language in genome. Bioinformatics 37, 2112–2120 (2021).
+112. Zhou, Z., Ji, Y., Li, W., Dutta, P., Davuluri, R. V. & Liu, H. 
+DNABERT-2: efficient foundation model and benchmark for 
+multi-species genomes. Preprint at https://openreview.net/
+forum?id=oMLQB4EZE1 (2024).
+113. Thapaliya, B., Calhoun, V. D. & Liu, J. Environmental and 
+genome-wide association study on children anxiety and 
+depression. In 2021 IEEE International Conf. Bioinformatics and 
+Biomedicine (BIBM) 2330–2337 (IEEE, 2021).
+114. Thapaliya, B. et al. Cross-continental environmental and 
+genome-wide association study on children and adolescent 
+anxiety and depression. Front. Psychiatry 15, 1384298 (2024).
+115. Kim, H., Cheon, E., Bai, D., Lee, Y. & Koo, B. Stress and heart rate 
+variability: a meta-analysis and review of the literature. Psychiatry 
+Investig 15, 235–245 (2018).
+<<PAGE 18>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+116. Thapaliya, B. et al. DSAM: a deep learning framework for 
+analyzing temporal and spatial dynamics in brain networks. Med. 
+Image Anal. 103462 (2025).
+117. Chen, J. et al. Dynamic fusion of genomics and functional 
+network connectivity in UK biobank reveals static and 
+time-varying SNP manifolds. Preprint at medRxiv https://doi.
+org/10.1101/2024.01.09.24301013 (2024).
+118. Neverova, N., Wolf, C., Taylor, G. & Nebout, F. ModDrop: adaptive 
+multi-modal gesture recognition. IEEE Trans. Pattern Anal. Mach. 
+Intell. 38, 1692–1706 (2016).
+119. Ma, Z., Liu, H., Wang, Y., Zhang, Z. & Wang, F. SMIL: multimodal 
+learning with missing modalities. In Proc. AAAI Conf. Artificial 
+Intelligence Vol. 35, 11508–11516 (2021).
+120. Wise, T., Radua, J. & Via, E. et al. Common and distinct patterns 
+of grey-matter volume alteration in major depression and 
+bipolar disorder: evidence from voxel-based meta-analysis. Mol. 
+Psychiatry 22, 1455–1463 (2017).
+121. Zhuang, L., Wayne, L., Ya, S. & Zhao, J. A robustly optimized BERT 
+pre-training approach with post-training. In Proc. 20th Chinese 
+National Conference on Computational Linguistics 1218–1227 
+(Chinese Information Processing Society of China, 2021).
+122. De Choudhury, M., Gamon, M., Counts, S. & Horvitz, E. Predicting 
+depression via social media. In Proc. International AAAI Conf. Web 
+and Social Media Vol. 7, 128–137 (2013).
+123. Andalibi, N., Ozturk, P. & Forte, A. Sensitive self-disclosures, 
+responses, and social support on Instagram: the case of 
+#depression. In Proc. 2017 ACM Conf. Computer Supported 
+Cooperative Work and Social Computing 1485–1500  
+(ACM, 2017).
+124. Conneau, A. & Lample, G. Cross-lingual language model 
+pretraining. Adv. Neural Inf. Process. Syst. Vol 32 (eds. Wallach, H. 
+et al) https://proceedings.neurips.cc/paper_files/paper/2019/file/
+c04c19c2c2474dbf5f7ac4372c5b9af1-Paper.pdf (2019).
+125. Yamaguchi, A., Villavicencio, A. & Aletras, N. An empirical study 
+on cross-lingual vocabulary adaptation for efficient language 
+model inference. In Findings of the Assoc. Computational 
+Linguistics: EMNLP 2024 6760–6785 (Association for 
+Computational Linguistics, 2024); https://doi.org/10.18653/
+v1/2024.findings-emnlp.396
+126. Baevski, A., Zhou, H., Mohamed, A. & Auli, M. wav2vec 2.0: a 
+framework for self-supervised learning of speech representations. 
+In Adv. Neural Inf. Process. Syst. Vol. 33 12449–12460 (Curran 
+Associates, 2020).
+127. Hsu, W.-N., Bolte, B., Tsai, Y.-H. H. et al. HuBERT: Self-supervised 
+speech representation learning by masked prediction of hidden 
+units. IEEE/ACM Trans. Audio Speech Lang. Process. 29,  
+3451–3460 (2021).
+128. Flores, R., Tlachac, M., Shrestha, A. & Rundensteiner, E. A. 
+WavFace: a multimodal transformer-based model for depression 
+screening. IEEE J. Biomed. Health Inform. https://doi.org/10.1109/
+JBHI.2025.3529348 (2025).
+129. Radford, A., Kim, J. W., Hallacy, C., Ramesh, A., Goh, G., Agarwal, S.,  
+Sastry, G., Askell, A., Mishkin, P., Clark, J., Krueger, G. & Sutskever, I.  
+Learning transferable visual models From natural language 
+supervision. In Proc. 38th International Conf. Machine Learning 
+(PMLR) 8748–8763 (2021).
+130. Zafar, A., Aftab, D., Qureshi, R., Wang, Y. & Yan, H. 
+Multi-explainable TemporalNet: an interpretable multimodal 
+approach using temporal convolutional network for user-level 
+depression detection. In 2024 IEEE/CVF Conf. Computer Vision 
+and Pattern Recognition Workshops (CVPRW) 2258–2265 (IEEE, 
+2024); https://doi.org/10.1109/CVPRW63382.2024.00231
+131. Lin, Z., Feng, M., dos Santos, C. N. et al. A structured self-attentive 
+sentence embedding. In Proc. International Conf. Learning 
+Representations (ICLR) 1142–1156 (Curran Associates, 2017).
+132. Wu, Z. et al. A comprehensive survey on graph neural networks. 
+IEEE Trans. Neural Netw. Learn. Syst. 32, 4–24 (2021).
+133. Edge, D. et al. From local to global: a graph RAG approach to 
+query-focused summarization. Preprint at https://arxiv.org/
+abs/2404.16130 (2024).
+134. Chen, T., Kornblith, S., Norouzi, M. & Hinton, G. A simple framework 
+for contrastive learning of visual representations. In Proc. 37th 
+International Conf. Machine Learning (ICML) 1597–1607 (2020).
+135. Rudin, C. Stop explaining black box machine learning models for 
+high-stakes decisions and use interpretable models instead. Nat. 
+Mach. Intell. 1, 206–215 (2019).
+136. Mosca, E., Szigeti, F., Tragianni, S., Gallagher, D. & Groh, 
+G. SHAP-based explanation methods: a review for NLP 
+interpretability. In Proc. 29th Int. Conf. Computational Linguistics 
+(COLING 2022) (eds. Calzolari, N. et al.) 4593–4603 (International 
+Committee on Computational Linguistics, 2022).
+137. Garreau, D. & Luxburg, U. Explaining the explainer: a first 
+theoretical analysis of LIME. In International Conf. Artificial 
+Intelligence and Statistics 1287–1296 (PMLR, 2020).
+138. Lundberg, S. M. & Lee, S.-I. A unified approach to interpreting 
+model predictions. In Adv. Neural Inf. Process. Syst. Vol. 30 (eds. 
+Guyon, I. et al.) 4768–4777 (Curran Associates, 2017).
+139. Ukwuoma, C. C. et al. Enhancing histopathological medical image 
+classification for early cancer diagnosis using deep learning and 
+explainable AI-LIME & SHAP. Biomed. Signal Process. Control. 
+100, 107014 (2025).
+140. Nahiduzzaman, M. et al. A hybrid explainable model based 
+on advanced machine learning and deep learning models for 
+classifying brain tumors using MRI images. Sci. Rep. 15, 1649 
+(2025).
+141. Lundberg, S. M. et al. Explainable machine-learning predictions 
+for the prevention of hypoxaemia during surgery. Nat. Biomed. 
+Eng. 2, 749–760 (2018).
+142. Yang, C., Rangarajan, A. & Ranka, S. Visual explanations from 
+deep 3D convolutional neural networks for Alzheimer’s disease 
+classification. In AMIA Annual Symposium Proc. 2018 1571–1580 
+(2018).
+143. Raab, D., Theissler, A. & Spiliopoulou, M. XAI4EEG: spectral and 
+spatio-temporal explanation of deep learning-based seizure 
+detection in EEG time series. Neural Comput. Appl. 35,  
+10051–10068 (2023).
+144. Qureshi, S. A., Saha, S., Hasanuzzaman, M. & Dias, G. Multitask 
+representation learning for multimodal estimation of depression 
+level. IEEE Intell. Syst. 34, 45–52 (2019).
+145. Liu, X., Shen, H., Li, H., Tao, Y. & Yang, M. Multimodal depression 
+detection based on self-attention network with facial expression 
+and pupil. IEEE Trans. Comput. Soc. Syst. https://doi.org/10.1109/
+TCSS.2024.3405949 (2024).
+146. Ceccarelli, F. & Mahmoud, M. Multimodal temporal machine 
+learning for bipolar disorder and depression recognition. Pattern 
+Anal. Appl. 25, 493–504 (2022).
+147. Afzal Aghaei, A. & Khodaei, N. Automated depression recognition 
+using multimodal machine learning: a study on the DAIC-WOZ 
+dataset. Comput. Math. Comput. Model. Appl. 2, 45–53 (2023).
+148. Flores, R., Tlachac, M., Toto, E. & Rundensteiner, E. AudiFace: 
+multimodal deep learning for depression screening. In Proc. 7th 
+Machine Learning for Healthcare Conf., Proc. Machine Learning 
+Research Vol. 182 (eds. Lipton, Z. et al.) 609–630 (PMLR, 2022).
+149. Tao, Y., Yang, M., Li, H., Wu, Y. & Hu, B. DepMSTAT: multimodal 
+spatio-temporal attentional transformer for depression detection. 
+IEEE Trans. Knowl. Data Eng. 36, 2956–2966 (2024).
+150. Li, Y. et al. FPT-former: a flexible parallel transformer of 
+recognizing depression by using audiovisual expert-knowledge- 
+based multimodal measures. Int. J. Intell. Syst. 2024, 1564574 
+(2024).
+<<PAGE 19>>
+Nature Mental Health
+Review article https://doi.org/10.1038/s44220-026-00632-6
+151. Zhang, L. et al. DepITCM: an audio-visual method for detecting 
+depression. Front. Psychiatry 15, 1466507 (2025).
+152. Mohammad, F. & Mansoor, K. M. A. MDD: a unified multimodal 
+deep learning approach for depression diagnosis based  
+on text and audio speech. Comput. Mater. Continua 81,  
+(2024).
+153. Zhang, Z., Lin, W., Liu, M. & Mahmoud, M. Multimodal deep 
+learning framework for mental disorder recognition. In 15th IEEE 
+International Conf. Automatic Face and Gesture Recognition (FG 
+2020) 344–350 (IEEE, 2020).
+154. Ye, J., Zhang, J. & Shan, H. DepMamba: progressive fusion Mamba 
+for multimodal depression detection. In ICASSP 2025—2025 
+IEEE International Conf. Acoustics, Speech and Signal Processing 
+https://doi.org/10.1109/ICASSP49660.2025.10889975 (IEEE, 
+2025).
+155. Cohan, A., Desmet, B., Yates, A., Soldaini, L., MacAvaney, S. & 
+Goharian, N. SMHD: a large-scale resource for exploring online 
+language usage for multiple mental health conditions. In Proc. 
+27th International Conf. Computational Linguistics 1485–1497 
+(Association for Computational Linguistics, 2018).
+156. Rastogi, A., Liu, Q. & Cambria, E. Stress detection from social 
+media articles: new dataset benchmark and analytical study. In 
+2022 International Joint Conf. Neural Networks (IJCNN) 1–8  
+(IEEE, 2022).
+Author contributions
+T.L., L.C. and Z.Q. contributed equally. T.L.: literature review/collection, 
+drafting and revision, and figures. L.C.: literature collection and 
+figures. Z.Q.: literature collection and tables. Yiran Wang: figures. 
+W.N., Y.W.L., Yuchen Wang and H.Z.: literature collection. W.C.C., M.T. 
+and Z.Z.: supervision and review. L.X. and K.-C.W.: project conception, 
+overall supervision, major revision and responsibility for the paper.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Supplementary information The online version contains supplementary 
+material available at https://doi.org/10.1038/s44220-026-00632-6.
+Correspondence and requests for materials should be addressed to 
+LI Xiangtao or Ka-Chun Wong.
+Peer review information Nature Mental Health thanks Mohsen Sadat 
+Shahabi and the other, anonymous, reviewer(s) for their contribution 
+to the peer review of this work.
+Reprints and permissions information is available at  
+www.nature.com/reprints.
+Publisher’s note Springer Nature remains neutral with regard to 
+jurisdictional claims in published maps and institutional affiliations.
+Springer Nature or its licensor (e.g. a society or other partner) holds 
+exclusive rights to this article under a publishing agreement with 
+the author(s) or other rightsholder(s); author self-archiving of the 
+accepted manuscript version of this article is solely governed by the 
+terms of such publishing agreement and applicable law.
+© Springer Nature America, Inc. 2026
+<<PAGE 20>>
+
+<<PAGE 21>>
+
+<<PAGE 22>>

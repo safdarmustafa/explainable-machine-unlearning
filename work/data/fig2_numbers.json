@@ -1,0 +1,194 @@
+{
+ "mu_per_year": {
+  "2016": 1,
+  "2017": 7,
+  "2018": 7,
+  "2019": 14,
+  "2020": 30,
+  "2021": 27,
+  "2022": 58,
+  "2023": 107,
+  "2024": 259,
+  "2025": 414,
+  "2026": 519
+ },
+ "core_per_year": {
+  "2016": 0,
+  "2017": 0,
+  "2018": 0,
+  "2019": 0,
+  "2020": 1,
+  "2021": 1,
+  "2022": 2,
+  "2023": 3,
+  "2024": 15,
+  "2025": 40,
+  "2026": 55
+ },
+ "n_mu": 1502,
+ "n_mu_xai": 556,
+ "n_core": 117,
+ "n_text_corpus": 208,
+ "top_terms": [
+  [
+   "unlearning",
+   840
+  ],
+  [
+   "model",
+   807
+  ],
+  [
+   "data",
+   340
+  ],
+  [
+   "machine",
+   229
+  ],
+  [
+   "concept",
+   226
+  ],
+  [
+   "knowledge",
+   223
+  ],
+  [
+   "training",
+   134
+  ],
+  [
+   "language",
+   119
+  ],
+  [
+   "information",
+   112
+  ],
+  [
+   "llm",
+   112
+  ],
+  [
+   "forgetting",
+   107
+  ],
+  [
+   "attack",
+   105
+  ],
+  [
+   "learning",
+   105
+  ],
+  [
+   "forget",
+   94
+  ],
+  [
+   "privacy",
+   94
+  ]
+ ],
+ "top_phrases": [
+  [
+   "machine unlearning",
+   165
+  ],
+  [
+   "language model",
+   113
+  ],
+  [
+   "diffusion model",
+   64
+  ],
+  [
+   "machine learning",
+   61
+  ],
+  [
+   "training data",
+   60
+  ],
+  [
+   "llm unlearning",
+   45
+  ],
+  [
+   "concept erasure",
+   45
+  ],
+  [
+   "neural network",
+   35
+  ],
+  [
+   "unlearned model",
+   33
+  ],
+  [
+   "machine learning model",
+   30
+  ],
+  [
+   "model utility",
+   27
+  ],
+  [
+   "unlearning algorithms",
+   26
+  ],
+  [
+   "trained model",
+   25
+  ],
+  [
+   "membership inference",
+   23
+  ],
+  [
+   "model unlearning",
+   22
+  ]
+ ],
+ "lda_topics": [
+  [
+   "concept",
+   "diffusion",
+   "erasure",
+   "visual"
+  ],
+  [
+   "feature",
+   "sparse",
+   "concept",
+   "autoencoders"
+  ],
+  [
+   "forgetting",
+   "forget",
+   "influence",
+   "retraining"
+  ],
+  [
+   "attack",
+   "attribution",
+   "network",
+   "privacy"
+  ],
+  [
+   "representations",
+   "internal",
+   "gradient",
+   "feature"
+  ],
+  [
+   "graph",
+   "federated",
+   "privacy",
+   "systems"
+  ]
+ ]
+}
