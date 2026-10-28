@@ -1,0 +1,209 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1.5cm,top=1.3cm,bottom=1.4cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\usepackage{amssymb,xcolor,graphicx,tikz,array,tabularx,enumitem,booktabs}
+\usepackage[most]{tcolorbox}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist{nosep,leftmargin=1.1em,itemsep=1.5pt}
+
+\definecolor{navy}{HTML}{1E3A68}
+\definecolor{blu}{HTML}{2563EB}
+\definecolor{org}{HTML}{EA580C}
+\definecolor{grn}{HTML}{059669}
+\definecolor{pur}{HTML}{7C3AED}
+\definecolor{red}{HTML}{DC2626}
+\definecolor{gry}{HTML}{475569}
+\definecolor{bgl}{HTML}{F1F5F9}
+
+\newtcolorbox{card}[2][]{enhanced,colback=#2!6,colframe=#2,boxrule=0.8pt,arc=3pt,
+  left=6pt,right=6pt,top=4pt,bottom=4pt,fonttitle=\bfseries\small,coltitle=white,
+  colbacktitle=#2,title={#1}}
+\newcommand{\stat}[3]{\begin{tikzpicture}\node[fill=#3,rounded corners=3pt,text=white,minimum width=2.25cm,minimum height=1.25cm,align=center,inner sep=2pt]{\Large\bfseries #1\\[-1pt]\scriptsize #2};\end{tikzpicture}}
+\newcommand{\tagg}[2]{\tikz[baseline=(t.base)]\node[fill=#1,text=white,rounded corners=2pt,inner sep=2pt,font=\scriptsize\bfseries](t){#2};}
+
+\begin{document}
+
+% ======================================================= PAGE 1
+\begin{tcolorbox}[enhanced,colback=navy,colframe=navy,arc=4pt,left=10pt,right=10pt,top=8pt,bottom=8pt]
+\color{white}
+{\scriptsize\bfseries PAPER OVERVIEW \textbullet{} HINGLISH \textbullet{} SUPERVISOR MEETING KE LIYE}\\[3pt]
+{\LARGE\bfseries Trust but verify machine unlearning}\\[1pt]
+{\large with explainable artificial intelligence}\\[4pt]
+{\small Narrative Review \textbullet{} Safdar Mustafa, Dayam Nadeem, Shahab Saquib Sohail (Jamia Hamdard)}
+\end{tcolorbox}
+
+\vspace{4pt}
+\begin{card}[Ek line mein paper kya kehta hai]{blu}
+\textbf{Machine unlearning} = trained model se kisi data, concept ya knowledge ko \emph{bina poora retrain kiye} hatana (GDPR, copyright, AI safety ki wajah se zaroori).
+\textbf{Problem:} model output tests pass kar leta hai, lekin knowledge andar \emph{representations} mein reh jaati hai aur fine-tuning se wapas aa jaati hai.
+\textbf{Hamara paper:} Explainable AI (XAI) unlearning ko \emph{localize, guide, verify aur stress-test} karne mein kaise madad karta hai, aur kyun \textbf{``explanation badal gaya'' ka matlab ``data delete ho gaya'' nahi hai}.
+\end{card}
+
+\vspace{3pt}
+\centering
+\stat{31}{pages}{navy}\hfill
+\stat{157}{references}{blu}\hfill
+\stat{116}{core studies}{org}\hfill
+\stat{1,859}{records screened}{grn}\hfill
+\stat{5 + 4}{figures + tables}{pur}\hfill
+\stat{324/324}{citations checked}{red}
+\raggedright
+
+\vspace{6pt}
+{\large\bfseries\color{navy} Paper ka flow (sections ek nazar mein)}\\[2pt]
+\begin{tikzpicture}[node distance=0.25cm and 0.2cm,
+  b/.style={draw=#1,fill=#1!8,thick,rounded corners=3pt,align=center,text width=2.6cm,minimum height=1.9cm,font=\footnotesize},
+  a/.style={-{Stealth[length=5pt]},thick,gry}]
+\node[b=navy](s1){\textbf{1. Introduction}\\problem, gap, Fig.\,1--2};
+\node[b=blu,right=of s1](s2){\textbf{2. Explanation modalities}\\4 XAI families};
+\node[b=pur,right=of s2](s3){\textbf{\mbox{3. Fundamentals}}\\maths, 8 MU methods, Fig.\,3};
+\node[b=org,right=of s3](s4){\textbf{4. XAI for MU}\\guide, verify, integrate; Table\,1};
+\node[b=grn,right=of s4](s5){\textbf{5. Benchmarks}\\16 datasets, Tables\,2--4};
+\node[b=red,right=of s5](s6){\textbf{6. Future challenges}\\Fig.\,4--5};
+\draw[a](s1)--(s2);\draw[a](s2)--(s3);\draw[a](s3)--(s4);\draw[a](s4)--(s5);\draw[a](s5)--(s6);
+\node[below=0.25cm of s4,draw=gry,fill=bgl,rounded corners=3pt,font=\footnotesize,text width=17.4cm,align=center,xshift=-1.4cm](c){\textbf{7. Conclusion:} explainability = forgetting ka \emph{ek} saboot, poora saboot nahi. Benchmarks, recovery tests aur causal methods ki zaroorat.};
+\end{tikzpicture}
+
+\vspace{5pt}
+\vspace{4pt}
+{\large\bfseries\color{navy} Teen cheezein jo yaad rakhni hain}\\[3pt]
+\begin{tcbraster}[raster columns=3,raster equal height,raster column skip=6pt]
+\begin{card}[1. Lifecycle (6 roles)]{blu}\footnotesize
+XAI unlearning ke har stage par aata hai:\\
+\tagg{blu}{Localize}\ \tagg{blu}{Guide}\ \tagg{blu}{Monitor}\\[1pt]
+\tagg{blu}{Diagnose}\ \tagg{blu}{Verify}\ \tagg{blu}{Stress-test}\\[2pt]
+Yahi paper ki main framing hai (Fig.\,1d).
+\end{card}
+\begin{card}[2. Evidence ke 7 channels]{org}\footnotesize
+Equation (2): $\mathcal{E}_{MU}$ =\\
+Behaviour, XAI ($\Delta_E$), Representation, Privacy, Recovery, Reference, Formal.\\[2pt]
+Koi \textbf{ek metric} kaafi nahi hai, sab ko \textbf{milakar} dekhna padta hai (Fig.\,5 ka centre).
+\end{card}
+\begin{card}[3. Sabse bada finding]{red}\footnotesize
+Output pe model ``bhool gaya'' lagta hai, par andar nahi:\\[1pt]
+\textbullet{} SalUn: linear probe forgotten class \textbf{92.57\%} recover karta hai (retrained model: 77.35\%).\\
+\textbullet{} RMU: sirf 5 samples pe fine-tune karne se WMDP-Bio \textbf{29.9\% $\rightarrow$ 62.4\%}.
+\end{card}
+\end{tcbraster}
+
+\vspace{6pt}
+\vspace{4pt}
+{\large\bfseries\color{navy} Paper ka main argument, ek picture mein}\\[6pt]
+\begin{tikzpicture}[font=\footnotesize,
+  t/.style={draw=#1,fill=#1!10,very thick,rounded corners=4pt,minimum height=2.0cm,text width=3.55cm,align=center},
+  a/.style={-{Stealth[length=6pt]},very thick,gry}]
+\node[t=grn](o){\textbf{Output test}\\forget acc. $\approx$ 0\\\textcolor{grn}{\large\bfseries ``bhool gaya'' \checkmark}};
+\node[t=red,right=0.55cm of o](r){\textbf{Representation test}\\linear probe / SAE\\\textcolor{red}{\large\bfseries knowledge andar hai}};
+\node[t=red,right=0.55cm of r](c){\textbf{Recovery test}\\fine-tune / attack\\\textcolor{red}{\large\bfseries wapas aa gaya}};
+\node[t=navy,right=0.55cm of c](e){\textbf{Isliye}\\XAI + 7 evidence channels milakar = \textbf{trust but verify}};
+\draw[a](o)--(r);\draw[a](r)--(c);\draw[a](c)--(e);
+\end{tikzpicture}
+
+
+\vspace{10pt}
+\begin{card}[Supervisor ko 30 second mein kaise samjhayein]{navy}\small
+``Sir, unlearning ke baad model output pe sab theek dikhta hai, lekin kai studies dikhati hain ki knowledge model ke andar reh jaati hai aur wapas aa sakti hai. Hamara review dikhata hai ki explainable AI isko \textbf{dhoondhne (localize)}, \textbf{target karke hatane (guide)} aur \textbf{check karne (verify, stress-test)} mein kaise madad karta hai. Saath mein hum yeh bhi kehte hain ki explanation akela proof nahi hai; isliye hum 7 evidence channels ko milakar dekhne ka framework aur aage ki research directions dete hain.''
+\end{card}
+\newpage
+% ======================================================= PAGE 2
+{\Large\bfseries\color{navy} Section-by-section: kya likha, kya dikhaya}\\[4pt]
+\renewcommand{\arraystretch}{1.45}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.9cm}@{}}
+\toprule
+\textbf{Section} & \textbf{Hamne kya kiya (simple words mein)} & \textbf{Supervisor ko 1 line} \\
+\midrule
+\textcolor{navy}{\textbf{Introduction}} & GDPR/copyright/WMDP se motivation. Exact vs certified vs approximate unlearning. Output metrics (forget acc, retain acc, MIA) ki kami. Pichle surveys se farq: hum \emph{XAI $\times$ MU interface} pe focus karte hain. Literature stats (Fig.\,2) aur ``core study'' ki definition. & ``Unlearning ho gaya ya sirf chhup gaya? Isliye XAI chahiye.'' \\
+\textcolor{blu}{\textbf{Explanation modalities}} & 4 families: (1) attribution/saliency (LIME, SHAP, Grad-CAM, weight saliency), (2) influence functions (training data tracing), (3) concept-based (TCAV, LEACE), (4) representation + mechanistic (probes, SAE, circuits). Har ek ka fayda + limitation. & ``Har XAI family model ki ek alag layer dikhati hai.'' \\
+\textcolor{pur}{\textbf{Fundamentals}} & Formal setup: $D = D_r \cup D_f$, $M$, $M_u$, $M_r$. Equation (1): $\Delta_E$ = explanation mein badlaav. Verification vs auditing vs certification ka farq. 8 unlearning mechanisms (sharding, gradient ascent, distillation, influence, pruning/saliency, task vectors, activation intervention, expert editing), har ek mein XAI kahan fit hota hai. Fig.\,3 = TOFU ka worked example. & ``Bada $\Delta_E$ = model badla; iska matlab yeh nahi ki data gaya.'' \\
+\textcolor{org}{\textbf{XAI for MU}} (main section) & 3 parts: \textbf{Guided} (XAI se target dhoondhna aur update karna: SalUn, WAGLE, SEUF, EXACT, SAeUron, CLUE), \textbf{Verification} (attribution maps, linear probes, SAE restoration, recovery attacks), \textbf{Integrated} (circuits poore lifecycle mein). Table\,1 = 20 representative studies. & ``Localization helpful hai, par causally guaranteed nahi (Lee 2025, Hase 2023).'' \\
+\textcolor{grn}{\textbf{Benchmarks}} & 16 datasets ka table (CIFAR, CelebA, TOFU, MUSE, WMDP, RWKU, R-TOFU, I2P, UnlearnCanvas, EMMA, LU-500, MLLMU-Bench, CLEAR, UnLOK-VQA, PRMU) links ke saath. Table\,3--4 = reported results (vision + LLM), ranking nahi. & ``Zyada tar benchmarks sirf output-level hain.'' \\
+\textcolor{red}{\textbf{Future challenges}} & Fig.\,4: challenges (evidence 1--7, model A--C, governance ring). Fig.\,5: har challenge ki research direction, same IDs. Privacy leakage, black-box auditing, sequential requests, faithfulness, LLM/diffusion/multimodal, evidence fusion, causal methods, governance. & ``Ek universal metric nahi, evidence fusion chahiye.'' \\
+\textbf{Conclusion} & Explainability ek saboot hai, deletion ka proof nahi. Open benchmarks, recovery-aware evaluation, privacy-preserving audit explanations. & ``Assurance science of forgetting.'' \\
+\bottomrule
+\end{tabularx}
+\normalsize
+
+\vspace{8pt}
+\begin{tcbraster}[raster columns=2,raster equal height,raster column skip=8pt]
+\begin{card}[Literature kaise collect kiya (Supp.\ Note 1)]{grn}\footnotesize
+\begin{tikzpicture}[x=1cm,y=0.5cm,font=\scriptsize\bfseries,text=white]
+\fill[grn!90](0,3)--(7.4,3)--(6.9,2.1)--(0.5,2.1)--cycle; \node at (3.7,2.55){1,859 records (OpenAlex + arXiv, 13 Oct 2026)};
+\fill[grn!75](0.5,2.0)--(6.9,2.0)--(6.4,1.1)--(1.0,1.1)--cycle; \node at (3.7,1.55){598 flagged (unlearning + XAI term)};
+\fill[grn!60](1.0,1.0)--(6.4,1.0)--(5.9,0.1)--(1.5,0.1)--cycle; \node at (3.7,0.55){208 selected records (207 studies)};
+\fill[org](1.5,0.0)--(5.9,0.0)--(5.75,-0.9)--(1.65,-0.9)--cycle; \node[font=\tiny\bfseries] at (3.7,-0.45){116 core studies (Supp.\ Table 1)};
+\end{tikzpicture}\\[2pt]
+Narrative review hai, systematic nahi. Isliye PRISMA ki zaroorat nahi (Tanveer sir ke dono papers mein bhi nahi hai).
+\end{card}
+\begin{card}[Quality control jo hamne kiya]{pur}\footnotesize
+\begin{itemize}
+\item Saare \textbf{324 citation instances} source paper se match kiye (3 passes). Sheet: \texttt{citation\_verification.xlsx}.
+\item Table 3--4 ke numbers \textbf{original tables se recompute} kiye.
+\item Dataset numbers official pages se check (CelebA, WMDP, TOFU \ldots).
+\item Bibliography Crossref/arXiv/PMLR se verify; galat authors aur venues theek kiye.
+\item Duplicate study (Sommer 2020 = Athena 2022) hataya $\rightarrow$ 116 core.
+\end{itemize}
+\end{card}
+\end{tcbraster}
+
+\newpage
+% ======================================================= PAGE 3
+{\Large\bfseries\color{navy} Figures \& tables ek nazar mein}\\[4pt]
+\begin{tcbraster}[raster columns=2,raster equal height,raster column skip=8pt]
+\begin{card}[Fig.\,1 \textbar\ 5 building blocks]{navy}\centering
+\includegraphics[height=4.6cm]{../../overleaf_outline/figures/fig1_overview.png}\\[2pt]
+\raggedright\footnotesize targets, XAI families, intervention loci, lifecycle roles, evidence
+\end{card}
+\begin{card}[Fig.\,5 \textbar\ future directions]{grn}\centering
+\includegraphics[height=4.6cm]{../../overleaf_outline/figures/fig5_roadmap.png}\\[2pt]
+\raggedright\footnotesize Fig.\,4 ke challenges ke same IDs (1--7, A, B, C, G)
+\end{card}
+\end{tcbraster}
+\begin{tcbraster}[raster columns=3,raster equal height,raster column skip=6pt]
+\begin{card}[Fig.\,2 \textbar\ literature stats]{blu}\centering
+\includegraphics[height=2.5cm]{../../overleaf_outline/figures/fig2_landscape.png}
+\end{card}
+\begin{card}[Fig.\,3 \textbar\ TOFU example]{org}\centering
+\includegraphics[width=\linewidth,height=2.5cm,keepaspectratio]{../../overleaf_outline/figures/fig3_pipeline.png}
+\end{card}
+\begin{card}[Fig.\,4 \textbar\ challenges map]{red}\centering
+\includegraphics[height=2.5cm]{../../overleaf_outline/figures/fig4_challenges.png}
+\end{card}
+\end{tcbraster}
+\vspace{2pt}
+{\scriptsize \tagg{navy}{Table 1} 20 representative studies \quad \tagg{grn}{Table 2} 16 benchmark datasets + links \quad \tagg{org}{Table 3} vision results (SalUn, probes) \quad \tagg{red}{Table 4} LLM results (TOFU, WMDP) \quad \tagg{pur}{Supp.} Note 1 + Fig.\,1 + Table 1 (116 studies)}
+
+\vspace{8pt}
+{\Large\bfseries\color{navy} Supervisor ke possible sawaal \& jawab}\\[3pt]
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{5.3cm} >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Sawaal} & \textbf{Jawab} \\
+\midrule
+Pichle surveys se naya kya hai? & Pichle surveys unlearning algorithms, LLM unlearning ya verification cover karte hain. Hum specifically \textbf{XAI aur MU ke interface} pe hain: 6 lifecycle roles + 7 evidence channels ka framing. \\
+Systematic review kyun nahi? PRISMA? & Narrative review hai (template jaisa). Phir bhi search, screening aur counts transparent hain (Supp.\ Note 1), limitation bhi likhi hai. \\
+``Core study'' kya hai? & Jahan explanation method se unlearning ko localize, guide, monitor, diagnose, verify ya stress-test kiya gaya, ya unlearning se model explain kiya gaya. 116 aisi studies. \\
+Kya explanation se deletion prove hota hai? & Nahi. Yahi paper ka central argument hai: $\Delta_E$ bada = model badla, par data gaya ya nahi, iske liye representation + recovery + reference tests chahiye. \\
+Tables 3--4 mein methods compare kyun nahi? & Har study ka model, split aur metric alag hai. Isliye values ``as reported'' hain, ranking nahi. Caption mein clearly likha hai. \\
+Itne preprints kyun? & Field bahut naya hai (116 mein se 95 studies 2025--26 ki). Jahan peer-reviewed version mila, wahi cite kiya (ICML, ICLR, NeurIPS, AAAI \ldots). \\
+Localization pe bharosa kar sakte hain? & Pura nahi. Lee 2025 aur Hase 2023 dikhate hain ki localized parameters hi effective hon, zaroori nahi. Isliye causal/interventional tests chahiye (Future section). \\
+Target journal? & Nature-style template follow kiya hai; Nature MI, ACM CSUR ya TPAMI ke liye adapt ho sakta hai. \\
+\bottomrule
+\end{tabularx}
+\normalsize
+
+\vspace{8pt}
+\begin{card}[Abhi bacha hua kaam]{gry}\small
+\tagg{red}{1} Baaki 2 authors (Mohammad Nadeem, AMU; King Faisal University author) \quad
+\tagg{red}{2} Author contributions \quad
+\tagg{red}{3} Supplementary link \quad
+\tagg{red}{4} Fig.\,3 ka final draw.io version \quad
+\tagg{red}{5} Naya title paper.tex mein \quad
+\tagg{red}{6} Target journal decide karna
+\end{card}
+
+\end{document}

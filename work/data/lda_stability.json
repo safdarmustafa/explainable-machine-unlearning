@@ -1,0 +1,152 @@
+{
+ "n_docs": 208,
+ "vocab": 1019,
+ "settings": {
+  "K": 6,
+  "min_df": 4,
+  "max_df": 0.35,
+  "max_iter": 150,
+  "learning_method": "batch",
+  "seed_shown": 1
+ },
+ "topics": [
+  {
+   "topic": "T1",
+   "top4": [
+    "concept",
+    "diffusion",
+    "erasure",
+    "visual"
+   ],
+   "top10": [
+    "adversarial",
+    "benchmark",
+    "concept",
+    "diffusion",
+    "erased",
+    "erasure",
+    "evaluation",
+    "multimodal",
+    "text-to-image",
+    "visual"
+   ],
+   "recurs_in": 13,
+   "of": 19
+  },
+  {
+   "topic": "T2",
+   "top4": [
+    "feature",
+    "sparse",
+    "concept",
+    "autoencoders"
+   ],
+   "top10": [
+    "activations",
+    "autoencoders",
+    "concept",
+    "feature",
+    "forgetting",
+    "interpretable",
+    "localization",
+    "parameters",
+    "sae",
+    "sparse"
+   ],
+   "recurs_in": 3,
+   "of": 19
+  },
+  {
+   "topic": "T3",
+   "top4": [
+    "forgetting",
+    "forget",
+    "influence",
+    "retraining"
+   ],
+   "top10": [
+    "evaluation",
+    "forget",
+    "forgetting",
+    "influence",
+    "removal",
+    "retain",
+    "retraining",
+    "set",
+    "unlearned",
+    "utility"
+   ],
+   "recurs_in": 0,
+   "of": 19
+  },
+  {
+   "topic": "T4",
+   "top4": [
+    "attack",
+    "attribution",
+    "network",
+    "privacy"
+   ],
+   "top10": [
+    "attack",
+    "attribution",
+    "class",
+    "deep",
+    "explanation",
+    "inference",
+    "membership",
+    "network",
+    "privacy",
+    "sample"
+   ],
+   "recurs_in": 0,
+   "of": 19
+  },
+  {
+   "topic": "T5",
+   "top4": [
+    "representations",
+    "internal",
+    "gradient",
+    "feature"
+   ],
+   "top10": [
+    "current",
+    "erasure",
+    "feature",
+    "gradient",
+    "internal",
+    "probing",
+    "representation-level",
+    "representations",
+    "residual",
+    "target"
+   ],
+   "recurs_in": 0,
+   "of": 19
+  },
+  {
+   "topic": "T6",
+   "top4": [
+    "graph",
+    "federated",
+    "privacy",
+    "systems"
+   ],
+   "top10": [
+    "efficient",
+    "feature",
+    "federated",
+    "graph",
+    "influence",
+    "interpretability",
+    "privacy",
+    "removal",
+    "survey",
+    "systems"
+   ],
+   "recurs_in": 0,
+   "of": 19
+  }
+ ]
+}

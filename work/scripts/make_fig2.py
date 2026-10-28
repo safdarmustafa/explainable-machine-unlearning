@@ -61,7 +61,7 @@ problems challenge challenges paradigm known make makes making leads lead help h
 need needs non pre code available github com https http www et al""".split())
 STOP = list(ENGLISH_STOP_WORDS | EXTRA)
 # b-e use the 208 papers selected for this Review (curated, all on topic)
-sel = [dict(zip(H, r)) for r in rows[1:]]
+sel = [dict(zip(H, r)) for r in rows[1:]]   # text corpus = all 208 selected records (incl. one preprint/journal pair)
 docs = [re.sub(r"\s+", " ", (r["Title"] or "") + ". " + (r["Abstract"] or "")) for r in sel]
 docs = [re.sub(r"\(\s*[A-Za-z\-]+\s*\)", " ", d) for d in docs]   # drop "(LLMs)"-style acronyms
 docs = [re.sub(r"[^A-Za-z\- ]", " ", d).lower() for d in docs]
@@ -96,11 +96,13 @@ for k in range(K):
     topics.append([(lvocab[i], float(lda.components_[k][i])) for i in idx])
 
 # ---------- figure ----------
-fig = plt.figure(figsize=(7.2, 6.0))
-gs = fig.add_gridspec(2, 3, height_ratios=[1, 1.35], width_ratios=[1.45, 1, 1], hspace=0.35, wspace=0.6)
+fig = plt.figure(figsize=(7.2, 6.3))
+gs0 = fig.add_gridspec(2, 1, height_ratios=[1, 1.45], hspace=0.3)
+top = gs0[0].subgridspec(1, 2, width_ratios=[2.1, 1], wspace=0.12)
+bot = gs0[1].subgridspec(1, 3, width_ratios=[1.35, 1, 1.15], wspace=0.95)
 
 # a
-ax = fig.add_subplot(gs[0, :2])
+ax = fig.add_subplot(top[0, 0])
 x = np.arange(len(YEARS)); w = 0.4
 ax.bar(x - w / 2, [mu_y[y] for y in YEARS], w, color=BLUE, label="Machine unlearning (collection)")
 ax.bar(x + w / 2, [core_y[y] for y in YEARS], w, color=ORANGE, label="XAI for MU (core studies)")
@@ -112,24 +114,24 @@ ax.set_ylabel("Number of articles"); ax.legend(frameon=False, loc="upper left")
 ax.set_title("a", loc="left", fontweight="bold", fontsize=9)
 
 # c word cloud
-axc = fig.add_subplot(gs[0, 2])
+axc = fig.add_subplot(top[0, 1])
 wfreq = {vocab[i]: int(freq[i]) for i in freq.argsort()[::-1][:120]}
 cmap = matplotlib.colors.LinearSegmentedColormap.from_list("n", [NAVY, BLUE, "#72B7B2", ORANGE])
-wc = WordCloud(width=700, height=560, background_color="white", colormap=cmap, random_state=1,
+wc = WordCloud(width=900, height=820, margin=4, max_font_size=150, min_font_size=9, background_color="white", colormap=cmap, random_state=1,
                prefer_horizontal=0.9).generate_from_frequencies(wfreq)
 axc.imshow(wc, interpolation="bilinear"); axc.axis("off")
 axc.set_title("c", loc="left", fontweight="bold", fontsize=9)
 
 # b chord diagram (topics on the left arc, words on the right arc)
-axb = fig.add_subplot(gs[1, 0]); axb.set_aspect("equal"); axb.axis("off")
-axb.set_xlim(-1.3, 1.85); axb.set_ylim(-1.5, 1.5)
+axb = fig.add_subplot(bot[0, 0]); axb.set_aspect("equal"); axb.axis("off")
+axb.set_xlim(-1.25, 1.62); axb.set_ylim(-1.62, 1.62)
 words = []
 for k, t in enumerate(topics):
     for wd, v in t:
         if wd not in [w_ for w_, _ in words]: words.append((wd, k))
 def arc_positions(n, a0, a1):
     return [math.radians(a0 + (a1 - a0) * (i + 0.5) / n) for i in range(n)]
-tang = arc_positions(K, 110, 250); wang = arc_positions(len(words), 75, -75)
+tang = arc_positions(K, 110, 250); wang = arc_positions(len(words), 84, -84)
 R = 1.0
 tpos = {k: (R * math.cos(a), R * math.sin(a), a) for k, a in enumerate(tang)}
 wpos = {wd: (R * math.cos(a), R * math.sin(a), a) for (wd, _), a in zip(words, wang)}
@@ -145,13 +147,13 @@ for k, t in enumerate(topics):
         axb.add_patch(PathPatch(path, fc="none", ec=PALETTE[k], lw=0.6 + 3.0 * v / mx, alpha=0.55))
 for wd, (xw, yw, a) in wpos.items():
     axb.plot([xw], [yw], "o", ms=2.5, color=GREY)
-    axb.text((R + 0.06) * math.cos(a), (R + 0.06) * math.sin(a), wd, ha="left", va="center", fontsize=5.8,
+    axb.text((R + 0.06) * math.cos(a), (R + 0.06) * math.sin(a), wd, ha="left", va="center", fontsize=5.3,
              rotation=math.degrees(a), rotation_mode="anchor", color="#333333")
 axb.set_title("b", loc="left", fontweight="bold", fontsize=9)
 
 # d, e
 for j, (data, lab, col) in enumerate([(top_terms, "d", BLUE), (top_phr, "e", ORANGE)]):
-    axx = fig.add_subplot(gs[1, 1 + j])
+    axx = fig.add_subplot(bot[0, 1 + j])
     names = [n for n, _ in data][::-1]; vals = [v for _, v in data][::-1]
     axx.barh(range(len(names)), vals, color=col, height=0.7)
     axx.set_yticks(range(len(names))); axx.set_yticklabels(names, fontsize=5.8)

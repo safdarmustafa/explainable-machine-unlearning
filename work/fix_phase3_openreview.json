@@ -1,0 +1,108 @@
+{
+ "cunningham2023sparse": {
+  "venue": null,
+  "authors": null,
+  "pdate": null,
+  "forum": "https://openreview.net/forum?id=F76bwRSLeK"
+ },
+ "torkzadehmahani2024improved": {
+  "venue": "Accepted by TMLR",
+  "authors": [
+   "Reihaneh Torkzadehmahani",
+   "Reza Nasirigerdeh",
+   "Georgios Kaissis",
+   "Daniel Rueckert",
+   "Gintare Karolina Dziugaite",
+   "Eleni Triantafillou"
+  ],
+  "pdate": "2025-10-20",
+  "forum": "https://openreview.net/forum?id=zXAVdHYPIB"
+ },
+ "rezaei2024restor": {
+  "venue": "Accepted by TMLR",
+  "authors": [
+   "Keivan Rezaei",
+   "Khyathi Chandu",
+   "Soheil Feizi",
+   "Yejin Choi",
+   "Faeze Brahman",
+   "Abhilasha Ravichander"
+  ],
+  "pdate": "2025-05-26",
+  "forum": "https://openreview.net/forum?id=BbwlJpNXgW"
+ },
+ "guo2024mechanistic": {
+  "venue": "ICML 2025 spotlightposter",
+  "authors": [
+   "Phillip Huang Guo",
+   "Aaquib Syed",
+   "Abhay Sheshadri",
+   "Aidan Ewart",
+   "Gintare Karolina Dziugaite"
+  ],
+  "pdate": "2025-05-01",
+  "forum": "https://openreview.net/forum?id=92oBV5HAGl"
+ },
+ "xu2025unlearning": {
+  "venue": "ICML 2026 regular",
+  "authors": [
+   "Xiaoyu Xu",
+   "Xiang Yue",
+   "Yang Liu",
+   "Qingqing Ye",
+   "Huadi Zheng",
+   "Peizhao Hu",
+   "Minxin Du",
+   "Haibo Hu"
+  ],
+  "pdate": "2026-04-30",
+  "forum": "https://openreview.net/forum?id=E5SVowO13b"
+ },
+ "cassano2025saemnesia": {
+  "venue": "ICML 2026 regular",
+  "authors": [
+   "Enrico Cassano",
+   "Riccardo Renzulli",
+   "Marco Nurisso",
+   "Mirko Zaffaroni",
+   "Alan Perotti",
+   "Marco Grangetto"
+  ],
+  "pdate": "2026-04-30",
+  "forum": "https://openreview.net/forum?id=Pa6EoOViOq"
+ },
+ "murata2026guda": {
+  "venue": null,
+  "authors": null,
+  "pdate": null,
+  "forum": "https://openreview.net/forum?id=5f0gw9YpZC"
+ },
+ "gao2026illusion": {
+  "venue": "AISTATS 2026 Poster",
+  "authors": [
+   "Yichen Gao",
+   "Altay Unal",
+   "Akshay Rangamani",
+   "Zhihui Zhu"
+  ],
+  "pdate": "2026-02-03",
+  "forum": "https://openreview.net/forum?id=2kwnpGKxUo"
+ },
+ "yang2025erase": {
+  "venue": null,
+  "authors": null,
+  "pdate": null,
+  "forum": "https://openreview.net/forum?id=z2zFk9jYpw"
+ },
+ "muhamed2025saes": {
+  "venue": "COLM 2025",
+  "authors": [
+   "Aashiq Muhamed",
+   "Jacopo Bonato",
+   "Mona T. Diab",
+   "Virginia Smith"
+  ],
+  "pdate": "2025-07-08",
+  "forum": "https://openreview.net/forum?id=kaPAalWAp3"
+ }
+}

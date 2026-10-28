@@ -1,0 +1,188 @@
+--- overleaf_outline/references.bib	2026-10-15 15:13:21
++++ work/fix_phase1/staged/references.bib	2026-10-15 18:51:15
+@@ -64,7 +64,8 @@
+   title     = {A Unified Approach to Interpreting Model Predictions},
+   booktitle = {Advances in Neural Information Processing Systems},
+   volume    = {30},
+-  year      = {2017}
++  year      = {2017},
++  url       = {https://proceedings.neurips.cc/paper_files/paper/2017/file/8a20a8621978632d76c43dfd28b67767-Paper.pdf}
+ }
+ 
+ @inproceedings{selvaraju2017gradcam,
+@@ -140,7 +141,7 @@
+   author    = {Lee, H. and Hwang, U. and Lim, H. and Kim, T.},
+   title     = {Does Localization Inform Unlearning? {A} Rigorous Examination of Local Parameter Attribution for Knowledge Unlearning in Language Models},
+   booktitle = {Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing},
+-  pages     = {21857--21869},
++  pages     = {21868--21880},
+   year      = {2025},
+   doi       = {10.18653/v1/2025.emnlp-main.1109}
+ }
+@@ -261,7 +262,9 @@
+   title     = {Towards Unbounded Machine Unlearning},
+   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+   volume    = {36},
+-  year      = {2023}
++  pages     = {1957--1987},
++  year      = {2023},
++  doi       = {10.52202/075280-0095}
+ }
+ 
+ @inproceedings{golatkar2020eternal,
+--- overleaf_outline/references_collected.bib	2026-10-15 15:13:21
++++ work/fix_phase1/staged/references_collected.bib	2026-10-15 18:51:15
+@@ -21,7 +21,7 @@
+ }
+ 
+ @article{boglioni2026lacuna,
+-  author = {Matteo Boglioni and Thibault Rousset and Somasekhar Reddy and others},
++  author = {Matteo Boglioni and Thibault Rousset and Siva Reddy and others},
+   title = {{LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning}},
+   journal = {arXiv preprint},
+   year = {2026},
+@@ -314,16 +314,18 @@
+   author = {So Yeon Kim and Jung Hun Lim and Dong Woo Lee and others},
+   title = {{Selective LLM Unlearning via SAE-Based Token Importance Score}},
+   booktitle = {International Symposium on Networks, Computers and Communications (ISNCC)},
++  pages = {1--6},
+   year = {2025},
+   doi = {10.1109/isncc66965.2025.11250473},
+ }
+ 
+-@article{li2025sauce,
+-  author = {Qing Li and Jiahui Geng and Derui Zhu and others},
++@inproceedings{li2025sauce,
++  author = {Jiahui Geng and Qing Li},
+   title = {{SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders}},
+-  journal = {arXiv preprint},
++  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
++  pages = {3023--3033},
+   year = {2025},
+-  doi = {10.48550/arxiv.2503.14530},
++  doi = {10.1109/ICCV51701.2025.00290},
+ }
+ 
+ @inproceedings{cassano2025saemnesia,
+@@ -391,7 +393,7 @@
+ }
+ 
+ @article{cui2026sae,
+-  author = {Mingyue Cui and Linghui Shen and Xiaomin Yang},
++  author = {Mingyue Cui and Linghui Shen and Xingyi Yang},
+   title = {{SAE Interventions are Unreliable: Post-Intervention Recovery of Suppressed Behavior}},
+   journal = {arXiv preprint},
+   year = {2026},
+@@ -614,10 +616,11 @@
+   doi = {10.1109/iciptm69057.2026.11466035},
+ }
+ 
+-@article{ahsan2026forget,
+-  author = {Imran Ahsan and Hyunwook Yu and Jinsung Kim and others},
++@inproceedings{ahsan2026forget,
++  author = {Imran Ahsan and Hyunwook Yu and Jinsung Kim and Mucheol Kim},
+   title = {{Forget and Explain: Transparent Verification of GNN Unlearning}},
+-  journal = {arXiv preprint},
++  booktitle = {Proceedings of the Nineteenth ACM International Conference on Web Search and Data Mining (WSDM)},
++  pages = {1063--1067},
+   year = {2026},
+   doi = {10.1145/3773966.3779386},
+ }
+@@ -674,6 +677,8 @@
+   author = {Seyfullah Arslan and F{\i}rat Aydemir},
+   title = {{ULTRA: A Standardized Certification Metric for Machine Unlearning}},
+   journal = {IEEE Access},
++  volume = {14},
++  pages = {66955--66970},
+   year = {2026},
+   doi = {10.1109/access.2026.3688958},
+ }
+@@ -718,10 +723,11 @@
+   doi = {10.48550/arxiv.2110.11891},
+ }
+ 
+-@article{to2025harry,
+-  author = {Bang Trinh Tran To and Th{\'a}i Ho{\`a}ng L{\^e}},
++@inproceedings{to2025harry,
++  author = {Bang Trinh Tran To and Thai Le},
+   title = {{Harry Potter is Still Here! Probing Knowledge Leakage in Targeted Unlearned Large Language Models}},
+-  journal = {arXiv preprint},
++  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2025},
++  pages = {14427--14439},
+   year = {2025},
+   doi = {10.18653/v1/2025.findings-emnlp.778},
+ }
+@@ -960,12 +966,13 @@
+   doi = {10.52202/079017-3055},
+ }
+ 
+-@article{weng2025m,
+-  author = {Jian Weng and Jia-Wei Liao and Cheng-Fu Chou and others},
++@inproceedings{weng2025m,
++  author = {Ju-Hsuan Weng and Jia-Wei Liao and Cheng-Fu Chou and others},
+   title = {{M-ErasureBench: A Comprehensive Multimodal Evaluation Benchmark for Concept Erasure in Diffusion Models}},
+-  journal = {arXiv preprint},
+-  year = {2025},
+-  doi = {10.48550/arxiv.2512.22877},
++  booktitle = {2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
++  pages = {527--536},
++  year = {2026},
++  doi = {10.1109/WACV61042.2026.00059},
+ }
+ 
+ @inproceedings{wei2025emma,
+@@ -1003,17 +1010,18 @@
+ }
+ 
+ @article{patil2025unlearning,
+-  author = {Vaidehi Patil and Yi-Lin Sung and Peter Hase and others},
++  author = {Vaidehi Patil and Yi-Lin Sung and Peter Hase and Jie Peng and Tianlong Chen and Mohit Bansal},
+   title = {{Unlearning Sensitive Information in Multimodal LLMs: Benchmark and Attack-Defense Evaluation}},
+-  journal = {arXiv preprint},
+-  year = {2025},
+-  url = {https://arxiv.org/abs/2505.01456},
++  journal = {Transactions on Machine Learning Research},
++  year = {2024},
++  url = {https://openreview.net/forum?id=YcnjgKbZQS},
+ }
+ 
+-@article{huo2025mmunlearner,
++@inproceedings{huo2025mmunlearner,
+   author = {Jiahao Huo and Yibo Yan and Xu Zheng and others},
+   title = {{MMUnlearner: Reformulating Multimodal Machine Unlearning in the Era of Multimodal Large Language Models}},
+-  journal = {arXiv preprint},
++  booktitle = {Findings of the Association for Computational Linguistics: ACL 2025},
++  pages = {7190--7206},
+   year = {2025},
+   doi = {10.18653/v1/2025.findings-acl.375},
+ }
+@@ -1406,12 +1414,13 @@
+   url = {https://arxiv.org/abs/2512.11325},
+ }
+ 
+-@article{shokri2016membership,
+-  author = {Reza Shokri and Marco Stronati and Congzheng Song and others},
++@inproceedings{shokri2016membership,
++  author = {Reza Shokri and Marco Stronati and Congzheng Song and Vitaly Shmatikov},
+   title = {{Membership Inference Attacks against Machine Learning Models}},
+-  journal = {arXiv preprint},
+-  year = {2016},
+-  url = {https://arxiv.org/abs/1610.05820},
++  booktitle = {2017 IEEE Symposium on Security and Privacy (SP)},
++  pages = {3--18},
++  year = {2017},
++  doi = {10.1109/SP.2017.41},
+ }
+ 
+ @article{carlini2021membership,
+--- overleaf_outline/paper.tex	2026-10-15 16:10:04
++++ work/fix_phase1/staged/paper.tex	2026-10-15 18:51:15
+@@ -888,7 +888,7 @@
+ LU-500 (logos) & 2026 & $\sim$10,000 text-query and logo-image pairs; Fortune Global 500 companies & Image + text & Local logo removal; global preservation (pixel and latent space) & \url{https://arxiv.org/abs/2607.24101}$^{\dagger}$ & \citenum{li2026lu} \\
+ \midrule
+ \multicolumn{7}{l}{\grp{Multimodal LLMs}} \\
+-UnLOK-VQA (outside-knowledge VQA) & 2025 & 500 human-verified samples & Image + text & Efficacy; generalization; specificity; 7 attacks & \url{https://github.com/Vaidehi99/UnLOK-VQA} & \citenum{patil2025unlearning} \\
++UnLOK-VQA (outside-knowledge VQA) & 2024 & 500 human-verified samples & Image + text & Efficacy; generalization; specificity; 7 attacks & \url{https://github.com/Vaidehi99/UnLOK-VQA} & \citenum{patil2025unlearning} \\
+ MLLMU-Bench (fictitious and celebrity profiles) & 2024 & 653 profiles (500 fictitious, 153 celebrities); 20,754 questions; 1,153 images & Image + text & Multiple-choice, generation and fill-in-the-blank accuracy & \url{https://huggingface.co/datasets/MLLMMU/MLLMU-Bench} & \citenum{liu2025protecting} \\
+ CLEAR (fictitious authors) & 2024 & 200 authors; 4,000 text QA pairs; 3,770 image--caption pairs & Image + text & Forget and retain metrics; real-world tasks & \url{https://huggingface.co/datasets/therem/CLEAR} & \citenum{dontsov2025clear} \\
+ PRMU (person-centric knowledge) & 2026 & 1,080 public figures; 50,649 textual and 41,303 visual probes & Image + text & Textual and visual probes; adversarial evaluation; locality & \url{https://github.com/2231122/PRMU} & \citenum{chen2026prmu} \\

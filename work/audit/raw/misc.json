@@ -1,0 +1,257 @@
+{
+ "maini2024tofu": [
+  {
+   "title": "TOFU: A Task of Fictitious Unlearning for LLMs",
+   "venue": "Red Teaming GenAI Workshop @ NeurIPS'24 Poster",
+   "venueid": "NeurIPS.cc/2024/Workshop/Red_Teaming_GenAI",
+   "authors": [
+    "Pratyush Maini",
+    "Zhili Feng",
+    "Avi Schwarzschild",
+    "Zachary Chase Lipton"
+   ]
+  },
+  {
+   "title": "TOFU: A Task of Fictitious Unlearning for LLMs",
+   "venue": "COLM",
+   "venueid": "colmweb.org/COLM/2024/Conference",
+   "authors": [
+    "Pratyush Maini",
+    "Zhili Feng",
+    "Avi Schwarzschild",
+    "Zachary Chase Lipton"
+   ]
+  },
+  {
+   "title": "TOFU: A Task of Fictitious Unlearning for LLMs",
+   "venue": "DPFM 2024 Poster",
+   "venueid": "ICLR.cc/2024/Workshop/DPFM",
+   "authors": [
+    "Pratyush Maini",
+    "Zhili Feng",
+    "Avi Schwarzschild",
+    "Zachary Chase Lipton"
+   ]
+  },
+  {
+   "title": "TOFU: A Task of Fictitious Unlearning for LLMs",
+   "venue": "SeT LLM @ ICLR 2024",
+   "venueid": "ICLR.cc/2024/Workshop/SeT_LLM",
+   "authors": [
+    "Pratyush Maini",
+    "Zhili Feng",
+    "Avi Schwarzschild",
+    "Zachary Chase Lipton"
+   ]
+  },
+  {
+   "title": null,
+   "venue": null,
+   "venueid": null,
+   "authors": []
+  }
+ ],
+ "shi2025muse": [
+  {
+   "title": "MUSE: Machine Unlearning Six-Way Evaluation for Language Models",
+   "venue": "CoRR 2024",
+   "venueid": "dblp.org/journals/CORR/2024",
+   "authors": [
+    "Weijia Shi",
+    "Jaechan Lee",
+    "Yangsibo Huang",
+    "Sadhika Malladi"
+   ]
+  },
+  {
+   "title": "MUSE: Machine Unlearning Six-Way Evaluation for Language Models",
+   "venue": "ICLR 2025 Poster",
+   "venueid": "ICLR.cc/2025/Conference",
+   "authors": [
+    "Weijia Shi",
+    "Jaechan Lee",
+    "Yangsibo Huang",
+    "Sadhika Malladi"
+   ]
+  },
+  {
+   "title": null,
+   "venue": null,
+   "venueid": null,
+   "authors": []
+  },
+  {
+   "title": null,
+   "venue": null,
+   "venueid": null,
+   "authors": []
+  },
+  {
+   "title": null,
+   "venue": null,
+   "venueid": null,
+   "authors": []
+  }
+ ],
+ "ilharco2023editing": [
+  {
+   "title": null,
+   "venue": null,
+   "venueid": null,
+   "authors": []
+  },
+  {
+   "title": null,
+   "venue": null,
+   "venueid": null,
+   "authors": []
+  },
+  {
+   "title": null,
+   "venue": null,
+   "venueid": null,
+   "authors": []
+  },
+  {
+   "title": null,
+   "venue": null,
+   "venueid": null,
+   "authors": []
+  },
+  {
+   "title": null,
+   "venue": null,
+   "venueid": null,
+   "authors": []
+  }
+ ],
+ "kurmanji2023towards": {
+  "title": "Towards Unbounded Machine Unlearning",
+  "container": "Advances in Neural Information Processing Systems 36",
+  "page": "1957-1987",
+  "authors": [
+   "Kurmanji",
+   "Triantafillou",
+   "Hayes",
+   "Triantafillou"
+  ]
+ },
+ "ginart2019making": [
+  {
+   "year": 2019,
+   "venues": [
+    "arXiv (Cornell University)",
+    "arXiv (Cornell University)",
+    "arXiv (Cornell University)",
+    "arXiv (Cornell University)"
+   ],
+   "biblio": {
+    "volume": "32",
+    "issue": null,
+    "first_page": "3513",
+    "last_page": "3526"
+   },
+   "authors": [
+    "Antonio A. Ginart",
+    "Melody Y. Guan",
+    "Gregory Valiant",
+    "James Zou"
+   ],
+   "title": "Making AI Forget You: Data Deletion in Machine Learning"
+  },
+  {
+   "year": 2019,
+   "venues": [
+    null
+   ],
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authors": [
+    "Xiaohui Wang",
+    "Zijin Nie",
+    "Zijun Yu"
+   ],
+   "title": "Reproducibility Challenge: Making AI Forget You: Data Deletion in Machine Learning"
+  }
+ ],
+ "lundberg2017unified": [
+  {
+   "year": 2017,
+   "venues": [
+    "arXiv (Cornell University)",
+    "arXiv (Cornell University)",
+    "arXiv (Cornell University)"
+   ],
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authors": [
+    "Scott Lundberg",
+    "Su\u2010In Lee"
+   ],
+   "title": "A Unified Approach to Interpreting Model Predictions"
+  },
+  {
+   "year": 2026,
+   "venues": [
+    null
+   ],
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authors": [
+    "Sruthi S Madhavan Madhavan",
+    "M.S. Vinu M. S"
+   ],
+   "title": "[1] Nandi, S., Toliyat, H.A., Li, X., Condition monitoring and fault diagnosis of electrical motors\u2014a review. IEEE Trans. Energy Convers., 20(4), 719\u2013729, 2005. [2] Liu, R., Yang, B., Zio, E., Chen, X., Artificial intelligence for fault diagnosis of rotating machinery: a review. Mech. Syst. Signal Process., 108, 33\u201347, 2018. [3] Lei, Y., Yang, B., Jiang, X., Jia, F., Li, N., Nandi, A.K., Applications of machine learning to machine fault diagnosis: a review and roadmap. Mech. Syst. Signal Process., 138, 106587, 2020. [4] Zhao, R., Yan, R., Chen, Z., Mao, K., Wang, P., Gao, R.X., Deep learning and its applications to machine health monitoring. Mech. Syst. Signal Process., 115, 213\u2013237, 2019. [5] Vaswani, A., Shazeer, N., Parmar, N. et al., Attention is all you need. Adv. Neural Inf. Process. Syst., 30, 5998\u20136008, 2017. [6] Kipf, T.N. and Welling, M., Semi-supervised classification with graph convolutional networks. Proc. ICLR, 2017. [7] Velickovi\u02c7 c, P., Cucurull, G., Casanova, A., Romero, A., Li\u00b4 o, P., Bengio, Y.,` Graph attention networks. Proc. ICLR, 2018. [8] Kingma, D.P. and Welling, M., Auto-encoding variational Bayes. Proc. ICLR, 2014. [9] Goodfellow, I., Pouget-Abadie, J., Mirza, M. et al., Generative adversarial nets. Adv. Neural Inf. Process. Syst., 27, 2672\u20132680, 2014. [10] Randall, R.B. and Antoni, J., Rolling element bearing diagnostics\u2014a tutorial. Mech. Syst. Signal Process., 25(2), 485\u2013520, 2011. [11] Gal, Y. and Ghahramani, Z., Dropout as a Bayesian approximation. Proc. 33rd ICML, pp. 1050\u20131059, 2016. [12] Lakshminarayanan, B., Pritzel, A., Blundell, C., Simple and scalable predictive uncertainty estimation using deep ensembles. Adv. Neural Inf. Process. Syst., 30, 6402\u20136413, 2017. [13] Lundberg, S.M. and Lee, S.-I., A unified approach to interpreting model predictions. Adv. Neural Inf. Process. Syst., 30, 4765\u20134774, 2017. [14] He, K., Zhang, X., Ren, S., Sun, J., Deep residual learning for image recognition. Proc. CVPR, pp. 770\u2013778, 2016. [15] Smith, W.A. and Randall, R.B., Rolling element bearing diagnostics using the CWRU data: a benchmark study. Mech. Syst. Signal Process., 64\u201365, 100\u2013131, 2015. [16] Nectoux, P., Gouriveau, R., Medjaher, K. et al., PRONOSTIA: an experimental platform for bearings accelerated degradation tests. Proc. IEEE PHM, pp. 1\u20138, 2012. [17] Srivastava, N., Hinton, G., Krizhevsky, A., Sutskever, I., Salakhutdinov, R., Dropout: a simple way to prevent neural networks from overfitting. J. Mach. Learn. Res., 15(1), 1929\u20131958, 2014. [18] Kingma, D.P. and Ba, J., Adam: a method for stochastic optimization. Proc. ICLR, 2015."
+  },
+  {
+   "year": 2026,
+   "venues": [
+    "Zenodo (CERN European Organization for Nuclear Research)",
+    "Zenodo (CERN European Organization for Nuclear Research)",
+    "Zenodo (CERN European Organization for Nuclear Research)"
+   ],
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authors": [
+    "Jacek Kielich"
+   ],
+   "title": "Title TIMDR: A Topological\u2013Informational Model of Stability, Resonance and Emergence in Complex Systems Author Jacek Stanis\u0142aw Kielich DOI https://doi.org/10.5281/zenodo.XXXXXXX (doi.org in Bing) Abstract TIMDR is a structural\u2013topological model describing how stability, information flow, resonance and emergence arise in complex systems. It integrates topology, information theory, modal logic and resonance dynamics into a unified six\u2011layer framework: T \u2192 I \u2192 M \u2192 I(t) \u2192 R \u2192 E The model is applicable to signals, networks, spectra, particle states, economic cycles, distributed systems and any domain where classical linear models fail. This document presents the formal definition of TIMDR, its processing pipeline, the M\u00f6bius structural pattern, and a set of practical applications. 1. Introduction Complex systems exhibit behaviors that cannot be explained by linear models alone. TIMDR provides a structural approach: instead of focusing on equations, it focuses on shape, flow, constraints, resonance and emergence. The model is designed to: detect stability and instability, identify resonance and collapse pathways, classify allowed and forbidden states, reveal hidden structural patterns, explain emergent behavior. 2. Formal Definition of TIMDR Let S be a space of states. TIMDR defines a structure: \ud835\udc47 \ud835\udc3c \ud835\udc40 \ud835\udc37 \ud835\udc45 ( \ud835\udc46 ) = ( \ud835\udc47 , \ud835\udc3c , \ud835\udc40 , \ud835\udc3c ( \ud835\udc61 ) , \ud835\udc45 , \ud835\udc38 ) Where: T \u2014 Topology Connectivity, loops, gaps, constraints, structural continuity. I \u2014 Information Relations, flows, dependencies, weights. M \u2014 Modality Possible, necessary, forbidden, unstable states. I(t) \u2014 Temporal Information Evolution of information over time. R \u2014 Resonance Amplification, interference, collapse dynamics. E \u2014 Emergence New structures arising from the previous layers. TIMDR is not a physical theory \u2014 it is a structural engine applicable to any domain with feedback, resonance or multi\u2011layer interactions. 3. TIMDR Processing Pipeline The core pipeline: \ud835\udc47 \u2192 \ud835\udc3c \u2192 \ud835\udc40 \u2192 \ud835\udc3c ( \ud835\udc61 ) \u2192 \ud835\udc45 \u2192 \ud835\udc38 1. Topology (T) Define the structural space: loops, gaps, continuity. 2. Information (I) Assign informational content: flows, relations, signals. 3. Modality (M) Classify states: allowed, forbidden, necessary, unstable. 4. Temporal Information (I(t)) Track how information evolves. 5. Resonance (R) Identify amplification, interference, collapse. 6. Emergence (E) Observe new stable or unstable structures. 4. M\u00f6bius Structure of TIMDR TIMDR uses a triple-loop M\u00f6bius-like structure to represent stability and collapse. Kod \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510 \u2502 LOOP 1 \u2502 \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518 \u2502 \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25bc\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510 \u2502 LOOP 2 \u2502 \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518 \u2502 \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25bc\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510 \u2502 LOOP 3 \u2502 \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518 \u2502 (closure) Loop 1 \u2014 stable states Loop 2 \u2014 tension states Loop 3 \u2014 collapse-prone states Closure \u2014 the seam connecting all loops This structure appears in: spectral patterns, network dynamics, resonance systems, particle stability, cyclic processes. 5. Applications of TIMDR 1. Complex Systems Analysis hidden tensions resonance points stability boundaries collapse pathways 2. Stability Mapping stable, tension, collapse and forbidden states failure prediction critical thresholds 3. Spectral and Signal Analysis harmonic patterns interference resonance structures 4. Particle and State Modeling geometric particle construction decay chains allowed/forbidden configurations 5. Information Topology (TIMDR\u2011I) anomaly detection structural compression pattern extraction 6. Resonance and Synchronization RF systems wave interference distributed synchronization 7. Astronomy and Astrophysics spectral analysis spiral structures multi-scale recurrences 8. AI and Machine Learning topological feature extraction anomaly detection interpretability 9. Cyclical Processes economic cycles biological rhythms climate oscillations 6. Example: TIMDR in Action Consider a system with: multiple frequencies, feedback loops, intermittent instabilities. Using TIMDR: T \u2014 map the structure I \u2014 assign informational flows M \u2014 classify states I(t) \u2014 track evolution R \u2014 detect resonance E \u2014 observe emergent patterns TIMDR reveals not only what happens, but why certain configurations are stable, why others collapse, and which states are structurally impossible. 7. Repository Structure Kod /theory \u2014 formal definitions, axioms, operators /models \u2014 structural and dynamic models /diagrams \u2014 M\u00f6bius, torus, resonance and flow diagrams /applications \u2014 examples and domain-specific use cases /data \u2014 sample datasets for TIMDR processing 8. License MIT License \u2014 free to use, modify and build upon."
+  }
+ ],
+ "krizhevsky2009learning": [
+  {
+   "year": 2024,
+   "venues": [
+    null,
+    null,
+    "TIB Data Manager"
+   ],
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "authors": [
+    "Alex Krizhevsky"
+   ],
+   "title": "Learning Multiple Layers of Features from Tiny Images"
+  }
+ ]
+}

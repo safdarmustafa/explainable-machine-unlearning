@@ -24,8 +24,8 @@ def tint(c, f):
     r, g, b = to_rgb(c); return (r + (1 - r) * f, g + (1 - g) * f, b + (1 - b) * f)
 
 
-fig = plt.figure(figsize=(7.2, 3.7))
-ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 200); ax.set_ylim(0, 103); ax.axis("off")
+fig = plt.figure(figsize=(7.4, 3.3))
+ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 210); ax.set_ylim(2, 95); ax.axis("off")
 
 
 def box(x, y, w, h, fc, ec, lw=0.8, r=1.2, ls="-", z=2):
@@ -88,7 +88,7 @@ BX, BW = 67.0, 31.0
 box(BX - 2, 31.0, BW + 4, 55.0, tint(RED, 0.95), tint(RED, 0.5), lw=0.8, r=0.6, ls=(0, (3, 2)), z=1)
 tag(BX + 1.5, 87.5, "① Localize with XAI")
 methods = [("SAE features", "feature activations on $D_f$", ORANGE, "◈"),
-           ("Expert attribution", "routing scores (MoE)", BLUE, "⚑"),
+           ("Neuron attribution", "neuron attribution scores", BLUE, "⚑"),
            ("Weight saliency", "gradient / attribution maps", TEAL, "▦"),
            ("Causal tracing", "activation patching", PURPLE, "⇄")]
 anchors_B_in, anchors_B_out = [], []
@@ -99,9 +99,9 @@ for i, (name, sub, col, g) in enumerate(methods):
     ax.text(BX + 7.5, y + 5.7, name, ha="left", va="center", fontsize=5.6, fontweight="bold", zorder=6)
     ax.text(BX + 7.5, y + 2.6, sub, ha="left", va="center", fontsize=4.5, color="#6B7280", zorder=6)
     anchors_B_in.append((BX, y + 4.5)); anchors_B_out.append((BX + BW, y + 4.5))
-box(BX - 2, 23.0, BW + 4, 5.6, "#FDECEA", RED, lw=0.8, r=1.0, z=4)
-ax.text(BX + BW / 2, 25.8, "localized units $U$: features, experts, weights", ha="center", va="center",
-        fontsize=4.7, color=RED, fontweight="bold", zorder=6)
+box(BX - 2, 20.6, BW + 4, 8.0, "#FDECEA", RED, lw=0.8, r=1.0, z=4)
+ax.text(BX + BW / 2, 24.6, "localized units $U$\n(features, neurons, weights)", ha="center", va="center",
+        fontsize=4.7, color=RED, fontweight="bold", zorder=6, linespacing=1.15)
 arrow((BX + BW / 2, 31.0), (BX + BW / 2, 28.8), col=RED, lw=0.8)
 for a in anchors_A[:3]:
     for b in anchors_B_in:
@@ -154,9 +154,9 @@ arrow((CX + CW, 39.5), (DX, 48.0), col=NAVY, lw=0.8)
 ax.text(DX, 29.0, "*illustrative response", ha="left", va="center", fontsize=4.6, color="#6B7280", style="italic")
 
 # ------------------------------------------------------------- E: evidence and stress test
-EX, EW = 180.0, 18.5
+EX, EW = 182.0, 21.5
 box(EX - 1.2, 20.0, EW + 2.4, 66.0, "#FAFAFA", "#6B7280", lw=0.7, r=0.6, ls=(0, (3, 2)), z=1)
-tag(EX - 4.5, 87.5, "③ Evidence · ④ Stress-test", w=24.5)
+tag(EX - 7.0, 87.5, "③ Evidence · ④ Stress-test", w=32.5)
 pills = [("Forget quality", "#F4B6B0", RED), ("Model utility", "#C9DCF5", BLUE), ("Attribution shift", "#F9D9A8", ORANGE),
          ("Probe accuracy", "#BFE6DF", TEAL), ("MIA", "#D9CCEB", PURPLE), ("Relearning", "#E5E7EB", "#4B5563"),
          ("Adversarial prompts", "#E5E7EB", "#4B5563")]
@@ -169,12 +169,12 @@ for yy in (37.0, 48.5, 77.0):
 ax.plot([EX - 1.2, EX + EW + 1.2], [32.3, 32.3], color="#9CA3AF", lw=0.5, ls=(0, (2, 2)), zorder=3)
 
 # ------------------------------------------------------------- loop back + output
-ax.add_patch(FancyArrowPatch((EX - 1.2, 23.0), (BX + BW / 2 + 6, 22.8), connectionstyle="arc3,rad=0.22",
+ax.add_patch(FancyArrowPatch((EX - 1.2, 23.0), (BX + BW + 2, 22.0), connectionstyle="arc3,rad=-0.12",
                              arrowstyle="-|>", mutation_scale=8, color=MAROON, lw=1.4, zorder=3))
-ax.text(128.0, 8.5, "knowledge recovered under stress-test  →  re-localize and repeat", ha="center", va="center",
+ax.text(126.0, 6.0, "knowledge recovered under stress-test  →  re-localize and repeat", ha="center", va="center",
         fontsize=6.0, color=MAROON, fontweight="bold")
-box(163.0, 9.5, 36.0, 6.5, tint(GREEN, 0.85), GREEN, lw=0.9, r=1.2, z=4)
-ax.text(181.0, 12.75, "no recovery → release $M_u$ + evidence", ha="center", va="center", fontsize=4.9,
+box(170.5, 9.5, 36.0, 6.5, tint(GREEN, 0.85), GREEN, lw=0.9, r=1.2, z=4)
+ax.text(188.5, 12.75, "no recovery → release $M_u$ + evidence", ha="center", va="center", fontsize=4.9,
         fontweight="bold", color="#1F2937", zorder=6)
 arrow((EX + EW / 2, 20.0), (EX + EW / 2, 16.2), col=GREEN, lw=0.9)
 

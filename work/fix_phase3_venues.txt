@@ -1,0 +1,60 @@
+cunningham2023sparse :: [('ICLR 2024 poster', 'ICLR.cc/2024/Conference', 'https://openreview.net/forum?id=F76bwRSLeK', ['Robert Huben', 'Hoagy Cunningham', 'Logan Riggs Smith'])]
+wang2022interpretability :: [('CoRR 2022', 'dblp.org/journals/CORR/2022', 'https://openreview.net/forum?id=I3ji1hnw6n', ['Kevin Wang', 'Alexandre Variengien', 'Arthur Conmy'])]
+yang2025erase :: [('ICLR 2026 Poster', 'ICLR.cc/2026/Conference', 'https://openreview.net/forum?id=z2zFk9jYpw', ['Nakyeong Yang', 'Dong-Kyum Kim', 'Jea Kwon']), ('CoRR 2025', 'dblp.org/journals/CORR/2025', 'https://openreview.net/forum?id=HaBAUdz1RY', ['Nakyeong Yang', 'Dong-Kyum Kim', 'Jea Kwon'])]
+torkzadehmahani2024improved :: [('CoRR 2024', 'dblp.org/journals/CORR/2024', 'https://openreview.net/forum?id=TRSszsXvp1', ['Reihaneh Torkzadehmahani', 'Reza Nasirigerdeh', 'Georgios Kaissis']), ('Submitted to ICLR 2025', 'ICLR.cc/2025/Conference/Rejected_Submission', 'https://openreview.net/forum?id=2m5XI3nM46', ['Reihaneh Torkzadehmahani', 'Reza Nasirigerdeh', 'Georgios Kaissis']), ('Accepted by TMLR', 'TMLR', 'https://openreview.net/forum?id=zXAVdHYPIB', ['Reihaneh Torkzadehmahani', 'Reza Nasirigerdeh', 'Georgios Kaissis'])]
+rezaei2024restor :: [('Accepted by TMLR', 'TMLR', 'https://openreview.net/forum?id=BbwlJpNXgW', ['Keivan Rezaei', 'Khyathi Chandu', 'Soheil Feizi'])]
+muhamed2025saes :: [('COLM 2025', 'colmweb.org/COLM/2025/Conference', 'https://openreview.net/forum?id=kaPAalWAp3', ['Aashiq Muhamed', 'Jacopo Bonato', 'Mona T. Diab']), ('ICML 2025 R2-FM Workshop Poster', 'ICML.cc/2025/Workshop/R2-FM', 'https://openreview.net/forum?id=8gFO7ebDLT', ['Aashiq Muhamed', 'Jacopo Bonato', 'Mona T. Diab'])]
+choi2024unlearning :: [('ICLR 2025 Oral', 'ICLR.cc/2025/Conference', 'https://openreview.net/forum?id=PBjCTeDL6o', ['Ching Lam Choi', 'Alexandre Duplessis', 'Serge Belongie'])]
+fan2023salun :: [('ICLR 2024 spotlight', 'ICLR.cc/2024/Conference', 'https://openreview.net/forum?id=gn0mIhQGNM', ['Chongyu Fan', 'Jiancheng Liu', 'Yihua Zhang'])]
+xu2025unlearning :: [('CoRR 2025', 'dblp.org/journals/CORR/2025', 'https://openreview.net/forum?id=Wltt2eXkim', ['Xiaoyu Xu', 'Xiang Yue', 'Yang Liu']), ('Submitted to ICLR 2026', 'ICLR.cc/2026/Conference/Rejected_Submission', 'https://openreview.net/forum?id=7cEMkTu7Lf', ['Xiaoyu Xu', 'Xiang Yue', 'Yang Liu']), ('ICML 2026 regular', 'ICML.cc/2026/Conference', 'https://openreview.net/forum?id=E5SVowO13b', ['Xiaoyu Xu', 'Xiang Yue', 'Yang Liu'])]
+cassano2025saemnesia :: [('ICML 2026 regular', 'ICML.cc/2026/Conference', 'https://openreview.net/forum?id=Pa6EoOViOq', ['Enrico Cassano', 'Riccardo Renzulli', 'Marco Nurisso'])]
+murata2026guda :: [('ICML 2026 regular', 'ICML.cc/2026/Conference', 'https://openreview.net/forum?id=5f0gw9YpZC', ['Naoki Murata', 'Yuhta Takida', 'Chieh-Hsin Lai']), ('CoRR 2026', 'dblp.org/journals/CORR/2026', 'https://openreview.net/forum?id=SxBXKM3WhW', ['Naoki Murata', 'Yuhta Takida', 'Chieh-Hsin Lai'])]
+gao2026illusion :: [('AISTATS 2026 Poster', 'aistats.org/AISTATS/2026/Conference', 'https://openreview.net/forum?id=2kwnpGKxUo', ['Yichen Gao', 'Altay Unal', 'Akshay Rangamani'])]
+guo2024mechanistic :: [('ICML 2025 spotlightposter', 'ICML.cc/2025/Conference', 'https://openreview.net/forum?id=92oBV5HAGl', ['Phillip Huang Guo', 'Aaquib Syed', 'Abhay Sheshadri']), ('Submitted to ICLR 2025', 'ICLR.cc/2025/Conference/Rejected_Submission', 'https://openreview.net/forum?id=vsU2veUpiR', ['Phillip Huang Guo', 'Aaquib Syed', 'Abhay Sheshadri'])]
+park2023trak :: [('ICML 2023', 'dblp.org/conf/ICML/2023', 'https://openreview.net/forum?id=tIOhQL27as', ['Sung Min Park', 'Kristian Georgiev', 'Andrew Ilyas']), ('ICML 2023 OralPoster', 'ICML.cc/2023/Conference', 'https://openreview.net/forum?id=PBRArApxMh', ['Sung Min Park', 'Kristian Georgiev', 'Andrew Ilyas'])]
+sundararajan2017axiomatic :: []
+simonyan2013deep :: []
+kassem2025reviving :: 10.18653/v1/2025.emnlp-main.1641 | Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing | 32238-32251 | ['Kassem', 'Shi', 'Rostamzadeh']
+yoon2025rtofu :: 10.18653/v1/2025.emnlp-main.265 | Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing | 5239-5258 | ['Yoon', 'Jeung', 'No']
+ko2026where :: no crossref match
+lee2026measuring :: no crossref match
+cunningham(ICLR24) :: {'title': None, 'authors': None, 'venue': None, 'pdate': None}
+torkzadehmahani(TMLR) :: {'title': None, 'authors': None, 'venue': None, 'pdate': None}
+rezaei(TMLR) :: {'title': None, 'authors': None, 'venue': None, 'pdate': None}
+guo(ICML25) :: {'title': None, 'authors': None, 'venue': None, 'pdate': None}
+xu(ICML26) :: {'title': None, 'authors': None, 'venue': None, 'pdate': None}
+cassano(ICML26) :: {'title': None, 'authors': None, 'venue': None, 'pdate': None}
+murata(ICML26) :: {'title': None, 'authors': None, 'venue': None, 'pdate': None}
+gao(AISTATS26) :: {'title': None, 'authors': None, 'venue': None, 'pdate': None}
+yang(ICLR26) :: {'title': None, 'authors': None, 'venue': None, 'pdate': None}
+muhamed(COLM25) :: {'title': None, 'authors': None, 'venue': None, 'pdate': None}
+IOI :: Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small | CoRR 2022 | forum I3ji1hnw6n
+IOI :: None | None | forum sknUS8X9q0
+IOI :: None | None | forum fpoAYV6Wsk
+IOI :: None | None | forum VwyKSnMmrr
+IOI :: None | None | forum JZjW3k4Kyc
+IOI :: None | None | forum 8sKcAWOf2D
+IOI :: Investigating the Indirect Object Identification circuit in Mamba | CoRR 2024 | forum i2896Wpnnw
+IOI :: Investigating the Indirect Object Identification circuit in Mamba | ICML 2024 MI Workshop Poster | forum lq7ZaYuwub
+IOI :: None | None | forum YD1P4DVtdk
+IOI :: None | None | forum fpoAYV6Wsk
+cunningham(ICLR24) :: HTTP Error 403: Forbidden
+torkzadehmahani(TMLR) :: HTTP Error 403: Forbidden
+rezaei(TMLR) :: HTTP Error 403: Forbidden
+guo(ICML25) :: HTTP Error 403: Forbidden
+xu(ICML26) :: HTTP Error 403: Forbidden
+cassano(ICML26) :: HTTP Error 403: Forbidden
+murata(ICML26) :: HTTP Error 403: Forbidden
+gao(AISTATS26) :: HTTP Error 403: Forbidden
+yang(ICLR26) :: HTTP Error 403: Forbidden
+muhamed(COLM25) :: HTTP Error 403: Forbidden
+cunningham2023sparse :: {'venue': None, 'authors': None, 'pdate': None, 'forum': 'https://openreview.net/forum?id=F76bwRSLeK'}
+torkzadehmahani2024improved :: {'venue': 'Accepted by TMLR', 'authors': ['Reihaneh Torkzadehmahani', 'Reza Nasirigerdeh', 'Georgios Kaissis', 'Daniel Rueckert', 'Gintare Karolina Dziugaite', 'Eleni Triantafillou'], 'pdate': '2025-10-20', 'forum': 'https://openreview.net/forum?id=zXAVdHYPIB'}
+rezaei2024restor :: {'venue': 'Accepted by TMLR', 'authors': ['Keivan Rezaei', 'Khyathi Chandu', 'Soheil Feizi', 'Yejin Choi', 'Faeze Brahman', 'Abhilasha Ravichander'], 'pdate': '2025-05-26', 'forum': 'https://openreview.net/forum?id=BbwlJpNXgW'}
+guo2024mechanistic :: {'venue': 'ICML 2025 spotlightposter', 'authors': ['Phillip Huang Guo', 'Aaquib Syed', 'Abhay Sheshadri', 'Aidan Ewart', 'Gintare Karolina Dziugaite'], 'pdate': '2025-05-01', 'forum': 'https://openreview.net/forum?id=92oBV5HAGl'}
+xu2025unlearning :: {'venue': 'ICML 2026 regular', 'authors': ['Xiaoyu Xu', 'Xiang Yue', 'Yang Liu', 'Qingqing Ye', 'Huadi Zheng', 'Peizhao Hu', 'Minxin Du', 'Haibo Hu'], 'pdate': '2026-04-30', 'forum': 'https://openreview.net/forum?id=E5SVowO13b'}
+cassano2025saemnesia :: {'venue': 'ICML 2026 regular', 'authors': ['Enrico Cassano', 'Riccardo Renzulli', 'Marco Nurisso', 'Mirko Zaffaroni', 'Alan Perotti', 'Marco Grangetto'], 'pdate': '2026-04-30', 'forum': 'https://openreview.net/forum?id=Pa6EoOViOq'}
+murata2026guda :: {'venue': None, 'authors': None, 'pdate': None, 'forum': 'https://openreview.net/forum?id=5f0gw9YpZC'}
+gao2026illusion :: {'venue': 'AISTATS 2026 Poster', 'authors': ['Yichen Gao', 'Altay Unal', 'Akshay Rangamani', 'Zhihui Zhu'], 'pdate': '2026-02-03', 'forum': 'https://openreview.net/forum?id=2kwnpGKxUo'}
+yang2025erase :: {'venue': None, 'authors': None, 'pdate': None, 'forum': 'https://openreview.net/forum?id=z2zFk9jYpw'}
+muhamed2025saes :: {'venue': 'COLM 2025', 'authors': ['Aashiq Muhamed', 'Jacopo Bonato', 'Mona T. Diab', 'Virginia Smith'], 'pdate': '2025-07-08', 'forum': 'https://openreview.net/forum?id=kaPAalWAp3'}

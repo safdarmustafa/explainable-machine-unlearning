@@ -1,0 +1,156 @@
+key	title_word_match	chars	bib_title
+ashuach2026crisp	1.00	70257	CRISP: Persistent Concept Unlearning via Sparse Autoencoders
+cheng2026mechanistic	1.00	55428	A Mechanistic Perspective and Difficulty Metric for Unlearning
+cywinski2025saeuron	1.00	93166	SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders
+fan2023salun	0.91	110590	SalUn: Empowering Machine Unlearning via Gradient-based Weight Saliency in Both Image Clas
+farrell2024applying	1.00	35326	Applying sparse autoencoders to unlearn knowledge in language models
+gao2026illusion	1.00	84304	An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations
+goel2026auditing	1.00	75723	Auditing Language Model Unlearning via Information Decomposition
+guo2024mechanistic	1.00	77304	Mechanistic Unlearning: Robust Knowledge Unlearning and Editing via Mechanistic Localizati
+habbati2026gradient	1.00	103142	Gradient Concentration, Not Weight Saliency, Explains Representation-Level Class Unlearnin
+hase2023localization	1.00	85065	Does Localization Inform Editing? Surprising Differences in Causality-Based Localization v
+hoang2025illuminating	1.00	16664	Illuminating the Black Box: Real-Time Monitoring of Backdoor Unlearning in CNNs via Explai
+jang2026suppression	1.00	23745	Suppression or Deletion: A Restoration-Based Representation-Level Analysis of Machine Unle
+jia2024wagle	1.00	101575	WAGLE: Strategic Weight Attribution for Effective and Modular Unlearning in Large Language
+lee2025localization	1.00	48723	Does Localization Inform Unlearning? A Rigorous Examination of Local Parameter Attribution
+lucki2024adversarial	1.00	116433	An Adversarial Perspective on Machine Unlearning for AI Safety
+muhamed2025saes	1.00	123069	SAEs Can Improve Unlearning: Dynamic Sparse Autoencoder Guardrails for Precision Unlearnin
+vidal2025verifying	1.00	40388	Verifying Machine Unlearning with Explainable AI
+xu2025unlearning	1.00	162634	Unlearning Isn't Deletion: Investigating Reversibility of Machine Unlearning in LLMs
+yong2026erased	1.00	94481	Erased, but Not Gone: Output Forgetting Is Not True Forgetting
+zhuang2025seuf	1.00	65000	SEUF: Is Unlearning One Expert Enough for Mixture-of-Experts LLMs?
+ahsan2026forget	1.00	30601	Forget and Explain: Transparent Verification of GNN Unlearning
+arslan2026ultra	1.00	80572	ULTRA: A Standardized Certification Metric for Machine Unlearning
+boglioni2026lacuna	1.00	82300	LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning
+cassano2025saemnesia	1.00	84153	SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders
+chen2021when	1.00	92448	When Machine Unlearning Jeopardizes Privacy
+chen2025clue	1.00	75438	CLUE: Conflict-guided Localization for LLM Unlearning Framework
+choi2024unlearning	1.00	77060	Unlearning-based Neural Interpretations
+choi2025large	1.00	30625	Large-Scale Training Data Attribution for Music Generative Models via Unlearning
+chundawat2023can	1.00	50277	Can Bad Teaching Induce Forgetting? Unlearning in Deep Networks Using an Incompetent Teach
+cloud2024gradient	0.88	161985	Gradient Routing: Masking Gradients to Localize Computation in Neural Networks
+cohen2025remind	1.00	40953	REMIND: Input Loss Landscapes Reveal Residual Memorization in Post-Unlearning LLMs
+cosma2026ruler	1.00	110077	RULER: Representation-Level Verification of Machine Unlearning
+cui2026sae	1.00	61771	SAE Interventions are Unreliable: Post-Intervention Recovery of Suppressed Behavior
+dang2025effects	1.00	59105	On Effects of Steering Latent Representation for Large Language Model Unlearning
+deng2026no	1.00	68762	No Concept Escapes the Audit: Auditing-Aware Unlearning for Verifiable Concept Erasure in 
+deng2026your	1.00	73025	Your Unlearning Gives You Away: Identifying Erased Concepts in Diffusion Models
+fan2025imu	1.00	85627	IMU: Influence-guided Machine Unlearning
+feng2025neuro	1.00	69197	A Neuro-inspired Interpretation of Unlearning in Large Language Models through Sample-leve
+feretzakis2025gdpr	1.00	100599	GDPR and Large Language Models: Technical and Legal Obstacles
+gandikota2023erasing	1.00	67410	Erasing Concepts from Diffusion Models
+georgiev2024attribute	1.00	118293	Attribute-to-Delete: Machine Unlearning via Datamodel Matching
+golatkar2020eternal	1.00	62608	Eternal Sunshine of the Spotless Net: Selective Forgetting in Deep Networks
+han2025probing	1.00	53043	Probing unlearned diffusion models: A transferable adversarial attack perspective
+hong2025intrinsic	1.00	97752	Intrinsic Test of Unlearning Using Parametric Knowledge Traces
+hsu2025unseen	1.00	121602	The Unseen Threat: Residual Knowledge in Machine Unlearning under Perturbed Samples
+hu2024learn	1.00	98954	Learn What You Want to Unlearn: Unlearning Inversion Attacks against Machine Unlearning
+huang2024explaining	0.93	96660	Explaining the Model, Protecting Your Data: Revealing and Mitigating the Data Privacy Risk
+huutien2025understanding	1.00	91105	Understanding the Effects of Representation Misdirection for Large Language Model Unlearni
+ilharco2023editing	1.00	104092	Editing Models with Task Arithmetic
+jang2023knowledge	1.00	79674	Knowledge Unlearning for Mitigating Privacy Risks in Language Models
+jang2025prompt	1.00	52433	Prompt Attacks Reveal Superficial Knowledge Removal in Unlearning Methods
+jiang2026peak	1.00	61629	PEAK: Precise and Persistent Concept Erasure via k-Sparse Autoencoders
+kassem2025reviving	1.00	50217	Reviving Your MNEME: Predicting The Side Effects of LLM Unlearning and Fine-Tuning via Spa
+khoriaty2025don	1.00	36945	Don't Forget It! Conditional Sparse Autoencoder Clamping Works for Unlearning
+ko2026where	1.00	62991	Where Identity Lives: Localized, Retain-Free Identity Unlearning in Multimodal Large Langu
+kodama2026understanding	1.00	28665	Understanding Empirical Unlearning with Combinatorial Interpretability
+kolton2026relapse	1.00	49967	ReLAPSe: Reinforcement-Learning-trained Adversarial Prompt Search for Erased concepts in u
+kurmanji2023towards	1.00	112459	Towards Unbounded Machine Unlearning
+lee2026measuring	1.00	192826	Measuring the Depth of LLM Unlearning via Activation Patching
+li2024delta	1.00	73299	Delta-Influence: Unlearning Poisons via Influence Functions
+li2025cross	1.00	64259	Cross-Modal Unlearning via Influential Neuron Path Editing in Multimodal Large Language Mo
+li2025sauce	1.00	58690	SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders
+lin2026iced	1.00	54340	ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition
+liu2025erased	1.00	62898	Erased or Dormant? Rethinking Concept Erasure Through Reversibility
+liu2025rethinking	1.00	100233	Rethinking Machine Unlearning for Large Language Models
+lu2026association	1.00	41555	Association Restoration Test: Revealing Restorable Shortcuts after Unlearning
+lu2026de	1.00	96232	De-attribute to Forget for LLM Unlearning
+murata2026guda	1.00	103863	GUDA: Counterfactual Group-wise Training Data Attribution for Diffusion Models via Unlearn
+niu2025guard	1.00	87626	GUARD: Guided Unlearning and Retention via Data Attribution for Large Language Models
+pawelczyk2024incontext	1.00	76671	In-Context Unlearning: Language Models as Few-Shot Unlearners
+reisizadeh2026llms	1.00	59683	Do LLMs Really Forget? Hidden-State Leakage in Model Unlearning and How to Fix it
+rezaei2024restor	1.00	92920	RESTOR: Knowledge Recovery in Machine Unlearning
+rybak2026rebel	1.00	64327	REBEL: Hidden Knowledge Recovery via Evolutionary-Based Evaluation Loop
+sadhu2026forgetting	0.71	88594	Forgetting That Sticks: Quantization-Permanent Unlearning via Circuit Attribution
+samanta2026hidden	1.00	96959	Hidden not Deleted: How Networks Suppress Entangled Features
+sharma2024unlearning	1.00	85656	Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Di
+shilov2025beyond	1.00	93845	Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs
+shokri2016membership	1.00	86394	Membership Inference Attacks against Machine Learning Models
+shokri2021privacy	1.00	95339	On the Privacy Risks of Model Explanations
+sommer2020towards	0.80	88762	Towards Probabilistic Verification of Machine Unlearning
+sommer2022athena	0.60	88762	Athena: Probabilistic Verification of Machine Unlearning
+song2026measure	1.00	43098	Measure, Don't Optimize: Forecasting Recovery in LLM Unlearning
+stoehr2024localizing	1.00	50236	Localizing Paragraph Memorization in Language Models
+tan2026suppression	1.00	28315	Suppression Is Not Forgetting: Residual Recoverability in Visual Concept Unlearning for VL
+thudi2021necessity	0.83	84949	On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning
+to2025harry	1.00	45648	Harry Potter is Still Here! Probing Knowledge Leakage in Targeted Unlearned Large Language
+torkzadehmahani2024improved	1.00	74662	Improved Localized Machine Unlearning Through the Lens of Memorization
+uddin2026certified	1.00	62395	Certified Mechanistic Edits: Behavioral Guarantees for Skill Removal and Preservation
+wang2024data	1.00	84253	Data Attribution for Text-to-Image Models by Unlearning Synthesized Images
+wang2025model	1.00	58277	Model Unlearning via Sparse Autoencoder Subspace Guided Projections
+wang2025zkunlearner	1.00	68435	zkUnlearner: A Zero-Knowledge Framework for Verifiable Unlearning with Multi-Granularity a
+wang2026exact	1.00	25362	EXACT: Expert Attribution via Causal Tracing for Targeted Knowledge Unlearning in Mixture-
+wang2026making	1.00	63457	Making LLMs Truly Forget: Deep Unlearning by Searching, Selecting, and Severing Knowledge 
+wu2026unlearning	1.00	60454	Unlearning What Matters: Token-Level Attribution for Precise Language Model Unlearning
+wybitul2026entangled	1.00	28930	Entangled Representations Amplify Collateral Damage in Unlearning
+xiang2026tina	1.00	64526	TINA: Text-Free Inversion Attack for Unlearned Text-to-Image Diffusion Models
+xuan2025rub	1.00	58380	RUB: Evaluating Residual Knowledge in Unlearned Models
+xue2026stress	1.00	89539	Stress Testing Concept Erasure with Large Language Model Agents
+yang2025erase	1.00	63202	Erase or Hide? Suppressing Spurious Unlearning Neurons for Robust Unlearning
+yao2024large	1.00	128100	Large Language Model Unlearning
+yu2026vision	1.00	56570	Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Vis
+zarei2025localizing	1.00	64121	Localizing Knowledge in Diffusion Transformers
+zhang2024negative	1.00	85755	Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning
+zhang2024right	1.00	42829	Right to be forgotten in the Era of large language models: implications, challenges, and s
+adebayo2018sanity	1.00	60936	Sanity Checks for Saliency Maps
+belinkov2021probing	0.80	47714	Probing Classifiers: Promises, Shortcomings, and Advances
+belrose2023leace	1.00	70584	LEACE: Perfect linear concept erasure in closed form
+bourtoule2021machine	1.00	134133	Machine Unlearning
+cao2015towards	1.00	121045	Towards Making Systems Forget with Machine Unlearning
+chen2026prmu	1.00	48084	PRMU: A Corpus-Free Benchmark for Person-Centric Knowledge Unlearning in Multimodal Large 
+chundawat2023can	1.00	50277	Can Bad Teaching Induce Forgetting? Unlearning in Deep Networks Using an Incompetent Teach
+cunningham2023sparse	1.00	49636	Sparse Autoencoders Find Highly Interpretable Features in Language Models
+dai2022knowledge	1.00	42003	Knowledge Neurons in Pretrained Transformers
+dontsov2025clear	1.00	83307	CLEAR: Character Unlearning in Textual and Visual Modalities
+foster2024fast	1.00	54958	Fast Machine Unlearning without Retraining through Selective Synaptic Dampening
+ginart2019making	1.00	97104	Making AI Forget You: Data Deletion in Machine Learning
+graves2021amnesiac	1.00	42839	Amnesiac Machine Learning
+guo2020certified	1.00	85921	Certified Data Removal from Machine Learning Models
+huo2025mmunlearner	0.89	66064	MMUnlearner: Reformulating Multimodal Machine Unlearning in the Era of Multimodal Large La
+jia2023model	1.00	90147	Model Sparsity Can Simplify Machine Unlearning
+jin2024rwku	1.00	156016	RWKU: Benchmarking Real-World Knowledge Unlearning for Large Language Models
+kim2018tcav	0.90	46444	Interpretability Beyond Feature Attribution: Quantitative Testing with Concept Activation 
+koh2017understanding	0.83	51307	Understanding Black-box Predictions via Influence Functions
+koh2020concept	1.00	75465	Concept Bottleneck Models
+krizhevsky2009learning	1.00	82547	Learning Multiple Layers of Features from Tiny Images
+li2024wmdp	1.00	103908	The WMDP Benchmark: Measuring and Reducing Malicious Use with Unlearning
+li2026lu	1.00	55624	LU-500: A Logo Benchmark for Concept Unlearning
+liu2015deep	1.00	48804	Deep Learning Face Attributes in the Wild
+liu2025protecting	1.00	106796	Protecting Privacy in Multimodal Large Language Models with MLLMU-Bench
+lundberg2017unified	0.80	31941	A Unified Approach to Interpreting Model Predictions
+lynch2024eight	1.00	50267	Eight Methods to Evaluate Robust Unlearning in LLMs
+maini2024tofu	1.00	82523	TOFU: A Task of Fictitious Unlearning for LLMs
+meng2022locating	1.00	110115	Locating and Editing Factual Associations in GPT
+nguyen2025survey	1.00	163614	A Survey of Machine Unlearning
+park2023trak	1.00	159897	TRAK: Attributing Model Behavior at Scale
+patil2025unlearning	1.00	82071	Unlearning Sensitive Information in Multimodal LLMs: Benchmark and Attack-Defense Evaluati
+pruthi2020estimating	0.86	51938	Estimating Training Data Influence by Tracing Gradient Descent
+ravfogel2020null	1.00	75039	Null It Out: Guarding Protected Attributes by Iterative Nullspace Projection
+ren2025sok	1.00	97253	SoK: Machine Unlearning for Large Language Models
+ribeiro2016why	0.88	59435	``Why Should I Trust You?'': Explaining the Predictions of Any Classifier
+rudin2019stop	1.00	81711	Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interp
+schramowski2023safe	1.00	95195	Safe Latent Diffusion: Mitigating Inappropriate Degeneration in Diffusion Models
+selvaraju2017gradcam	1.00	79511	Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization
+shi2025muse	1.00	73143	MUSE: Machine Unlearning Six-Way Evaluation for Language Models
+simonyan2013deep	0.90	18192	Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency M
+sundararajan2017axiomatic	1.00	47293	Axiomatic Attribution for Deep Networks
+wang2022interpretability	1.00	80576	Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small
+warnecke2023machine	1.00	105932	Machine Unlearning of Features and Labels
+wei2025emma	1.00	81432	EMMA: Concept Erasure Benchmark with Comprehensive Semantic Metrics and Diverse Categories
+weng2025m	1.00	61747	M-ErasureBench: A Comprehensive Multimodal Evaluation Benchmark for Concept Erasure in Dif
+xu2024machine	1.00	113843	Machine Unlearning: Solutions and Challenges
+xue2026reliable	1.00	147608	Towards Reliable Forgetting: A Survey on Machine Unlearning Verification
+yoon2025rtofu	1.00	64495	R-TOFU: Unlearning in Large Reasoning Models
+yu2025forgetme	0.71	47713	ForgetMe: Benchmarking the Selective Forgetting Capabilities of Generative Models
+zhang2024unlearncanvas	0.90	124783	UnlearnCanvas: Stylized Image Dataset for Enhanced Machine Unlearning Evaluation in Diffus

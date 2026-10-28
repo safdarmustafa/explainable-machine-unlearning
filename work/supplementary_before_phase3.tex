@@ -1,0 +1,77 @@
+% Supplementary information for the Review. Compile separately.
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\newcommand{\grp}[1]{\textit{#1}}
+\DeclareCaptionLabelSeparator{pipe}{\ $\vert$\ }
+\captionsetup{labelfont=bf,labelsep=pipe,font=small,justification=raggedright,singlelinecheck=false}
+\captionsetup[figure]{name={Supplementary Fig.}}
+\captionsetup[table]{name={Supplementary Table}}
+\begin{document}
+\section*{Supplementary information}
+
+\subsection*{Supplementary Note 1 \textbar\ Literature collection}
+
+The literature for this Review was collected on 13 October 2026 from two
+sources. OpenAlex was queried with 30 Boolean topic searches on titles and
+abstracts, one or more for each part of the Review (for example,
+unlearning combined with attribution or saliency, with sparse
+autoencoders, mechanistic or circuit analysis, with verification or
+auditing, and with relearning or recovery, together with searches on
+benchmarks, model families and governance), and with 87 exact-title
+searches for foundational papers. The arXiv application programming
+interface was queried with 26 searches that combined unlearning with
+explainability, interpretability, attribution, saliency, influence
+functions, localization, sparse autoencoders, mechanistic
+interpretability, circuits, probing, residual knowledge,
+mixture-of-experts models, verification, auditing, relearning, recovery
+and counterfactual explanation, and with 34 exact-title searches.
+
+The searches returned 1,859 unique records. The 598 records whose titles
+or abstracts contained both an unlearning term and an explainability term
+were screened by title and, where needed, by abstract, and records on
+unrelated forms of unlearning, such as organizational or psychological
+unlearning, were excluded. In total, 208 records were selected and
+assigned to the parts of the Review. One pair of records, a preprint and
+its later peer-reviewed version, describes the same study, so the
+selection corresponds to 207 studies.
+
+Core studies are defined as studies in which an explanation method is
+used to localize, guide, monitor, diagnose, verify or stress-test
+unlearning, or in which unlearning is used to explain a model. The
+selection contains 116 core studies, which are listed in Supplementary
+Table~1 and summarized in Supplementary Fig.~1; each was assigned one role
+in the unlearning lifecycle. The remaining studies provide background on
+unlearning methods (34), models and application settings (21), benchmarks
+(14), privacy, security and governance (12) and previous surveys (10).
+The publication counts in Fig.~2a of the main text are restricted to the
+1,502 records on machine unlearning in machine learning, and the text
+analyses in Fig.~2b--e use the titles and abstracts of the 208 selected
+records.
+
+The collection supports the narrative synthesis of this Review and was not
+designed as a systematic review. Google Scholar, Scopus and IEEE Xplore
+were not searched directly, and citation snowballing was not performed.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/supp_fig1.pdf}
+\caption{\textbf{Distribution of the 116 core studies that use explainability for machine unlearning.}
+a, Role in the unlearning lifecycle, assigned to each study during literature selection.
+b, Model type, assigned by keyword rules applied to titles and abstracts in the order shown
+(multimodal LLM or vision--language model; diffusion or text-to-image; large language model;
+graph neural network; vision classifier); studies matching none of the rules are listed as
+other or unspecified. Literature was collected from OpenAlex and arXiv on 13 October 2026 (Supplementary Note~1).}
+\end{figure}
+
+\clearpage
+\input{supp_table1}
+
+\end{document}

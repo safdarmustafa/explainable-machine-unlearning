@@ -1,0 +1,598 @@
+% =====================================================================
+%  Narrative Review outline -- Explainable AI x Machine Unlearning
+%
+%  STRUCTURE IS A ONE-TO-ONE REPLICA OF THE TEMPLATE PAPER:
+%    Lu, Cho et al., "Depression and anxiety characterization and
+%    detection with multimodal deep learning", Nature Mental Health
+%    (2026), doi:10.1038/s44220-026-00632-6.
+%  Same sections, sub-sections, bold run-in headings (same order and
+%  nesting), same 8-paragraph Introduction, same 4 figures (same panel
+%  layout) and same 4 tables (same column pattern). Only the content
+%  is ours. Every "Plan" box says which template element it replicates.
+%
+%  RULE: replicate structure, never sentences. Write all text fresh.
+%
+%  Overleaf: New Project -> Upload Project -> zip of this folder.
+%  Compiler: pdfLaTeX, with BibTeX. Set \showplanfalse to hide plans.
+% =====================================================================
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,multirow}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{enumitem}
+\usepackage{lineno}
+\usepackage[super,sort&compress,comma]{natbib}  % Nature-style superscript citations
+\usepackage[hidelinks]{hyperref}
+
+\setlist{nosep,leftmargin=*}
+\linenumbers  % line numbers, as in the submitted manuscript of the template
+
+% ---------- writing-plan boxes ----------
+\newif\ifshowplan
+\showplantrue          % <- change to \showplanfalse to hide all Plan boxes
+\newtcolorbox{planbox}{colback=gray!7,colframe=gray!55,boxrule=0.4pt,arc=1pt,
+  left=4pt,right=4pt,top=2pt,bottom=2pt,fontupper=\small,
+  title={Plan},fonttitle=\small\bfseries,coltitle=black,colbacktitle=gray!18}
+\ifshowplan
+  \NewEnviron{plan}{\begin{planbox}\BODY\end{planbox}}
+\else
+  \NewEnviron{plan}{}
+\fi
+% Template element being replicated (shown inside Plan boxes)
+\newcommand{\tmpl}[1]{\textcolor{blue!55!black}{\textbf{Template:} #1}\par}
+
+% Bold run-in heading, exactly as the template typesets them
+\newcommand{\runin}[1]{\par\medskip\noindent\textbf{#1.}\ }
+
+% Figure placeholder
+\newcommand{\figph}[2]{\fbox{\parbox[c][#1][c]{0.94\linewidth}{\centering\small\itshape #2}}}
+
+% ---------------------------------------------------------------------
+\title{\textbf{Machine unlearning characterization and verification\\
+with explainable artificial intelligence}\\[3pt]
+\normalsize\textit{(working title; mirrors the template's ``X characterization and detection with Y'' pattern)}}
+\author{Author One$^{1}$, Author Two$^{1}$, Author Three$^{2,*}$\\[2pt]
+\small $^{1}$Department, University, City, Country\quad $^{2}$Department, University, City, Country\\
+\small $^{*}$e-mail: corresponding@institution}
+\date{}
+
+\begin{document}
+\maketitle
+
+% =====================================================================
+%  ABSTRACT
+% =====================================================================
+\begin{abstract}
+\noindent
+Machine unlearning aims to remove the influence of designated training
+data, concepts or knowledge from a trained model without retraining it
+from scratch, a capability increasingly required by privacy regulation,
+copyright disputes and AI-safety concerns. Explainable and interpretable
+artificial intelligence has emerged as a powerful means of characterizing
+and verifying forgetting by exposing the features, training examples,
+concepts, parameters and circuits that drive model behaviour. This
+Review provides an overview of recent advances at the interface of
+explainability and machine unlearning. Key families of
+explanation---feature attribution and saliency for identifying
+influential inputs, influence functions for tracing training examples,
+concept-based methods for human-level semantics, and mechanistic
+interpretability for probing neurons, experts and circuits---are
+examined across the unlearning lifecycle. Challenges in explanation
+faithfulness, causal localization and recoverable knowledge are
+discussed, alongside strategies for privacy-preserving auditing and
+evaluation at foundation-model scale. Future challenges and
+opportunities are discussed: standardized benchmarks, multi-level
+evidence of forgetting and interdisciplinary collaboration between
+machine learning, security and governance. By summarizing current
+practice and identifying critical gaps, this Review highlights the
+potential of explainability to make machine unlearning trustworthy and
+auditable.
+\end{abstract}
+
+\begin{plan}
+\tmpl{Abstract --- one paragraph, $\sim$200 words, no citations.}
+Sentence-by-sentence pattern of the template: (1) the problem and why it
+matters; (2) the approach that has emerged (``\ldots has emerged as an
+effective approach to\ldots''); (3) ``This Review provides an overview of
+recent advancements in\ldots''; (4) the key method families with what each is
+used for; (5) ``Challenges in \ldots are discussed, alongside strategies
+to\ldots''; (6) ``Future challenges and opportunities are discussed:
+\ldots''; (7) ``By summarizing current practices and identifying critical
+challenges, this Review highlights\ldots''. The draft above follows this
+pattern in our own words --- revise at the end.
+\end{plan}
+
+% =====================================================================
+%  INTRODUCTION  (template: 8 paragraphs, no sub-headings, Figs 1--2)
+% =====================================================================
+\section*{Introduction}
+
+\begin{plan}
+\tmpl{Introduction --- eight paragraphs, no sub-headings. Fig.~1 and Fig.~2 are called here.}
+Write one paragraph for each item, in this order.
+\begin{enumerate}
+  \item \textbf{Burden of the problem} \textit{(template P1: prevalence,
+  economic cost, COVID-19 effect, treatment gap).} Ours: scale of the
+  need to forget --- right-to-be-forgotten requests under GDPR/CCPA,
+  copyright litigation over training data, poisoned or erroneous data,
+  harmful capabilities in foundation models, cost of retraining large
+  models. Use concrete numbers where sources allow.\cite{cao2015towards,bourtoule2021machine,ginart2019making}
+  \item \textbf{Limits of existing tools} \textit{(template P2: PHQ-9,
+  GAD-7, structured interviews --- useful but limited).} Ours: exact
+  retraining and sharding are reliable but costly; certified removal holds
+  only under assumptions; approximate methods are judged mainly by forget-set
+  accuracy and membership inference, which can be gamed or misleading.\cite{guo2020certified,xue2026reliable}
+  \item \textbf{Need to integrate heterogeneous information} \textit{(template P3:
+  ``The effort to integrate heterogeneous sources of information\ldots'', RDoC).}
+  Ours: forgetting must be judged from several kinds of evidence at once
+  --- behaviour, internal representations, privacy, recoverability,
+  reference models, formal guarantees.
+  \item \textbf{A dimensional framework} \textit{(template P4: ``The dimensional
+  perspective of RDoC complements\ldots'').} Ours: a lifecycle view of
+  forgetting (localize, guide, monitor, diagnose, verify, stress-test)
+  complements single end-point metrics. Call Fig.~\ref{fig:overview}.
+  \item \textbf{``This Review investigates the recent advancements in\ldots''}
+  \textit{(template P5).} State scope and organisation of the Review;
+  position it against general MU surveys,\cite{nguyen2025survey,sehgal2026forgetting}
+  LLM-unlearning reviews\cite{liu2025rethinking} and the verification survey.\cite{xue2026reliable}
+  \item \textbf{Advances in AI} \textit{(template P6: ``Advances in artificial
+  intelligence (AI) have greatly improved\ldots'' --- CNNs, RNNs, BERT).} Ours:
+  advances in XAI --- LIME, SHAP, Grad-CAM, influence functions, TCAV,\cite{ribeiro2016why,lundberg2017unified,selvaraju2017gradcam,koh2017understanding,kim2018tcav}
+  and newer sparse autoencoders, expert attribution and circuit analysis;
+  caution that explanation is not causal understanding.\cite{rudin2019stop}
+  \item \textbf{Inadequacy of single approaches} \textit{(template P7: ``The recognized
+  inadequacies of unimodal methodologies\ldots'', followed by cross-modal
+  attention).} Ours: output-only evaluation misses residual knowledge;
+  recent work brings interpretability into the unlearning process itself ---
+  attribution-based verification,\cite{vidal2025verifying} SAE-based concept
+  unlearning,\cite{cywinski2025saeuron} expert attribution in MoE models,\cite{zhuang2025seuf}
+  doubts about localization,\cite{lee2025localization} circuit-based difficulty.\cite{cheng2026mechanistic}
+  \item \textbf{Statistical overview} \textit{(template P8: ``Figure 2 provides a
+  statistical overview of\ldots'').} Describe Fig.~\ref{fig:landscape}: publication
+  growth, topic clusters, frequent terms and phrases from the collected literature.
+\end{enumerate}
+\end{plan}
+
+\begin{figure}[h]
+\centering
+\figph{6cm}{Fig.~1 placeholder --- same five-panel layout as template Fig.~1.\\[4pt]
+\textbf{a}, unlearning targets (sample, class, concept, identity/style, factual knowledge, user/client, graph element)
+[template: primary modalities];
+\textbf{b}, explanation families (attribution/saliency, influence, concept, mechanistic)
+[template: embedding techniques];
+\textbf{c}, intervention loci (data, objective, gradient, parameter, expert/module, representation, output)
+[template: fusion strategies];
+\textbf{d}, the XAI lifecycle: localize $\rightarrow$ guide $\rightarrow$ monitor $\rightarrow$ diagnose $\rightarrow$ verify/audit $\rightarrow$ stress-test
+[template: feature extractors];
+\textbf{e}, evidence of forgetting: behavioural, explanation, representation, privacy, recovery, reference-model, formal
+[template: randomized controlled trials].}
+\caption{\textbf{Overview of explainable AI approaches for machine unlearning.}
+The key components of explainable machine-unlearning frameworks include
+unlearning targets (a); explanation families (b); intervention loci (c);
+lifecycle roles of explainability (d); and evidence used to verify forgetting (e).
+\textit{[Legend written in the template's pattern; define abbreviations at the end.]}}
+\label{fig:overview}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\figph{5.5cm}{Fig.~2 placeholder --- same five-panel layout as template Fig.~2, generated from the collected paper set.\\[4pt]
+\textbf{a}, number of articles per year (XAI\,+\,MU; MU only; XAI only);
+\textbf{b}, chord diagram of topics and associated words from latent Dirichlet allocation (LDA);
+\textbf{c}, word cloud (term size = frequency);
+\textbf{d}, most frequent terms;
+\textbf{e}, most common phrases of length two to three.}
+\caption{\textbf{Overview of explainable AI and machine unlearning research.}
+a, The number of articles published per year. XAI, explainable artificial intelligence; MU, machine unlearning.
+b, A chord diagram of topics and associated words generated through latent Dirichlet allocation.
+c, A word cloud in which term size reflects frequency. d,e, The most frequent terms (d) and the most common phrases of length two to three (e).}
+\label{fig:landscape}
+\end{figure}
+
+% =====================================================================
+%  SECTION 2  (template: "Data modalities for depression and anxiety")
+% =====================================================================
+\section*{Explanation modalities for machine unlearning}
+
+\begin{plan}
+\tmpl{``Data modalities for depression and anxiety'' --- short opening paragraph, then four sub-sections (Visual / Text / Audio / Signal modality).}
+Opening paragraph: forgetting has increasingly been characterized through
+several kinds of explanation; each gives a different view and their
+combination gives a fuller picture. Then one sub-section per family. In each
+sub-section follow the template's internal order: what the modality is
+$\rightarrow$ what signals it captures $\rightarrow$ which deep-learning/XAI
+methods are used $\rightarrow$ what it reveals about forgetting.
+\end{plan}
+
+\subsection*{Attribution and saliency modality}
+\begin{plan}
+\tmpl{``Visual modality''.}
+Feature, token and pixel attributions: LIME, SHAP, gradients, Integrated
+Gradients, Grad-CAM;\cite{ribeiro2016why,lundberg2017unified,selvaraju2017gradcam}
+attribution change before vs after unlearning.
+\end{plan}
+
+\subsection*{Example- and influence-based modality}
+\begin{plan}
+\tmpl{``Text modality''.}
+Influence functions\cite{koh2017understanding} and training-data attribution;
+the natural link to unlearning --- both ask what a training example contributed.
+\end{plan}
+
+\subsection*{Concept-based modality}
+\begin{plan}
+\tmpl{``Audio modality''.}
+TCAV,\cite{kim2018tcav} concept bottlenecks, linear concept erasure; mapping
+human deletion requests (a style, an identity, a topic) onto model internals.
+\end{plan}
+
+\subsection*{Representation and mechanistic modality}
+\begin{plan}
+\tmpl{``Signal modality''.}
+Probing, sparse autoencoders, neurons, experts, parameter subspaces, circuits;
+the main tools for LLM and diffusion-model unlearning.\cite{cywinski2025saeuron,zhuang2025seuf,cheng2026mechanistic}
+\end{plan}
+
+% =====================================================================
+%  SECTION 3  (template: "Fundamentals of multimodal deep learning")
+% =====================================================================
+\section*{Fundamentals of explainable machine unlearning}
+
+\begin{plan}
+\tmpl{``Fundamentals of multimodal deep learning'' --- one-line opening (``This section explores the core concepts\ldots''), then two sub-sections; the section ends by calling Fig.~3.}
+\end{plan}
+
+\subsection*{Overview of explainable machine unlearning}
+\begin{plan}
+\tmpl{``Overview of multimodal deep learning'' --- definitions and how the parts fit together.}
+Problem formulation: $D=D_r\cup D_f$; original model $M=\mathcal{A}(D)$;
+unlearned model $M_u=\mathcal{U}(M,D_f,D_r)$; reference model $M_r=\mathcal{A}(D_r)$.
+What ``behaves like $M_r$'' means under exact, certified, approximate and
+heuristic unlearning.\cite{guo2020certified,bourtoule2021machine} Where
+explanation functions $E(M,x)$ enter, and explanation shift
+$\Delta_E(x)=d\big(E(M,x),E(M_u,x)\big)$. Define verification, auditing and
+certification, and the key distinction: explanation $\neq$ localization
+$\neq$ causal mechanism $\neq$ verification $\neq$ certification.
+\end{plan}
+
+\subsection*{Advantages and limitations of different unlearning mechanisms}
+\begin{plan}
+\tmpl{``Advantages and limitations of different deep learning modules'' --- one opening sentence, then a \emph{bullet list}, one bullet per module (strength; weakness; where it is typically used).}
+Keep the bullet format below. Close with the template's closing move: a
+sentence on remaining challenges, then ``\ldots we have illustrated an example in
+Fig.~\ref{fig:pipeline}.''
+\end{plan}
+\begin{itemize}
+  \item \textbf{Retraining and sharding} --- \textit{strength; weakness; typical use.}
+  \item \textbf{Gradient-based updates and objective modification} --- \textit{strength; weakness; typical use.}
+  \item \textbf{Influence-based correction} --- \textit{strength; weakness; typical use.}
+  \item \textbf{Pruning, sparsity and weight saliency} --- \textit{strength; weakness; typical use.}
+  \item \textbf{Representation and activation intervention} --- \textit{strength; weakness; typical use.}
+  \item \textbf{Module and expert editing} --- \textit{strength; weakness; typical use.}
+\end{itemize}
+
+\begin{figure}[h]
+\centering
+\figph{4.5cm}{Fig.~3 placeholder --- one worked example framework, same style as template Fig.~3.\\[3pt]
+e.g.\ SAE features / expert attribution localize the target $\rightarrow$ targeted intervention
+$\rightarrow$ explanation-based and behavioural checks $\rightarrow$ recovery stress-test.}
+\caption{\textbf{An example of an explainability-guided machine-unlearning framework.}
+In this framework, \ldots \textit{[describe each block in order, as the template does; define symbols at the end.]}}
+\label{fig:pipeline}
+\end{figure}
+
+% =====================================================================
+%  SECTION 4  (template: "Multimodal deep learning for depression and anxiety detection")
+% =====================================================================
+\section*{Explainable AI for machine-unlearning characterization and verification}
+
+\begin{plan}
+\tmpl{``Multimodal deep learning for depression and anxiety detection'' --- opening paragraph, then three sub-sections; Table~1 called here.}
+Opening paragraph in the template's pattern: ``This section summarizes the
+recent advances in\ldots We organize it into three subsections: \ldots, \ldots and
+\ldots. Specific models, datasets and other relevant details are summarized in
+Table~\ref{tab:studies}. In the `Evaluation' column of Table~\ref{tab:studies},
+two/three primary evaluation methods are highlighted: \ldots The same abbreviations
+are also used in Tables~\ref{tab:perfvision} and~\ref{tab:perfllm}.'' Then mention
+a Supplementary Fig.~1 summarising the distribution of models, explanation
+families and lifecycle roles.
+\end{plan}
+
+\subsection*{Explainability-guided unlearning}
+\begin{plan}
+\tmpl{``Depression detection'' --- a 2--3 sentence opening (``\ldots The following subsections discuss X and Y as the key components\ldots''), then two bold run-in paragraphs.}
+\end{plan}
+\runin{Explainability for localizing unlearning targets}
+\begin{plan}
+\tmpl{``Behavioral data in depression detection.''}
+Identifying what and where to forget: examples, features, concepts,
+parameters, experts, representations, circuits.\cite{zhuang2025seuf,cywinski2025saeuron}
+Write comparatively, study by study, as the template does
+(``For example, X et al. proposed\ldots Similarly, Y et al. developed\ldots'').
+\end{plan}
+\runin{Explainability for guiding unlearning interventions}
+\begin{plan}
+\tmpl{``Neuroimaging data in depression detection.''}
+Using localized components to decide where to intervene; whether localization is
+causally useful --- evidence that effective unlearning need not modify a uniquely
+localized parameter set.\cite{lee2025localization} Monitoring of explanation
+trajectories during unlearning fits at the end of this paragraph. End, like the
+template, with a ``Despite the promising results\ldots'' limitation sentence.
+\end{plan}
+
+\subsection*{Explainability-based verification of unlearning}
+\begin{plan}
+\tmpl{``Anxiety detection'' --- no run-ins; opens with why the task is harder/less mature, then reviews studies.}
+Opens: verification with explanations is less mature than guided unlearning.
+Cover post-unlearning diagnosis, attribution-based verification and auditing,\cite{vidal2025verifying}
+and stress-testing for residual or recoverable knowledge. Include the evidence
+layers (behavioural, explanation, representation, privacy, recovery,
+reference-model, formal) in prose here; a large $\Delta_E$ alone is not
+successful forgetting.
+\end{plan}
+
+\subsection*{Integrated explainability across the unlearning lifecycle}
+\begin{plan}
+\tmpl{``Integrated detection of depression and anxiety'' --- opens with ``\ldots has been gaining momentum, but it continues to face challenges\ldots'', then ``In recent years, \ldots has been attempted\ldots For example, X et al.\ proposed\ldots''.}
+Studies that use explainability at several lifecycle stages at once;
+mechanistic circuit analysis that predicts unlearning difficulty;\cite{cheng2026mechanistic}
+the reverse direction, where unlearning is used to test explanatory hypotheses.
+\end{plan}
+
+\begin{table}[p]
+\centering\scriptsize
+\caption{\textbf{Explainable AI for machine unlearning in this Review.}
+CV, cross-validation; Ind.\ test, independent held-out test; Ret., comparison with a retrained reference model; MIA, membership-inference attack.
+\textit{[Same 7-column pattern as template Table~1 (Category | Core model | Data modality | Dataset | Sample amount | Evaluation | Reference). Fill from the paper spreadsheet; group rows by Category.]}}
+\label{tab:studies}
+\begin{tabularx}{\linewidth}{@{}l X l l l l l@{}}
+\toprule
+Category & Core XAI method & Unlearning target & Dataset & Model & Evaluation & Reference \\
+\midrule
+\multirow{3}{*}{Guided unlearning}
+ & Expert attribution & Hazardous knowledge & WMDP & MoE LLM & & Zhuang et al.\cite{zhuang2025seuf} \\
+ & Sparse autoencoder features & Concepts / styles & UnlearnCanvas & Diffusion & & Cywi\'nski \& Deja\cite{cywinski2025saeuron} \\
+ & Parameter attribution & Factual knowledge & & LLM & & Lee et al.\cite{lee2025localization} \\
+\midrule
+\multirow{2}{*}{Verification}
+ & Attribution maps & Classes / samples & & CNN & & Vidal et al.\cite{vidal2025verifying} \\
+ & & & & & & \\
+\midrule
+\multirow{2}{*}{Integrated}
+ & Circuit analysis & Samples & & LLM & & Cheng et al.\cite{cheng2026mechanistic} \\
+ & & & & & & \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =====================================================================
+%  SECTION 5  (template: "Multimodal benchmark dataset for depression and anxiety detection")
+% =====================================================================
+\section*{Benchmark datasets for explainable machine unlearning}
+
+\begin{plan}
+\tmpl{``Multimodal benchmark dataset for depression and anxiety detection'' --- two opening paragraphs (``To enhance research accessibility, we collected and summarized publicly available\ldots'' and ``Table~2 provides a structured summary\ldots''), then four sub-sections.}
+\end{plan}
+
+\subsection*{Benchmark datasets for classification and vision unlearning}
+\begin{plan}
+\tmpl{``Multimodal benchmark datasets for depression detection''.}
+CIFAR-10/100, SVHN, Tiny-ImageNet/ImageNet, CelebA; class-, sub-class- and
+random-sample forgetting protocols. One short paragraph per dataset family.
+\end{plan}
+
+\subsection*{Benchmark datasets for language-model unlearning}
+\begin{plan}
+\tmpl{``Multimodal benchmark datasets for anxiety detection''.}
+TOFU,\cite{maini2024tofu} MUSE,\cite{shi2025muse} WMDP\cite{li2024wmdp} and
+further benchmarks from the spreadsheet.
+\end{plan}
+
+\subsection*{Other benchmark unlearning datasets}
+\begin{plan}
+\tmpl{``Other benchmark mental disorder datasets''.}
+Diffusion concept/style erasure (e.g.\ UnlearnCanvas), graph datasets,
+federated client-removal, recommender settings.
+\end{plan}
+
+\subsection*{Performance results on benchmark datasets}
+\begin{plan}
+\tmpl{``Performance results on benchmark datasets'' --- opening sentence (``We present a comparative analysis of\ldots''), then one paragraph per table (``For behavioral datasets (Table~3)\ldots'', ``For neuroimaging datasets (Table~4)\ldots'').}
+Ours: ``For classification and vision benchmarks (Table~\ref{tab:perfvision})\ldots'' and
+``For language-model benchmarks (Table~\ref{tab:perfllm})\ldots''. Note which
+studies also report explanation-based metrics.
+\end{plan}
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{\textbf{Database development for machine unlearning.}
+\textit{[Same 8-column pattern as template Table~2 (Category | Database | Development year | Number of samples | Modals | Assessment tool(s) | Database link | Reference).]}}
+\label{tab:datasets}
+\begin{tabularx}{\linewidth}{@{}l l l l l X l l@{}}
+\toprule
+Category & Benchmark & Year & Samples & Modality & Forget target / evaluation protocol & Link & Reference \\
+\midrule
+\multirow{2}{*}{Vision} & CIFAR-10/100 & & & Image & Class, random sample & & \\
+ & & & & & & & \\
+\multirow{3}{*}{Language} & TOFU & 2024 & & Text & Fictitious author profiles & & \cite{maini2024tofu} \\
+ & MUSE & 2025 & & Text & Books and news corpora & & \cite{shi2025muse} \\
+ & WMDP & 2024 & & Text & Hazardous knowledge & & \cite{li2024wmdp} \\
+Other & UnlearnCanvas & & & Image & Styles and objects (diffusion) & & \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{\textbf{Performance comparisons between explainability-based unlearning methods on classification and vision benchmarks.}
+\textit{[Template Table~3 pattern: dataset as group row, one metric per column, then Evaluation and Reference.]}}
+\label{tab:perfvision}
+\begin{tabular}{@{}l c c c c c c l l@{}}
+\toprule
+Dataset & Forget acc. & Retain acc. & Test acc. & MIA & Expl.\ shift & Time & Evaluation & Reference \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{CIFAR-10}}\\
+ & -- & -- & -- & -- & -- & -- & & \\
+\multicolumn{9}{@{}l}{\textit{CIFAR-100}}\\
+ & -- & -- & -- & -- & -- & -- & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{\textbf{Performance comparisons between explainability-based unlearning methods on language-model benchmarks.}
+\textit{[Template Table~4 pattern.]}}
+\label{tab:perfllm}
+\begin{tabular}{@{}l c c c c c l l@{}}
+\toprule
+Dataset & Forget quality & Model utility & Forget acc. & Retain acc. & Recovery & Evaluation & Reference \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{TOFU}}\\
+ & -- & -- & -- & -- & -- & & \\
+\multicolumn{8}{@{}l}{\textit{WMDP}}\\
+ & -- & -- & -- & -- & -- & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+%  SECTION 6  (template: "Future challenges and directions")
+% =====================================================================
+\section*{Future challenges and directions}
+
+\begin{plan}
+\tmpl{``Future challenges and directions'' --- opening paragraph (``This survey summarizes the current state of\ldots Despite the progress, several critical challenges remain\ldots Figure~4 provides an overview of these challenges, to be addressed in detail below.''), then two sub-sections built from bold run-in paragraphs. Nesting below is identical to the template; indented items are the template's nested run-ins.}
+\end{plan}
+
+\begin{figure}[h]
+\centering
+\figph{4.5cm}{Fig.~4 placeholder --- same two-column layout as template Fig.~4.\\[3pt]
+Left: evidence-related challenges. Right: model and integration challenges.}
+\caption{\textbf{The major challenges for explainable machine unlearning are grouped into two main categories.}
+Evidence-related challenges (left), including \ldots; and model and integration challenges (right), covering \ldots.
+Addressing these challenges requires \ldots}
+\label{fig:challenges}
+\end{figure}
+
+\subsection*{Evidence-related challenges}
+\begin{plan}\tmpl{``Data-related challenges''.}\end{plan}
+
+\runin{Standardized benchmarks for explainable unlearning}
+\begin{plan}\tmpl{``Large-scale benchmark datasets.''}
+Heterogeneous forget sets, baselines and metrics; no benchmark jointly scores
+forgetting, utility, privacy, explanation behaviour, recovery, efficiency and
+human auditability.\end{plan}
+
+\runin{Privacy leakage, auditing silos and solutions for trustworthy verification}
+\begin{plan}\tmpl{``Privacy, data silos and solutions for collaborative learning.'' (parent of the next two run-ins)}
+Explanations may re-disclose the information being deleted; providers hold
+the model while data owners need proof.\end{plan}
+
+\runin{Privacy-preserving explanations for unlearning audits}
+\begin{plan}\tmpl{``Federated learning for privacy-preserving collaboration.'' (nested)}\end{plan}
+
+\runin{Black-box and third-party auditing}
+\begin{plan}\tmpl{``Meta-learning for low-resource, distributed scenarios.'' (nested)}
+White-box mechanistic evidence vs API-only auditors.\end{plan}
+
+\runin{Diverse evidence of forgetting}
+\begin{plan}\tmpl{``Diverse data modalities and features.'' (parent of the next three run-ins)}
+Moving from a single forgetting score to converging evidence.\end{plan}
+
+\runin{Representation-level evidence}
+\begin{plan}\tmpl{``Molecular data.'' (nested)} Probes and similarity analyses for residual encoding.\end{plan}
+
+\runin{Recovery and adversarial evidence}
+\begin{plan}\tmpl{``Physiological signals.'' (nested)} Relearning, paraphrase and adversarial recovery tests.\end{plan}
+
+\runin{Reference-model and formal evidence}
+\begin{plan}\tmpl{``Neuroimaging.'' (nested)} Comparison with $M_r$; certified guarantees.\cite{guo2020certified}\end{plan}
+
+\runin{Handling sequential and continual unlearning requests}
+\begin{plan}\tmpl{``Handling missing data in multimodal datasets.''}
+Repeated deletion requests; explanation drift over time; strategies.\end{plan}
+
+\runin{Explanation faithfulness and mitigation of instability}
+\begin{plan}\tmpl{``Dataset bias and algorithmic mitigation.''}
+Explainers, baselines, layers, prompts and seeds disagree; validated
+explanation-shift measures.\end{plan}
+
+\subsection*{Model and integration challenges}
+\begin{plan}\tmpl{``Model and integration challenges''.}\end{plan}
+
+\runin{Foundation models and scale}
+\begin{plan}\tmpl{``Foundation models and transfer learning.'' (parent of the next three run-ins; template opens ``Below, we highlight the representative examples across\ldots'')}
+Retraining references, repeated explanation, mechanistic analysis and
+exhaustive recovery tests become costly at scale.\end{plan}
+
+\runin{Large language models}
+\begin{plan}\tmpl{``Text-based models.'' (nested)}\end{plan}
+
+\runin{Diffusion and generative models}
+\begin{plan}\tmpl{``Speech-based models.'' (nested)}\end{plan}
+
+\runin{Multimodal and compound AI systems}
+\begin{plan}\tmpl{``Vision and multimodal models.'' (nested)}
+Includes retrieval-augmented and agentic systems: forgetting across
+parameters, indexes, memories and tools.\end{plan}
+
+\runin{Advanced evidence-fusion techniques}
+\begin{plan}\tmpl{``Advanced feature fusion techniques.''}
+Combining
+$\mathcal{E}_{MU}=\{E_{\text{behav}},E_{\text{XAI}},E_{\text{repr}},E_{\text{priv}},E_{\text{recov}},E_{\text{ref}},E_{\text{formal}}\}$;
+how to calibrate and weight evidence channels.\end{plan}
+
+\runin{Causal and mechanistic interpretability}
+\begin{plan}\tmpl{``Interpretability and explainability.'' --- the run-in paragraph is followed by three un-headed paragraphs: (i) ``Recent studies have moved beyond\ldots'', (ii) ``Looking ahead, there is a clear opportunity and urgent need\ldots'', (iii) ``Last but not least, translational validation\ldots''.}
+Run-in paragraph: from correlational attribution to interventional tests;
+the localization fallacy.\cite{lee2025localization}
+(i) recent mechanistic and circuit-level work;\cite{cheng2026mechanistic}
+(ii) looking ahead: human-in-the-loop auditing --- does XAI improve auditors' decisions?
+(iii) last but not least: governance and compliance --- technical evidence is not
+legal proof of erasure; towards an assurance science of machine forgetting.\end{plan}
+
+% =====================================================================
+%  CONCLUSION  (template: three paragraphs)
+% =====================================================================
+\section*{Conclusion}
+
+\begin{plan}
+\tmpl{``Conclusion'' --- three paragraphs.}
+\begin{enumerate}
+  \item Field in one sentence; what explainable unlearning integrates; which
+  advances show promise yet remain under-explored.
+  \item ``A major barrier is\ldots'' --- the lack of standardized, multi-evidence
+  benchmarks; then the other key challenges in one sentence each.
+  \item ``We urge the prioritization of\ldots'' --- the call to action; final sentence
+  on the long-term goal (trustworthy, auditable forgetting).
+\end{enumerate}
+\end{plan}
+
+% =====================================================================
+%  BACK MATTER  (template order)
+% =====================================================================
+\section*{Reporting summary}
+Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.
+
+\bibliographystyle{unsrtnat}
+\bibliography{references,references_collected}
+
+\section*{Author contributions}
+\begin{plan}\tmpl{Contribution statement per author, e.g.\ ``A.B.: literature review/collection, writing; C.D.: figures and tables; E.F.: supervision, review and editing.''}\end{plan}
+
+\section*{Competing interests}
+The authors declare no competing interests.
+
+\section*{Additional information}
+\textbf{Supplementary information} The online version contains supplementary material available at [link].\\
+\textbf{Correspondence and requests for materials} should be addressed to [corresponding author].
+
+\end{document}

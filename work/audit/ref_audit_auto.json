@@ -1,0 +1,1415 @@
+[
+ {
+  "num": 1,
+  "key": "feretzakis2025gdpr",
+  "title": "{GDPR and Large Language Models: Technical and Legal Obstacles}",
+  "bib_venue": "Future Internet",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.3390/fi17040151",
+  "issues": ""
+ },
+ {
+  "num": 2,
+  "key": "zhang2024right",
+  "title": "{Right to be forgotten in the Era of large language models: implications, challenges, and solutions}",
+  "bib_venue": "AI and Ethics",
+  "bib_year": "2024",
+  "source": "Crossref doi:10.1007/s43681-024-00573-9",
+  "issues": ""
+ },
+ {
+  "num": 3,
+  "key": "maini2024tofu",
+  "title": "{TOFU}: A Task of Fictitious Unlearning for {LLMs}",
+  "bib_venue": "First Conference on Language Modeling",
+  "bib_year": "2024",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 4,
+  "key": "shi2025muse",
+  "title": "{MUSE}: Machine Unlearning Six-Way Evaluation for Language Models",
+  "bib_venue": "International Conference on Learning Representations",
+  "bib_year": "2025",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 5,
+  "key": "li2024wmdp",
+  "title": "The {WMDP} Benchmark: Measuring and Reducing Malicious Use with Unlearning",
+  "bib_venue": "Proceedings of the 41st International Conference on Machine Learning",
+  "bib_year": "2024",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 6,
+  "key": "cao2015towards",
+  "title": "Towards Making Systems Forget with Machine Unlearning",
+  "bib_venue": "2015 IEEE Symposium on Security and Privacy",
+  "bib_year": "2015",
+  "source": "Crossref doi:10.1109/SP.2015.35",
+  "issues": ""
+ },
+ {
+  "num": 7,
+  "key": "bourtoule2021machine",
+  "title": "Machine Unlearning",
+  "bib_venue": "2021 IEEE Symposium on Security and Privacy",
+  "bib_year": "2021",
+  "source": "Crossref doi:10.1109/SP40001.2021.00019",
+  "issues": ""
+ },
+ {
+  "num": 8,
+  "key": "ginart2019making",
+  "title": "Making {AI} Forget You: Data Deletion in Machine Learning",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2019",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 9,
+  "key": "guo2020certified",
+  "title": "Certified Data Removal from Machine Learning Models",
+  "bib_venue": "Proceedings of the 37th International Conference on Machine Learning",
+  "bib_year": "2020",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 10,
+  "key": "graves2021amnesiac",
+  "title": "{Amnesiac Machine Learning}",
+  "bib_venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "bib_year": "2021",
+  "source": "Crossref doi:10.1609/aaai.v35i13.17371",
+  "issues": ""
+ },
+ {
+  "num": 11,
+  "key": "chundawat2023can",
+  "title": "{Can Bad Teaching Induce Forgetting? Unlearning in Deep Networks Using an Incompetent Teacher}",
+  "bib_venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "bib_year": "2023",
+  "source": "Crossref doi:10.1609/aaai.v37i6.25879",
+  "issues": ""
+ },
+ {
+  "num": 12,
+  "key": "jia2023model",
+  "title": "{Model Sparsity Can Simplify Machine Unlearning}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2023",
+  "source": "Crossref doi:10.52202/075280-2246",
+  "issues": ""
+ },
+ {
+  "num": 13,
+  "key": "shokri2016membership",
+  "title": "{Membership Inference Attacks against Machine Learning Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2016",
+  "source": "arXiv:1610.05820",
+  "issues": "cited as arXiv preprint but a venue is recorded -> comment: In the proceedings of the IEEE Symposium on Security and Privacy, 2017 | S2 venue: IEEE Symposium on Security and Privacy"
+ },
+ {
+  "num": 14,
+  "key": "chen2021when",
+  "title": "{When Machine Unlearning Jeopardizes Privacy}",
+  "bib_venue": "Proceedings of the 2021 ACM SIGSAC Conference on Computer and Communications Security",
+  "bib_year": "2021",
+  "source": "Crossref doi:10.1145/3460120.3484756",
+  "issues": ""
+ },
+ {
+  "num": 15,
+  "key": "thudi2021necessity",
+  "title": "{On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning}",
+  "bib_venue": "31st USENIX Security Symposium",
+  "bib_year": "2022",
+  "source": "arXiv:2110.11891",
+  "issues": "year: bib 2022 vs arXiv:2110.11891 2021 ; INFO venue evidence -> comment: published in 31st USENIX Security Symposium | S2 venue: USENIX Security Symposium"
+ },
+ {
+  "num": 16,
+  "key": "gao2026illusion",
+  "title": "{An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations}",
+  "bib_venue": "International Conference on Artificial Intelligence and Statistics (AISTATS)",
+  "bib_year": "2026",
+  "source": "arXiv:2604.08271",
+  "issues": "INFO venue evidence -> comment: 9 pages main text, 21 pages total, 6 figures. Accepted at AISTATS 2026"
+ },
+ {
+  "num": 17,
+  "key": "xu2025unlearning",
+  "title": "{Unlearning Isn't Deletion: Investigating Reversibility of Machine Unlearning in LLMs}",
+  "bib_venue": "International Conference on Machine Learning (ICML)",
+  "bib_year": "2026",
+  "source": "arXiv:2505.16831",
+  "issues": "year: bib 2026 vs arXiv:2505.16831 2025 ; INFO venue evidence -> comment: ICML 2026, accepted to appear"
+ },
+ {
+  "num": 18,
+  "key": "lucki2024adversarial",
+  "title": "{An Adversarial Perspective on Machine Unlearning for AI Safety}",
+  "bib_venue": "Transactions on Machine Learning Research",
+  "bib_year": "2025",
+  "source": "arXiv:2409.18025",
+  "issues": "first author: bib '{\\L}ucki, Jakub' vs official 'Jakub \u0141ucki' ; year: bib 2025 vs arXiv:2409.18025 2024 ; INFO venue evidence -> comment: Published in Transactions on Machine Learning Research (TMLR); Best technical paper at Neurips 2024 SoLaR work | S2 venue: Trans. Mach. Learn. Res."
+ },
+ {
+  "num": 19,
+  "key": "xue2026reliable",
+  "title": "Towards Reliable Forgetting: A Survey on Machine Unlearning Verification",
+  "bib_venue": "ACM Computing Surveys",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.1145/3807451",
+  "issues": ""
+ },
+ {
+  "num": 20,
+  "key": "nguyen2025survey",
+  "title": "A Survey of Machine Unlearning",
+  "bib_venue": "ACM Transactions on Intelligent Systems and Technology",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.1145/3749987",
+  "issues": ""
+ },
+ {
+  "num": 21,
+  "key": "sehgal2026forgetting",
+  "title": "From Forgetting to Future: A Survey of Machine Unlearning Approaches",
+  "bib_venue": "WIREs Data Mining and Knowledge Discovery",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.1002/widm.70082",
+  "issues": ""
+ },
+ {
+  "num": 22,
+  "key": "xu2024machine",
+  "title": "{Machine Unlearning: Solutions and Challenges}",
+  "bib_venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+  "bib_year": "2024",
+  "source": "Crossref doi:10.1109/tetci.2024.3379240",
+  "issues": ""
+ },
+ {
+  "num": 23,
+  "key": "liu2025rethinking",
+  "title": "Rethinking Machine Unlearning for Large Language Models",
+  "bib_venue": "Nature Machine Intelligence",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.1038/s42256-025-00985-0",
+  "issues": ""
+ },
+ {
+  "num": 24,
+  "key": "ren2025sok",
+  "title": "{SoK: Machine Unlearning for Large Language Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2506.09227",
+  "issues": ""
+ },
+ {
+  "num": 25,
+  "key": "ribeiro2016why",
+  "title": "``Why Should {I} Trust You?'': Explaining the Predictions of Any Classifier",
+  "bib_venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "bib_year": "2016",
+  "source": "Crossref doi:10.1145/2939672.2939778",
+  "issues": "title differs (sim 0.49): official '\"Why Should I Trust You?\"'"
+ },
+ {
+  "num": 26,
+  "key": "lundberg2017unified",
+  "title": "A Unified Approach to Interpreting Model Predictions",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2017",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 27,
+  "key": "selvaraju2017gradcam",
+  "title": "Grad-{CAM}: Visual Explanations from Deep Networks via Gradient-Based Localization",
+  "bib_venue": "Proceedings of the IEEE International Conference on Computer Vision",
+  "bib_year": "2017",
+  "source": "Crossref doi:10.1109/ICCV.2017.74",
+  "issues": ""
+ },
+ {
+  "num": 28,
+  "key": "sundararajan2017axiomatic",
+  "title": "{Axiomatic Attribution for Deep Networks}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2017",
+  "source": "arXiv:1703.01365",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: International Conference on Machine Learning"
+ },
+ {
+  "num": 29,
+  "key": "koh2017understanding",
+  "title": "Understanding Black-box Predictions via Influence Functions",
+  "bib_venue": "Proceedings of the 34th International Conference on Machine Learning",
+  "bib_year": "2017",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 30,
+  "key": "kim2018tcav",
+  "title": "Interpretability Beyond Feature Attribution: Quantitative Testing with Concept Activation Vectors ({TCAV})",
+  "bib_venue": "Proceedings of the 35th International Conference on Machine Learning",
+  "bib_year": "2018",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 31,
+  "key": "meng2022locating",
+  "title": "{Locating and Editing Factual Associations in GPT}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2022",
+  "source": "Crossref doi:10.52202/068431-1262",
+  "issues": ""
+ },
+ {
+  "num": 32,
+  "key": "cunningham2023sparse",
+  "title": "{Sparse Autoencoders Find Highly Interpretable Features in Language Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2023",
+  "source": "arXiv:2309.08600",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: International Conference on Learning Representations"
+ },
+ {
+  "num": 33,
+  "key": "wang2022interpretability",
+  "title": "{Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2022",
+  "source": "arXiv:2211.00593",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: International Conference on Learning Representations"
+ },
+ {
+  "num": 34,
+  "key": "rudin2019stop",
+  "title": "Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead",
+  "bib_venue": "Nature Machine Intelligence",
+  "bib_year": "2019",
+  "source": "Crossref doi:10.1038/s42256-019-0048-x",
+  "issues": ""
+ },
+ {
+  "num": 35,
+  "key": "adebayo2018sanity",
+  "title": "{Sanity Checks for Saliency Maps}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2018",
+  "source": "arXiv:1810.03292",
+  "issues": "INFO venue evidence -> S2 venue: Neural Information Processing Systems"
+ },
+ {
+  "num": 36,
+  "key": "vidal2025verifying",
+  "title": "Verifying Machine Unlearning with Explainable {AI}",
+  "bib_venue": "Pattern Recognition: ICPR 2024 International Workshops and Challenges",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.1007/978-3-031-88223-4_32",
+  "issues": ""
+ },
+ {
+  "num": 37,
+  "key": "cywinski2025saeuron",
+  "title": "{SAeUron}: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders",
+  "bib_venue": "Proceedings of the 42nd International Conference on Machine Learning",
+  "bib_year": "2025",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 38,
+  "key": "zhuang2025seuf",
+  "title": "{SEUF}: Is Unlearning One Expert Enough for Mixture-of-Experts {LLMs}?",
+  "bib_venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.18653/v1/2025.acl-long.424",
+  "issues": ""
+ },
+ {
+  "num": 39,
+  "key": "cheng2026mechanistic",
+  "title": "A Mechanistic Perspective and Difficulty Metric for Unlearning",
+  "bib_venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.18653/v1/2026.findings-acl.532",
+  "issues": ""
+ },
+ {
+  "num": 40,
+  "key": "lee2025localization",
+  "title": "Does Localization Inform Unlearning? {A} Rigorous Examination of Local Parameter Attribution for Knowledge Unlearning in Language Models",
+  "bib_venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.18653/v1/2025.emnlp-main.1109",
+  "issues": ""
+ },
+ {
+  "num": 41,
+  "key": "hase2023localization",
+  "title": "{Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2023",
+  "source": "Crossref doi:10.52202/075280-0774",
+  "issues": "INFO venue evidence -> comment: NeurIPS 2023 (Spotlight). 26 pages, 22 figures | S2 venue: Neural Information Processing Systems"
+ },
+ {
+  "num": 42,
+  "key": "simonyan2013deep",
+  "title": "{Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2013",
+  "source": "arXiv:1312.6034",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: International Conference on Learning Representations"
+ },
+ {
+  "num": 43,
+  "key": "fan2023salun",
+  "title": "{SalUn: Empowering Machine Unlearning via Gradient-based Weight Saliency in Both Image Classification and Generation}",
+  "bib_venue": "International Conference on Learning Representations (ICLR)",
+  "bib_year": "2024",
+  "source": "arXiv:2310.12508",
+  "issues": "year: bib 2024 vs arXiv:2310.12508 2023 ; INFO venue evidence -> comment: Accepted by ICLR 2024 as a Spotlight paper | S2 venue: International Conference on Learning Representations"
+ },
+ {
+  "num": 44,
+  "key": "jia2024wagle",
+  "title": "{WAGLE: Strategic Weight Attribution for Effective and Modular Unlearning in Large Language Models}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2024",
+  "source": "Crossref doi:10.52202/079017-1767",
+  "issues": ""
+ },
+ {
+  "num": 45,
+  "key": "hoang2025illuminating",
+  "title": "{Illuminating the Black Box: Real-Time Monitoring of Backdoor Unlearning in CNNs via Explainable AI}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2511.21291",
+  "issues": ""
+ },
+ {
+  "num": 46,
+  "key": "pruthi2020estimating",
+  "title": "{Estimating Training Data Influence by Tracing Gradient Descent}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2020",
+  "source": "arXiv:2002.08484",
+  "issues": "INFO venue evidence -> comment: NeurIPS 2020 | S2 venue: Neural Information Processing Systems"
+ },
+ {
+  "num": 47,
+  "key": "park2023trak",
+  "title": "{TRAK: Attributing Model Behavior at Scale}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2023",
+  "source": "arXiv:2303.14186",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: International Conference on Machine Learning"
+ },
+ {
+  "num": 48,
+  "key": "meng2022active",
+  "title": "{Active forgetting via influence estimation for neural networks}",
+  "bib_venue": "International Journal of Intelligent Systems",
+  "bib_year": "2022",
+  "source": "Crossref doi:10.1002/int.22981",
+  "issues": ""
+ },
+ {
+  "num": 49,
+  "key": "georgiev2024attribute",
+  "title": "{Attribute-to-Delete: Machine Unlearning via Datamodel Matching}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2024",
+  "source": "arXiv:2410.23232",
+  "issues": ""
+ },
+ {
+  "num": 50,
+  "key": "fan2025imu",
+  "title": "{IMU: Influence-guided Machine Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2508.01620",
+  "issues": ""
+ },
+ {
+  "num": 51,
+  "key": "li2024delta",
+  "title": "{Delta-Influence: Unlearning Poisons via Influence Functions}",
+  "bib_venue": "NeurIPS Workshop on Attributing Model Behavior at Scale (ATTRIB)",
+  "bib_year": "2024",
+  "source": "arXiv:2411.13731",
+  "issues": "INFO venue evidence -> comment: Accepted at NeurIPS Workshop on Attributing Model Behavior at Scale (ATTRIB @ NeurIPS 2024)"
+ },
+ {
+  "num": 52,
+  "key": "wang2024data",
+  "title": "{Data Attribution for Text-to-Image Models by Unlearning Synthesized Images}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2024",
+  "source": "Crossref doi:10.52202/079017-0138",
+  "issues": ""
+ },
+ {
+  "num": 53,
+  "key": "koh2020concept",
+  "title": "{Concept Bottleneck Models}",
+  "bib_venue": "Proceedings of the 37th International Conference on Machine Learning",
+  "bib_year": "2020",
+  "source": "arXiv:2007.04612",
+  "issues": "INFO venue evidence -> comment: Edited for clarity from the ICML 2020 version | S2 venue: International Conference on Machine Learning"
+ },
+ {
+  "num": 54,
+  "key": "ravfogel2020null",
+  "title": "{Null It Out: Guarding Protected Attributes by Iterative Nullspace Projection}",
+  "bib_venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+  "bib_year": "2020",
+  "source": "Crossref doi:10.18653/v1/2020.acl-main.647",
+  "issues": ""
+ },
+ {
+  "num": 55,
+  "key": "belrose2023leace",
+  "title": "{LEACE: Perfect linear concept erasure in closed form}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2023",
+  "source": "Crossref doi:10.52202/075280-2884",
+  "issues": ""
+ },
+ {
+  "num": 56,
+  "key": "lin2026iced",
+  "title": "{ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2605.14309",
+  "issues": ""
+ },
+ {
+  "num": 57,
+  "key": "samanta2026hidden",
+  "title": "{Hidden not Deleted: How Networks Suppress Entangled Features}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2609.27593",
+  "issues": ""
+ },
+ {
+  "num": 58,
+  "key": "belinkov2021probing",
+  "title": "{Probing Classifiers: Promises, Shortcomings, and Advances}",
+  "bib_venue": "Computational Linguistics",
+  "bib_year": "2022",
+  "source": "Crossref doi:10.1162/coli_a_00422",
+  "issues": ""
+ },
+ {
+  "num": 59,
+  "key": "dai2022knowledge",
+  "title": "{Knowledge Neurons in Pretrained Transformers}",
+  "bib_venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+  "bib_year": "2022",
+  "source": "Crossref doi:10.18653/v1/2022.acl-long.581",
+  "issues": ""
+ },
+ {
+  "num": 60,
+  "key": "farrell2024applying",
+  "title": "{Applying sparse autoencoders to unlearn knowledge in language models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2024",
+  "source": "arXiv:2410.19278",
+  "issues": ""
+ },
+ {
+  "num": 61,
+  "key": "reisizadeh2026llms",
+  "title": "{Do LLMs Really Forget? Hidden-State Leakage in Model Unlearning and How to Fix it}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2609.36612",
+  "issues": ""
+ },
+ {
+  "num": 62,
+  "key": "warnecke2023machine",
+  "title": "{Machine Unlearning of Features and Labels}",
+  "bib_venue": "Network and Distributed System Security Symposium",
+  "bib_year": "2023",
+  "source": "Crossref doi:10.14722/ndss.2023.23087",
+  "issues": "author 3: bib 'Christian Wressnegger' vs official 'Christian Wressnegger)'"
+ },
+ {
+  "num": 63,
+  "key": "sommer2022athena",
+  "title": "{Athena: Probabilistic Verification of Machine Unlearning}",
+  "bib_venue": "Proceedings on Privacy Enhancing Technologies",
+  "bib_year": "2022",
+  "source": "Crossref doi:10.56553/popets-2022-0072",
+  "issues": ""
+ },
+ {
+  "num": 64,
+  "key": "wang2025zkunlearner",
+  "title": "{zkUnlearner: A Zero-Knowledge Framework for Verifiable Unlearning with Multi-Granularity and Forgery-Resistance}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2509.07290",
+  "issues": ""
+ },
+ {
+  "num": 65,
+  "key": "jang2023knowledge",
+  "title": "{Knowledge Unlearning for Mitigating Privacy Risks in Language Models}",
+  "bib_venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+  "bib_year": "2023",
+  "source": "Crossref doi:10.18653/v1/2023.acl-long.805",
+  "issues": ""
+ },
+ {
+  "num": 66,
+  "key": "yao2024large",
+  "title": "{Large Language Model Unlearning}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2024",
+  "source": "Crossref doi:10.52202/079017-3346",
+  "issues": ""
+ },
+ {
+  "num": 67,
+  "key": "zhang2024negative",
+  "title": "{Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2024",
+  "source": "arXiv:2404.05868",
+  "issues": ""
+ },
+ {
+  "num": 68,
+  "key": "wu2026unlearning",
+  "title": "{Unlearning What Matters: Token-Level Attribution for Precise Language Model Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2605.00364",
+  "issues": ""
+ },
+ {
+  "num": 69,
+  "key": "kurmanji2023towards",
+  "title": "Towards Unbounded Machine Unlearning",
+  "bib_venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+  "bib_year": "2023",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 70,
+  "key": "gandikota2023erasing",
+  "title": "{Erasing Concepts from Diffusion Models}",
+  "bib_venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "bib_year": "2023",
+  "source": "Crossref doi:10.1109/iccv51070.2023.00230",
+  "issues": ""
+ },
+ {
+  "num": 71,
+  "key": "golatkar2020eternal",
+  "title": "Eternal Sunshine of the Spotless Net: Selective Forgetting in Deep Networks",
+  "bib_venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "bib_year": "2020",
+  "source": "Crossref doi:10.1109/cvpr42600.2020.00932",
+  "issues": ""
+ },
+ {
+  "num": 72,
+  "key": "foster2024fast",
+  "title": "{Fast Machine Unlearning without Retraining through Selective Synaptic Dampening}",
+  "bib_venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "bib_year": "2024",
+  "source": "Crossref doi:10.1609/aaai.v38i11.29092",
+  "issues": ""
+ },
+ {
+  "num": 73,
+  "key": "habbati2026gradient",
+  "title": "{Gradient Concentration, Not Weight Saliency, Explains Representation-Level Class Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2607.21353",
+  "issues": ""
+ },
+ {
+  "num": 74,
+  "key": "ilharco2023editing",
+  "title": "Editing Models with Task Arithmetic",
+  "bib_venue": "International Conference on Learning Representations (ICLR)",
+  "bib_year": "2023",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 75,
+  "key": "dang2025effects",
+  "title": "On Effects of Steering Latent Representation for Large Language Model Unlearning",
+  "bib_venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.1609/aaai.v39i22.34544",
+  "issues": ""
+ },
+ {
+  "num": 76,
+  "key": "pawelczyk2024incontext",
+  "title": "In-Context Unlearning: Language Models as Few-Shot Unlearners",
+  "bib_venue": "Proceedings of the 41st International Conference on Machine Learning",
+  "bib_year": "2024",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 77,
+  "key": "ashuach2026crisp",
+  "title": "{CRISP: Persistent Concept Unlearning via Sparse Autoencoders}",
+  "bib_venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.18653/v1/2026.acl-long.82",
+  "issues": ""
+ },
+ {
+  "num": 78,
+  "key": "cui2026sae",
+  "title": "{SAE Interventions are Unreliable: Post-Intervention Recovery of Suppressed Behavior}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2606.18322",
+  "issues": ""
+ },
+ {
+  "num": 79,
+  "key": "guo2024mechanistic",
+  "title": "{Mechanistic Unlearning: Robust Knowledge Unlearning and Editing via Mechanistic Localization}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2024",
+  "source": "arXiv:2410.12949",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: International Conference on Machine Learning"
+ },
+ {
+  "num": 80,
+  "key": "stoehr2024localizing",
+  "title": "{Localizing Paragraph Memorization in Language Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2024",
+  "source": "arXiv:2403.19851",
+  "issues": ""
+ },
+ {
+  "num": 81,
+  "key": "torkzadehmahani2024improved",
+  "title": "{Improved Localized Machine Unlearning Through the Lens of Memorization}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2024",
+  "source": "arXiv:2412.02432",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: Trans. Mach. Learn. Res."
+ },
+ {
+  "num": 82,
+  "key": "wang2026exact",
+  "title": "{EXACT: Expert Attribution via Causal Tracing for Targeted Knowledge Unlearning in Mixture-of-Experts Language Models}",
+  "bib_venue": "Advanced Intelligent Computing Technology and Applications",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.1007/978-981-92-3520-9_14",
+  "issues": ""
+ },
+ {
+  "num": 83,
+  "key": "zarei2025localizing",
+  "title": "{Localizing Knowledge in Diffusion Transformers}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.52202/085713-0492",
+  "issues": ""
+ },
+ {
+  "num": 84,
+  "key": "ko2026where",
+  "title": "{Where Identity Lives: Localized, Retain-Free Identity Unlearning in Multimodal Large Language Models}",
+  "bib_venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+  "bib_year": "2026",
+  "source": "arXiv:2608.30649",
+  "issues": "INFO venue evidence -> comment: Accepted to Findings of the Association for Computational Linguistics: EMNLP 2026"
+ },
+ {
+  "num": 85,
+  "key": "li2025cross",
+  "title": "{Cross-Modal Unlearning via Influential Neuron Path Editing in Multimodal Large Language Models}",
+  "bib_venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.1609/aaai.v40i42.40870",
+  "issues": ""
+ },
+ {
+  "num": 86,
+  "key": "cloud2024gradient",
+  "title": "{Gradient Routing: Masking Gradients to Localize Computation in Neural Networks}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2024",
+  "source": "arXiv:2410.04332",
+  "issues": ""
+ },
+ {
+  "num": 87,
+  "key": "shilov2025beyond",
+  "title": "{Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2512.05648",
+  "issues": ""
+ },
+ {
+  "num": 88,
+  "key": "chen2025clue",
+  "title": "{CLUE: Conflict-guided Localization for LLM Unlearning Framework}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2509.20977",
+  "issues": ""
+ },
+ {
+  "num": 89,
+  "key": "niu2025guard",
+  "title": "{GUARD: Guided Unlearning and Retention via Data Attribution for Large Language Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2506.10946",
+  "issues": ""
+ },
+ {
+  "num": 90,
+  "key": "lu2026de",
+  "title": "{De-attribute to Forget for LLM Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2605.30919",
+  "issues": ""
+ },
+ {
+  "num": 91,
+  "key": "cassano2025saemnesia",
+  "title": "{SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders}",
+  "bib_venue": "International Conference on Machine Learning (ICML)",
+  "bib_year": "2026",
+  "source": "arXiv:2509.21379",
+  "issues": "year: bib 2026 vs arXiv:2509.21379 2025 ; INFO venue evidence -> comment: Accepted at ICML 2026"
+ },
+ {
+  "num": 92,
+  "key": "jiang2026peak",
+  "title": "{PEAK: Precise and Persistent Concept Erasure via k-Sparse Autoencoders}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2608.10985",
+  "issues": ""
+ },
+ {
+  "num": 93,
+  "key": "li2025sauce",
+  "title": "{SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2503.14530",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: IEEE International Conference on Computer Vision"
+ },
+ {
+  "num": 94,
+  "key": "muhamed2025saes",
+  "title": "{SAEs Can Improve Unlearning: Dynamic Sparse Autoencoder Guardrails for Precision Unlearning in LLMs}",
+  "bib_venue": "Conference on Language Modeling (COLM)",
+  "bib_year": "2025",
+  "source": "arXiv:2504.08192",
+  "issues": "INFO venue evidence -> comment: COLM 2025"
+ },
+ {
+  "num": 95,
+  "key": "khoriaty2025don",
+  "title": "{Don't Forget It! Conditional Sparse Autoencoder Clamping Works for Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2503.11127",
+  "issues": ""
+ },
+ {
+  "num": 96,
+  "key": "wang2025model",
+  "title": "{Model Unlearning via Sparse Autoencoder Subspace Guided Projections}",
+  "bib_venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.18653/v1/2025.emnlp-main.1348",
+  "issues": ""
+ },
+ {
+  "num": 97,
+  "key": "boglioni2026lacuna",
+  "title": "{LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2607.02513",
+  "issues": ""
+ },
+ {
+  "num": 98,
+  "key": "ahsan2026forget",
+  "title": "{Forget and Explain: Transparent Verification of GNN Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.1145/3773966.3779386",
+  "issues": ""
+ },
+ {
+  "num": 99,
+  "key": "murugan2026patient",
+  "title": "{A Patient-Level Sharded Machine Unlearning with SHAP-Driven Verification for Diabetic Healthcare Prediction Systems}",
+  "bib_venue": "International Conference on Innovative Practices in Technology and Management (ICIPTM)",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.1109/iciptm69057.2026.11466035",
+  "issues": ""
+ },
+ {
+  "num": 100,
+  "key": "balan2025towards",
+  "title": "{Towards Trustworthy AI in Ophthalmology: Unlearning with Explainable Transformers}",
+  "bib_venue": "International Conference on Signal Processing, Computation, Electronics, Power and Telecommunication (IConSCEPT)",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.1109/iconscept66142.2025.11437119",
+  "issues": "author 2: bib 'G. Kumaravelan' vs official 'G.Kumaravelan'"
+ },
+ {
+  "num": 101,
+  "key": "kassem2025reviving",
+  "title": "{Reviving Your MNEME: Predicting The Side Effects of LLM Unlearning and Fine-Tuning via Sparse Model Diffing}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2507.21084",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: Conference on Empirical Methods in Natural Language Processing"
+ },
+ {
+  "num": 102,
+  "key": "jang2026suppression",
+  "title": "{Suppression or Deletion: A Restoration-Based Representation-Level Analysis of Machine Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2602.18505",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: The Web Conference"
+ },
+ {
+  "num": 103,
+  "key": "cosma2026ruler",
+  "title": "{RULER: Representation-Level Verification of Machine Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2605.27569",
+  "issues": ""
+ },
+ {
+  "num": 104,
+  "key": "goel2026auditing",
+  "title": "{Auditing Language Model Unlearning via Information Decomposition}",
+  "bib_venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.18653/v1/2026.eacl-long.35",
+  "issues": ""
+ },
+ {
+  "num": 105,
+  "key": "yu2026vision",
+  "title": "{Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2605.20282",
+  "issues": ""
+ },
+ {
+  "num": 106,
+  "key": "yong2026erased",
+  "title": "{Erased, but Not Gone: Output Forgetting Is Not True Forgetting}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2606.25001",
+  "issues": ""
+ },
+ {
+  "num": 107,
+  "key": "hong2025intrinsic",
+  "title": "{Intrinsic Test of Unlearning Using Parametric Knowledge Traces}",
+  "bib_venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.18653/v1/2025.emnlp-main.985",
+  "issues": ""
+ },
+ {
+  "num": 108,
+  "key": "lee2026measuring",
+  "title": "{Measuring the Depth of LLM Unlearning via Activation Patching}",
+  "bib_venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "bib_year": "2026",
+  "source": "arXiv:2605.24614",
+  "issues": "INFO venue evidence -> comment: EMNLP 2026 Main Conference (Oral)"
+ },
+ {
+  "num": 109,
+  "key": "jang2025prompt",
+  "title": "{Prompt Attacks Reveal Superficial Knowledge Removal in Unlearning Methods}",
+  "bib_venue": "SoLaR Workshop at the Conference on Language Modeling (COLM)",
+  "bib_year": "2025",
+  "source": "arXiv:2506.10236",
+  "issues": "INFO venue evidence -> comment: 19 pages, 6 figures. Accepted at COLM 2025 SoLaR Workshop"
+ },
+ {
+  "num": 110,
+  "key": "to2025harry",
+  "title": "{Harry Potter is Still Here! Probing Knowledge Leakage in Targeted Unlearned Large Language Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.18653/v1/2025.findings-emnlp.778",
+  "issues": ""
+ },
+ {
+  "num": 111,
+  "key": "rybak2026rebel",
+  "title": "{REBEL: Hidden Knowledge Recovery via Evolutionary-Based Evaluation Loop}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2602.06248",
+  "issues": ""
+ },
+ {
+  "num": 112,
+  "key": "rezaei2024restor",
+  "title": "{RESTOR: Knowledge Recovery in Machine Unlearning}",
+  "bib_venue": "Transactions on Machine Learning Research",
+  "bib_year": "2025",
+  "source": "arXiv:2411.00204",
+  "issues": "year: bib 2025 vs arXiv:2411.00204 2024 ; INFO venue evidence -> comment: Accepted to TMLR 2025 | S2 venue: Trans. Mach. Learn. Res."
+ },
+ {
+  "num": 113,
+  "key": "hsu2025unseen",
+  "title": "{The Unseen Threat: Residual Knowledge in Machine Unlearning under Perturbed Samples}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.52202/085713-0900",
+  "issues": ""
+ },
+ {
+  "num": 114,
+  "key": "cohen2025remind",
+  "title": "{REMIND: Input Loss Landscapes Reveal Residual Memorization in Post-Unlearning LLMs}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2511.04228",
+  "issues": ""
+ },
+ {
+  "num": 115,
+  "key": "sharma2024unlearning",
+  "title": "{Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Diffusion Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2024",
+  "source": "arXiv:2409.05668",
+  "issues": ""
+ },
+ {
+  "num": 116,
+  "key": "han2025probing",
+  "title": "{Probing unlearned diffusion models: A transferable adversarial attack perspective}",
+  "bib_venue": "Pattern Recognition",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.1016/j.patcog.2025.112916",
+  "issues": ""
+ },
+ {
+  "num": 117,
+  "key": "xiang2026tina",
+  "title": "{TINA: Text-Free Inversion Attack for Unlearned Text-to-Image Diffusion Models}",
+  "bib_venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "bib_year": "2026",
+  "source": "arXiv:2603.17828",
+  "issues": "INFO venue evidence -> comment: 16 pages, accepted by CVPR 2026"
+ },
+ {
+  "num": 118,
+  "key": "kolton2026relapse",
+  "title": "{ReLAPSe: Reinforcement-Learning-trained Adversarial Prompt Search for Erased concepts in unlearned diffusion models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2602.00350",
+  "issues": ""
+ },
+ {
+  "num": 119,
+  "key": "deng2026no",
+  "title": "{No Concept Escapes the Audit: Auditing-Aware Unlearning for Verifiable Concept Erasure in Diffusion Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2610.05401",
+  "issues": ""
+ },
+ {
+  "num": 120,
+  "key": "deng2026your",
+  "title": "{Your Unlearning Gives You Away: Identifying Erased Concepts in Diffusion Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2610.05601",
+  "issues": ""
+ },
+ {
+  "num": 121,
+  "key": "feng2025neuro",
+  "title": "{A Neuro-inspired Interpretation of Unlearning in Large Language Models through Sample-level Unlearning Difficulty}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2504.06658",
+  "issues": ""
+ },
+ {
+  "num": 122,
+  "key": "yang2025erase",
+  "title": "{Erase or Hide? Suppressing Spurious Unlearning Neurons for Robust Unlearning}",
+  "bib_venue": "International Conference on Learning Representations (ICLR)",
+  "bib_year": "2026",
+  "source": "arXiv:2509.22263",
+  "issues": "year: bib 2026 vs arXiv:2509.22263 2025 ; INFO venue evidence -> comment: accepted to ICLR 2026"
+ },
+ {
+  "num": 123,
+  "key": "sadhu2026forgetting",
+  "title": "{Forgetting That Sticks: Quantization-Permanent Unlearning via Circuit Attribution}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2605.15138",
+  "issues": ""
+ },
+ {
+  "num": 124,
+  "key": "uddin2026certified",
+  "title": "{Certified Mechanistic Edits: Behavioral Guarantees for Skill Removal and Preservation}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2610.03502",
+  "issues": ""
+ },
+ {
+  "num": 125,
+  "key": "choi2024unlearning",
+  "title": "{Unlearning-based Neural Interpretations}",
+  "bib_venue": "International Conference on Learning Representations (ICLR)",
+  "bib_year": "2025",
+  "source": "arXiv:2410.08069",
+  "issues": "year: bib 2025 vs arXiv:2410.08069 2024 ; INFO venue evidence -> journal_ref: Choi, Ching Lam, Alexandre Duplessis, and Serge Belongie. 'Unlearning-Based Neural Interpretations'. In The Thirteenth International Conference on Learning Representations, 2025 | S2 venue: International Conference on Learning Representations"
+ },
+ {
+  "num": 126,
+  "key": "choi2025large",
+  "title": "{Large-Scale Training Data Attribution for Music Generative Models via Unlearning}",
+  "bib_venue": "NeurIPS Creative AI Track",
+  "bib_year": "2025",
+  "source": "arXiv:2506.18312",
+  "issues": "INFO venue evidence -> comment: accepted at NeurIPS 2025 Creative AI Track"
+ },
+ {
+  "num": 127,
+  "key": "murata2026guda",
+  "title": "{GUDA: Counterfactual Group-wise Training Data Attribution for Diffusion Models via Unlearning}",
+  "bib_venue": "International Conference on Machine Learning (ICML)",
+  "bib_year": "2026",
+  "source": "arXiv:2601.22651",
+  "issues": "INFO venue evidence -> comment: Accepted at ICML 2026. Code is available at https://github.com/sony/guda"
+ },
+ {
+  "num": 128,
+  "key": "krizhevsky2009learning",
+  "title": "Learning Multiple Layers of Features from Tiny Images",
+  "bib_venue": "University of Toronto",
+  "bib_year": "2009",
+  "source": "(no DOI/arXiv: see manual checks)",
+  "issues": ""
+ },
+ {
+  "num": 129,
+  "key": "liu2015deep",
+  "title": "Deep Learning Face Attributes in the Wild",
+  "bib_venue": "Proceedings of International Conference on Computer Vision (ICCV)",
+  "bib_year": "2015",
+  "source": "Crossref doi:10.1109/iccv.2015.425",
+  "issues": ""
+ },
+ {
+  "num": 130,
+  "key": "lu2026association",
+  "title": "{Association Restoration Test: Revealing Restorable Shortcuts after Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2607.05726",
+  "issues": ""
+ },
+ {
+  "num": 131,
+  "key": "xuan2025rub",
+  "title": "{RUB: Evaluating Residual Knowledge in Unlearned Models}",
+  "bib_venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops",
+  "bib_year": "2026",
+  "source": "arXiv:2504.14798",
+  "issues": "year: bib 2026 vs arXiv:2504.14798 2025 ; INFO venue evidence -> journal_ref: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, June 2026, pages 8550-8559"
+ },
+ {
+  "num": 132,
+  "key": "jin2024rwku",
+  "title": "{RWKU: Benchmarking Real-World Knowledge Unlearning for Large Language Models}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2024",
+  "source": "Crossref doi:10.52202/079017-3117",
+  "issues": ""
+ },
+ {
+  "num": 133,
+  "key": "yoon2025rtofu",
+  "title": "{R-TOFU: Unlearning in Large Reasoning Models}",
+  "bib_venue": "arXiv preprint arXiv:2505.15214",
+  "bib_year": "2025",
+  "source": "arXiv:2505.15214",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: Conference on Empirical Methods in Natural Language Processing"
+ },
+ {
+  "num": 134,
+  "key": "lynch2024eight",
+  "title": "{Eight Methods to Evaluate Robust Unlearning in LLMs}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2024",
+  "source": "arXiv:2402.16835",
+  "issues": ""
+ },
+ {
+  "num": 135,
+  "key": "schramowski2023safe",
+  "title": "Safe Latent Diffusion: Mitigating Inappropriate Degeneration in Diffusion Models",
+  "bib_venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "bib_year": "2023",
+  "source": "Crossref doi:10.1109/cvpr52729.2023.02157",
+  "issues": ""
+ },
+ {
+  "num": 136,
+  "key": "zhang2024unlearncanvas",
+  "title": "{UnlearnCanvas: Stylized Image Dataset for Enhanced Machine Unlearning Evaluation in Diffusion Models}",
+  "bib_venue": "Advances in Neural Information Processing Systems",
+  "bib_year": "2024",
+  "source": "Crossref doi:10.52202/079017-3055",
+  "issues": ""
+ },
+ {
+  "num": 137,
+  "key": "wei2025emma",
+  "title": "{EMMA: Concept Erasure Benchmark with Comprehensive Semantic Metrics and Diverse Categories}",
+  "bib_venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "bib_year": "2026",
+  "source": "arXiv:2512.17320",
+  "issues": "year: bib 2026 vs arXiv:2512.17320 2025 ; INFO venue evidence -> comment: Accepted by CVPR 2026"
+ },
+ {
+  "num": 138,
+  "key": "weng2025m",
+  "title": "{M-ErasureBench: A Comprehensive Multimodal Evaluation Benchmark for Concept Erasure in Diffusion Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2512.22877",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: IEEE Workshop/Winter Conference on Applications of Computer Vision"
+ },
+ {
+  "num": 139,
+  "key": "li2026lu",
+  "title": "{LU-500: A Logo Benchmark for Concept Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2607.24101",
+  "issues": ""
+ },
+ {
+  "num": 140,
+  "key": "yu2025forgetme",
+  "title": "{ForgetMe: Benchmarking the Selective Forgetting Capabilities of Generative Models}",
+  "bib_venue": "Engineering Applications of Artificial Intelligence",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.1016/j.engappai.2025.112087",
+  "issues": ""
+ },
+ {
+  "num": 141,
+  "key": "liu2025protecting",
+  "title": "Protecting Privacy in Multimodal Large Language Models with {MLLMU-Bench}",
+  "bib_venue": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL)",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.18653/v1/2025.naacl-long.207",
+  "issues": ""
+ },
+ {
+  "num": 142,
+  "key": "dontsov2025clear",
+  "title": "{CLEAR}: Character Unlearning in Textual and Visual Modalities",
+  "bib_venue": "Findings of the Association for Computational Linguistics: ACL 2025",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.18653/v1/2025.findings-acl.1058",
+  "issues": ""
+ },
+ {
+  "num": 143,
+  "key": "patil2025unlearning",
+  "title": "{Unlearning Sensitive Information in Multimodal LLMs: Benchmark and Attack-Defense Evaluation}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2505.01456",
+  "issues": "cited as arXiv preprint but a venue is recorded -> S2 venue: Trans. Mach. Learn. Res."
+ },
+ {
+  "num": 144,
+  "key": "huo2025mmunlearner",
+  "title": "{MMUnlearner: Reformulating Multimodal Machine Unlearning in the Era of Multimodal Large Language Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.18653/v1/2025.findings-acl.375",
+  "issues": ""
+ },
+ {
+  "num": 145,
+  "key": "chen2026prmu",
+  "title": "{PRMU: A Corpus-Free Benchmark for Person-Centric Knowledge Unlearning in Multimodal Large Language Models}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2608.11149",
+  "issues": ""
+ },
+ {
+  "num": 146,
+  "key": "kim2025selective",
+  "title": "{Selective LLM Unlearning via SAE-Based Token Importance Score}",
+  "bib_venue": "International Symposium on Networks, Computers and Communications (ISNCC)",
+  "bib_year": "2025",
+  "source": "Crossref doi:10.1109/isncc66965.2025.11250473",
+  "issues": ""
+ },
+ {
+  "num": 147,
+  "key": "arslan2026ultra",
+  "title": "{ULTRA: A Standardized Certification Metric for Machine Unlearning}",
+  "bib_venue": "IEEE Access",
+  "bib_year": "2026",
+  "source": "Crossref doi:10.1109/access.2026.3688958",
+  "issues": ""
+ },
+ {
+  "num": 148,
+  "key": "shokri2021privacy",
+  "title": "{On the Privacy Risks of Model Explanations}",
+  "bib_venue": "Proceedings of the AAAI/ACM Conference on AI Ethics and Society",
+  "bib_year": "2021",
+  "source": "Crossref doi:10.1145/3461702.3462533",
+  "issues": ""
+ },
+ {
+  "num": 149,
+  "key": "huang2024explaining",
+  "title": "{Explaining the Model, Protecting Your Data: Revealing and Mitigating the Data Privacy Risks of Post-Hoc Model Explanations via Membership Inference}",
+  "bib_venue": "ICML Workshop on the Next Generation of AI Safety",
+  "bib_year": "2024",
+  "source": "arXiv:2407.17663",
+  "issues": "INFO venue evidence -> comment: ICML 2024 Workshop on the Next Generation of AI Safety"
+ },
+ {
+  "num": 150,
+  "key": "hu2024learn",
+  "title": "{Learn What You Want to Unlearn: Unlearning Inversion Attacks against Machine Unlearning}",
+  "bib_venue": "IEEE Symposium on Security and Privacy (SP)",
+  "bib_year": "2024",
+  "source": "Crossref doi:10.1109/sp54263.2024.00248",
+  "issues": ""
+ },
+ {
+  "num": 151,
+  "key": "xue2026stress",
+  "title": "{Stress Testing Concept Erasure with Large Language Model Agents}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2607.17890",
+  "issues": ""
+ },
+ {
+  "num": 152,
+  "key": "song2026measure",
+  "title": "{Measure, Don't Optimize: Forecasting Recovery in LLM Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2608.11408",
+  "issues": ""
+ },
+ {
+  "num": 153,
+  "key": "wybitul2026entangled",
+  "title": "{Entangled Representations Amplify Collateral Damage in Unlearning}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2609.02285",
+  "issues": ""
+ },
+ {
+  "num": 154,
+  "key": "wang2026making",
+  "title": "{Making LLMs Truly Forget: Deep Unlearning by Searching, Selecting, and Severing Knowledge Paths}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2609.34442",
+  "issues": ""
+ },
+ {
+  "num": 155,
+  "key": "liu2025erased",
+  "title": "{Erased or Dormant? Rethinking Concept Erasure Through Reversibility}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2025",
+  "source": "arXiv:2505.16174",
+  "issues": ""
+ },
+ {
+  "num": 156,
+  "key": "tan2026suppression",
+  "title": "{Suppression Is Not Forgetting: Residual Recoverability in Visual Concept Unlearning for VLMs}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2604.03114",
+  "issues": ""
+ },
+ {
+  "num": 157,
+  "key": "kodama2026understanding",
+  "title": "{Understanding Empirical Unlearning with Combinatorial Interpretability}",
+  "bib_venue": "arXiv preprint",
+  "bib_year": "2026",
+  "source": "arXiv:2602.19215",
+  "issues": ""
+ }
+]

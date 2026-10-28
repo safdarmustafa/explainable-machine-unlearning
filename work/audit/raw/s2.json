@@ -1,0 +1,5012 @@
+{
+ "DOI:10.3390/fi17040151": {
+  "paperId": "fc86dd42f8d902a06472123c0b4848b74652cbf6",
+  "externalIds": {
+   "DBLP": "journals/fi/FeretzakisVKPKA25",
+   "DOI": "10.3390/fi17040151",
+   "CorpusId": 277417639
+  },
+  "title": "GDPR and Large Language Models: Technical and Legal Obstacles",
+  "venue": "Future Internet",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-03-28",
+  "journal": {
+   "name": "Future Internet",
+   "pages": "151",
+   "volume": "17"
+  },
+  "authors": [
+   {
+    "authorId": "3448905",
+    "name": "G. Feretzakis"
+   },
+   {
+    "authorId": "100869263",
+    "name": "Evangelia Vagena"
+   },
+   {
+    "authorId": "2331712483",
+    "name": "Konstantinos Kalodanis"
+   },
+   {
+    "authorId": "7538893",
+    "name": "P. Peristera"
+   },
+   {
+    "authorId": "2070830237",
+    "name": "Dimitrios Kalles"
+   },
+   {
+    "authorId": "2296330246",
+    "name": "Athanasios Anastasiou"
+   }
+  ]
+ },
+ "DOI:10.1007/s43681-024-00573-9": {
+  "paperId": "8f93f95e093aab16e594b4a246a205007e107c7a",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2307-03941",
+   "ArXiv": "2307.03941",
+   "DOI": "10.1007/s43681-024-00573-9",
+   "CorpusId": 259501864
+  },
+  "title": "Right to be forgotten in the Era of large language models: implications, challenges, and solutions",
+  "venue": "AI and Ethics",
+  "year": 2023,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2023-07-08",
+  "journal": {
+   "name": "AI and Ethics",
+   "pages": "2445 - 2454",
+   "volume": "5"
+  },
+  "authors": [
+   {
+    "authorId": "2044453685",
+    "name": "Da-Wen Zhang"
+   },
+   {
+    "authorId": "1450822328",
+    "name": "Pamela Finckenberg-Broman"
+   },
+   {
+    "authorId": "9719656",
+    "name": "T. Ho\u00e0ng"
+   },
+   {
+    "authorId": "2111780741",
+    "name": "Shi-Dong Pan"
+   },
+   {
+    "authorId": "3138980",
+    "name": "Zhen-Chang Xing"
+   },
+   {
+    "authorId": "144283633",
+    "name": "M. Staples"
+   },
+   {
+    "authorId": "3087664",
+    "name": "Xi-Wei Xu"
+   }
+  ]
+ },
+ "DOI:10.1109/SP.2015.35": {
+  "paperId": "2f2ade8c4944a96a44e6f70ef403b80b058d1725",
+  "externalIds": {
+   "MAG": "1488996941",
+   "DBLP": "conf/sp/CaoY15",
+   "DOI": "10.1109/SP.2015.35",
+   "CorpusId": 5945696
+  },
+  "title": "Towards Making Systems Forget with Machine Unlearning",
+  "venue": "IEEE Symposium on Security and Privacy",
+  "year": 2015,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2015-05-17",
+  "journal": {
+   "name": "2015 IEEE Symposium on Security and Privacy",
+   "pages": "463-480"
+  },
+  "authors": [
+   {
+    "authorId": "3139121",
+    "name": "Yinzhi Cao"
+   },
+   {
+    "authorId": "2390877432",
+    "name": "Junfeng Yang"
+   }
+  ]
+ },
+ "DOI:10.1109/SP40001.2021.00019": {
+  "paperId": "8e58dc63817a2a26e5a2ddad38d8b1d19d1c3795",
+  "externalIds": {
+   "DBLP": "conf/sp/BourtouleCCJTZL21",
+   "ArXiv": "1912.03817",
+   "DOI": "10.1109/SP40001.2021.00019",
+   "CorpusId": 208909851
+  },
+  "title": "Machine Unlearning",
+  "venue": "IEEE Symposium on Security and Privacy",
+  "year": 2019,
+  "publicationTypes": [
+   "JournalArticle",
+   "Book"
+  ],
+  "publicationDate": "2019-12-09",
+  "journal": {
+   "name": "2021 IEEE Symposium on Security and Privacy (SP)",
+   "pages": "141-159"
+  },
+  "authors": [
+   {
+    "authorId": "1452678444",
+    "name": "Lucas Bourtoule"
+   },
+   {
+    "authorId": "143754359",
+    "name": "Varun Chandrasekaran"
+   },
+   {
+    "authorId": "1415982317",
+    "name": "Christopher A. Choquette-Choo"
+   },
+   {
+    "authorId": "120074583",
+    "name": "Hengrui Jia"
+   },
+   {
+    "authorId": "1452679273",
+    "name": "Adelin Travers"
+   },
+   {
+    "authorId": "23696685",
+    "name": "Baiwu Zhang"
+   },
+   {
+    "authorId": "47412202",
+    "name": "David Lie"
+   },
+   {
+    "authorId": "1967156",
+    "name": "Nicolas Papernot"
+   }
+  ]
+ },
+ "DOI:10.1609/aaai.v35i13.17371": {
+  "paperId": "09227e0251dad7b972878720131ddaecfec6c47f",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2010-10981",
+   "MAG": "3094049233",
+   "ArXiv": "2010.10981",
+   "DOI": "10.1609/aaai.v35i13.17371",
+   "CorpusId": 224817947
+  },
+  "title": "Amnesiac Machine Learning",
+  "venue": "AAAI Conference on Artificial Intelligence",
+  "year": 2020,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2020-10-21",
+  "journal": {
+   "pages": "11516-11524"
+  },
+  "authors": [
+   {
+    "authorId": "2060122415",
+    "name": "Laura Graves"
+   },
+   {
+    "authorId": "1502108335",
+    "name": "Vineel Nagisetty"
+   },
+   {
+    "authorId": "145520209",
+    "name": "Vijay Ganesh"
+   }
+  ]
+ },
+ "DOI:10.1609/aaai.v37i6.25879": null,
+ "DOI:10.52202/075280-2246": {
+  "paperId": "c8323e6906483bf18bed267306a5081bb843beb4",
+  "externalIds": {
+   "ArXiv": "2304.04934",
+   "DBLP": "conf/nips/JiaLRYLLSL23",
+   "DOI": "10.52202/075280-2246",
+   "CorpusId": 258059852
+  },
+  "title": "Model Sparsity Can Simplify Machine Unlearning",
+  "venue": "Neural Information Processing Systems",
+  "year": 2023,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2023-04-11",
+  "journal": {
+   "name": "Advances in Neural Information Processing Systems 36"
+  },
+  "authors": [
+   {
+    "authorId": "2051552791",
+    "name": "Jinghan Jia"
+   },
+   {
+    "authorId": "2168533640",
+    "name": "Jiancheng Liu"
+   },
+   {
+    "authorId": "2944292",
+    "name": "P. Ram"
+   },
+   {
+    "authorId": "100630765",
+    "name": "Yuguang Yao"
+   },
+   {
+    "authorId": "3056447",
+    "name": "Gao-Wen Liu"
+   },
+   {
+    "authorId": "40457423",
+    "name": "Yang Liu"
+   },
+   {
+    "authorId": "152457431",
+    "name": "Pranay Sharma"
+   },
+   {
+    "authorId": "2118464654",
+    "name": "Sijia Liu"
+   }
+  ]
+ },
+ "ARXIV:1610.05820": {
+  "paperId": "f0dcc9aa31dc9b31b836bcac1b140c8c94a2982d",
+  "externalIds": {
+   "DBLP": "journals/corr/ShokriSS16",
+   "MAG": "2535690855",
+   "ArXiv": "1610.05820",
+   "DOI": "10.1109/SP.2017.41",
+   "CorpusId": 10488675
+  },
+  "title": "Membership Inference Attacks Against Machine Learning Models",
+  "venue": "IEEE Symposium on Security and Privacy",
+  "year": 2016,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2016-10-18",
+  "journal": {
+   "name": "2017 IEEE Symposium on Security and Privacy (SP)",
+   "pages": "3-18"
+  },
+  "authors": [
+   {
+    "authorId": "2520493",
+    "name": "R. Shokri"
+   },
+   {
+    "authorId": "34828439",
+    "name": "M. Stronati"
+   },
+   {
+    "authorId": "3469125",
+    "name": "Cong-Zheng Song"
+   },
+   {
+    "authorId": "1723945",
+    "name": "V. Shmatikov"
+   }
+  ]
+ },
+ "DOI:10.1145/3460120.3484756": {
+  "paperId": "4ebdc89a4dac0d05d8a2567e3b7849be198cb0ba",
+  "externalIds": {
+   "ArXiv": "2005.02205",
+   "MAG": "3023153742",
+   "DBLP": "journals/corr/abs-2005-02205",
+   "DOI": "10.1145/3460120.3484756",
+   "CorpusId": 218502126
+  },
+  "title": "When Machine Unlearning Jeopardizes Privacy",
+  "venue": "Conference on Computer and Communications Security",
+  "year": 2020,
+  "publicationTypes": [
+   "JournalArticle",
+   "Book",
+   "Conference"
+  ],
+  "publicationDate": "2020-05-05",
+  "journal": {
+   "name": "Proceedings of the 2021 ACM SIGSAC Conference on Computer and Communications Security"
+  },
+  "authors": [
+   {
+    "authorId": "2145944749",
+    "name": "Min Chen"
+   },
+   {
+    "authorId": "48806102",
+    "name": "Zhi-Kun Zhang"
+   },
+   {
+    "authorId": "49980880",
+    "name": "Tian-Hao Wang"
+   },
+   {
+    "authorId": "144588806",
+    "name": "M. Backes"
+   },
+   {
+    "authorId": "144887171",
+    "name": "Mathias Humbert"
+   },
+   {
+    "authorId": "2145954003",
+    "name": "Yang Zhang"
+   }
+  ]
+ },
+ "ARXIV:2110.11891": {
+  "paperId": "cc0296fec3b2525f698df498253dff607f92264c",
+  "externalIds": {
+   "DBLP": "conf/uss/ThudiJSP22",
+   "ArXiv": "2110.11891",
+   "CorpusId": 239616091
+  },
+  "title": "On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning",
+  "venue": "USENIX Security Symposium",
+  "year": 2021,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2021-10-22",
+  "journal": {
+   "pages": "4007-4022"
+  },
+  "authors": [
+   {
+    "authorId": "2052302616",
+    "name": "Anvith Thudi"
+   },
+   {
+    "authorId": "120074583",
+    "name": "Hengrui Jia"
+   },
+   {
+    "authorId": "47473421",
+    "name": "Ilia Shumailov"
+   },
+   {
+    "authorId": "1967156",
+    "name": "Nicolas Papernot"
+   }
+  ]
+ },
+ "ARXIV:2604.08271": {
+  "paperId": "3dda09ba4119a8ae8ce43fd6076f55cbc5c4a45e",
+  "externalIds": {
+   "ArXiv": "2604.08271",
+   "DBLP": "journals/corr/abs-2604-08271",
+   "DOI": "10.48550/arXiv.2604.08271",
+   "CorpusId": 287256491
+  },
+  "title": "An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-04-09",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2604.08271"
+  },
+  "authors": [
+   {
+    "authorId": "2313674659",
+    "name": "Yi Gao"
+   },
+   {
+    "authorId": "2310829141",
+    "name": "Altay Unal"
+   },
+   {
+    "authorId": "1872494",
+    "name": "Akshay Rangamani"
+   },
+   {
+    "authorId": "2188797022",
+    "name": "Zhihui Zhu"
+   }
+  ]
+ },
+ "ARXIV:2505.16831": {
+  "paperId": "a98418ee62c24004d3bae628075c1d2bcee9504f",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2505-16831",
+   "ArXiv": "2505.16831",
+   "DOI": "10.48550/arXiv.2505.16831",
+   "CorpusId": 278788524
+  },
+  "title": "Unlearning Isn't Deletion: Investigating Reversibility of Machine Unlearning in LLMs",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-05-22",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2505.16831"
+  },
+  "authors": [
+   {
+    "authorId": "2359594517",
+    "name": "XiaoYu Xu"
+   },
+   {
+    "authorId": "2284224134",
+    "name": "Xiang Yue"
+   },
+   {
+    "authorId": "2362757775",
+    "name": "Yang Liu"
+   },
+   {
+    "authorId": "151483414",
+    "name": "Qing-Qing Ye"
+   },
+   {
+    "authorId": "10444827",
+    "name": "Hua-Di Zheng"
+   },
+   {
+    "authorId": "2385331707",
+    "name": "Pei-Zhao Hu"
+   },
+   {
+    "authorId": "2359683064",
+    "name": "Min-Xin Du"
+   },
+   {
+    "authorId": "2291127674",
+    "name": "Hai-Bo Hu"
+   }
+  ]
+ },
+ "ARXIV:2409.18025": {
+  "paperId": "492f432fbfefe7ac0458c842b17acf1bd4675cb5",
+  "externalIds": {
+   "ArXiv": "2409.18025",
+   "DBLP": "journals/tmlr/LuckiWH0TR25",
+   "DOI": "10.48550/arXiv.2409.18025",
+   "CorpusId": 272910981
+  },
+  "title": "An Adversarial Perspective on Machine Unlearning for AI Safety",
+  "venue": "Trans. Mach. Learn. Res.",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-09-26",
+  "journal": {
+   "name": "Trans. Mach. Learn. Res.",
+   "volume": "2025"
+  },
+  "authors": [
+   {
+    "authorId": "2322984808",
+    "name": "Jakub Lucki"
+   },
+   {
+    "authorId": "2283309803",
+    "name": "Boyi Wei"
+   },
+   {
+    "authorId": "2283305597",
+    "name": "Yangsibo Huang"
+   },
+   {
+    "authorId": "2254262712",
+    "name": "Peter Henderson"
+   },
+   {
+    "authorId": "2267733649",
+    "name": "Florian Tram\u00e8r"
+   },
+   {
+    "authorId": "2099715241",
+    "name": "Javier Rando"
+   }
+  ]
+ },
+ "DOI:10.1145/3807451": {
+  "paperId": "fa7decb96164176a07f1afc242e8ef62c0456868",
+  "externalIds": {
+   "ArXiv": "2506.15115",
+   "DBLP": "journals/csur/XueHLSLGZLZZ26",
+   "DOI": "10.1145/3807451",
+   "CorpusId": 279447310
+  },
+  "title": "Towards Reliable Forgetting: A Survey on Machine Unlearning Verification",
+  "venue": "ACM Computing Surveys",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2025-06-18",
+  "journal": {
+   "name": "ACM Computing Surveys",
+   "pages": "1 - 35",
+   "volume": "58"
+  },
+  "authors": [
+   {
+    "authorId": "2275121008",
+    "name": "Lulu Xue"
+   },
+   {
+    "authorId": "2302793245",
+    "name": "Sheng-Shan Hu"
+   },
+   {
+    "authorId": "2367745403",
+    "name": "Wei Lu"
+   },
+   {
+    "authorId": "2382732734",
+    "name": "Yan Shen"
+   },
+   {
+    "authorId": "2269021510",
+    "name": "Dongxu Li"
+   },
+   {
+    "authorId": "2324060673",
+    "name": "Pei-Jin Guo"
+   },
+   {
+    "authorId": "2268806967",
+    "name": "Zi-Qi Zhou"
+   },
+   {
+    "authorId": "2296397580",
+    "name": "Minghui Li"
+   },
+   {
+    "authorId": "2214640378",
+    "name": "Yan-Jun Zhang"
+   },
+   {
+    "authorId": "2107890340",
+    "name": "L. Zhang"
+   }
+  ]
+ },
+ "DOI:10.1145/3749987": {
+  "paperId": "59027b574cd02905cbdcb1fd8feefb878cc49c8d",
+  "externalIds": {
+   "ArXiv": "2209.02299",
+   "DBLP": "journals/tist/NguyenHRNLYN25",
+   "DOI": "10.1145/3749987",
+   "CorpusId": 252089272
+  },
+  "title": "A Survey of Machine Unlearning",
+  "venue": "ACM Transactions on Intelligent Systems and Technology",
+  "year": 2022,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2022-09-06",
+  "journal": {
+   "name": "ACM Transactions on Intelligent Systems and Technology",
+   "pages": "1 - 46",
+   "volume": "16"
+  },
+  "authors": [
+   {
+    "authorId": "2117824517",
+    "name": "T. Nguyen"
+   },
+   {
+    "authorId": "152399820",
+    "name": "T. T. Huynh"
+   },
+   {
+    "authorId": "2302292438",
+    "name": "Zhao Ren"
+   },
+   {
+    "authorId": "1820938638",
+    "name": "Phi Le Nguyen"
+   },
+   {
+    "authorId": "1733300",
+    "name": "Alan Wee-Chung Liew"
+   },
+   {
+    "authorId": "2416851",
+    "name": "Hongzhi Yin"
+   },
+   {
+    "authorId": "144133815",
+    "name": "Q. Nguyen"
+   }
+  ]
+ },
+ "DOI:10.1002/widm.70082": {
+  "paperId": "56ec5dd4b76f0d04cc5f246a34e2de9acca2e9be",
+  "externalIds": {
+   "DOI": "10.1002/widm.70082",
+   "CorpusId": 286919369
+  },
+  "title": "From Forgetting to Future: A Survey of Machine Unlearning Approaches",
+  "venue": "WIREs Data Mining and Knowledge Discovery",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2026-03-27",
+  "journal": {
+   "name": "Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery",
+   "volume": "16"
+  },
+  "authors": [
+   {
+    "authorId": "2404508343",
+    "name": "Sheetal Sehgal"
+   },
+   {
+    "authorId": "2248015614",
+    "name": "Ankita Verma"
+   },
+   {
+    "authorId": "38810860",
+    "name": "Himani Bansal"
+   }
+  ]
+ },
+ "DOI:10.1109/tetci.2024.3379240": {
+  "paperId": "0755482273dd8bac2aeba0b33b5f697620acce34",
+  "externalIds": {
+   "DBLP": "journals/tetci/XuWWJ24",
+   "ArXiv": "2308.07061",
+   "DOI": "10.1109/TETCI.2024.3379240",
+   "CorpusId": 260887697
+  },
+  "title": "Machine Unlearning: Solutions and Challenges",
+  "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+  "year": 2023,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2023-08-14",
+  "journal": {
+   "name": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+   "pages": "2150-2168",
+   "volume": "8"
+  },
+  "authors": [
+   {
+    "authorId": "2145755084",
+    "name": "Jie Xu"
+   },
+   {
+    "authorId": "1664860559",
+    "name": "Zihan Wu"
+   },
+   {
+    "authorId": "2192181899",
+    "name": "Cong Wang"
+   },
+   {
+    "authorId": "2152322296",
+    "name": "Xiaohua Jia"
+   }
+  ]
+ },
+ "DOI:10.1038/s42256-025-00985-0": {
+  "paperId": "d0b02eb4f0d3efd884b49450efc88145bdf49abc",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2402-08787",
+   "ArXiv": "2402.08787",
+   "DOI": "10.1038/s42256-025-00985-0",
+   "CorpusId": 267657624
+  },
+  "title": "Rethinking machine unlearning for large language models",
+  "venue": "Nature Machine Intelligence",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2024-02-13",
+  "journal": {
+   "name": "Nature Machine Intelligence",
+   "pages": "181 - 194",
+   "volume": "7"
+  },
+  "authors": [
+   {
+    "authorId": "2254478722",
+    "name": "Sijia Liu"
+   },
+   {
+    "authorId": "2257134957",
+    "name": "Yuanshun Yao"
+   },
+   {
+    "authorId": "2051552791",
+    "name": "Jinghan Jia"
+   },
+   {
+    "authorId": "2284064052",
+    "name": "Stephen Casper"
+   },
+   {
+    "authorId": "2284064162",
+    "name": "Nathalie Baracaldo"
+   },
+   {
+    "authorId": "2266467463",
+    "name": "Peter Hase"
+   },
+   {
+    "authorId": "2259623067",
+    "name": "Xiaojun Xu"
+   },
+   {
+    "authorId": "100630765",
+    "name": "Yuguang Yao"
+   },
+   {
+    "authorId": "2271515779",
+    "name": "Chris Liu"
+   },
+   {
+    "authorId": "2257196326",
+    "name": "Hang Li"
+   },
+   {
+    "authorId": "1491635392",
+    "name": "Kush R. Varshney"
+   },
+   {
+    "authorId": "2253762115",
+    "name": "Mohit Bansal"
+   },
+   {
+    "authorId": "123593472",
+    "name": "Sanmi Koyejo"
+   },
+   {
+    "authorId": "2257387078",
+    "name": "Yang Liu"
+   }
+  ]
+ },
+ "ARXIV:2506.09227": {
+  "paperId": "89f9f493f2d80d980d198eb103f8a3b7693effa5",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-09227",
+   "ArXiv": "2506.09227",
+   "DOI": "10.48550/arXiv.2506.09227",
+   "CorpusId": 279306267
+  },
+  "title": "SoK: Machine Unlearning for Large Language Models",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2025-06-10",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2506.09227"
+  },
+  "authors": [
+   {
+    "authorId": "2256589810",
+    "name": "Jie Ren"
+   },
+   {
+    "authorId": "2253469617",
+    "name": "Yue Xing"
+   },
+   {
+    "authorId": "2218740984",
+    "name": "Ying-Qian Cui"
+   },
+   {
+    "authorId": "2167690625",
+    "name": "Charu C. Aggarwal"
+   },
+   {
+    "authorId": "2366689417",
+    "name": "Hui Liu"
+   }
+  ]
+ },
+ "DOI:10.1145/2939672.2939778": {
+  "paperId": "c0883f5930a232a9c1ad601c978caede29155979",
+  "externalIds": {
+   "MAG": "2516809705",
+   "DBLP": "conf/naacl/Ribeiro0G16",
+   "ACL": "N16-3020",
+   "ArXiv": "1602.04938",
+   "DOI": "10.1145/2939672.2939778",
+   "CorpusId": 13029170
+  },
+  "title": "\u201cWhy Should I Trust You?\u201d: Explaining the Predictions of Any Classifier",
+  "venue": "North American Chapter of the Association for Computational Linguistics",
+  "year": 2016,
+  "publicationTypes": [
+   "Book",
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2016-02-16",
+  "journal": {
+   "name": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
+  },
+  "authors": [
+   {
+    "authorId": "78846919",
+    "name": "Marco Tulio Ribeiro"
+   },
+   {
+    "authorId": "34650964",
+    "name": "Sameer Singh"
+   },
+   {
+    "authorId": "1730156",
+    "name": "Carlos Guestrin"
+   }
+  ]
+ },
+ "DOI:10.1109/ICCV.2017.74": null,
+ "ARXIV:1703.01365": {
+  "paperId": "f302e136c41db5de1d624412f68c9174cf7ae8be",
+  "externalIds": {
+   "ArXiv": "1703.01365",
+   "MAG": "2949197630",
+   "DBLP": "conf/icml/SundararajanTY17",
+   "CorpusId": 16747630
+  },
+  "title": "Axiomatic Attribution for Deep Networks",
+  "venue": "International Conference on Machine Learning",
+  "year": 2017,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2017-03-04",
+  "journal": {
+   "pages": "3319-3328"
+  },
+  "authors": [
+   {
+    "authorId": "30740726",
+    "name": "Mukund Sundararajan"
+   },
+   {
+    "authorId": "40511120",
+    "name": "Ankur Taly"
+   },
+   {
+    "authorId": "34789908",
+    "name": "Qi-Qi Yan"
+   }
+  ]
+ },
+ "DOI:10.52202/068431-1262": {
+  "paperId": "996445d847f06e99b0bd259345408a0cf1bce87e",
+  "externalIds": {
+   "ArXiv": "2202.05262",
+   "DBLP": "conf/nips/MengBAB22",
+   "DOI": "10.52202/068431-1262",
+   "CorpusId": 255825985
+  },
+  "title": "Locating and Editing Factual Associations in GPT",
+  "venue": "Neural Information Processing Systems",
+  "year": 2022,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2022-02-10",
+  "journal": {
+   "name": "Advances in Neural Information Processing Systems 35"
+  },
+  "authors": [
+   {
+    "authorId": "153615419",
+    "name": "Kevin Meng"
+   },
+   {
+    "authorId": "144159726",
+    "name": "David Bau"
+   },
+   {
+    "authorId": "50112310",
+    "name": "A. Andonian"
+   },
+   {
+    "authorId": "2083259",
+    "name": "Yonatan Belinkov"
+   }
+  ]
+ },
+ "ARXIV:2309.08600": {
+  "paperId": "edb548fe7574d99454b352ffdb61bca93c3072ba",
+  "externalIds": {
+   "DBLP": "conf/iclr/HubenCRES24",
+   "ArXiv": "2309.08600",
+   "DOI": "10.48550/arXiv.2309.08600",
+   "CorpusId": 261934663
+  },
+  "title": "Sparse Autoencoders Find Highly Interpretable Features in Language Models",
+  "venue": "International Conference on Learning Representations",
+  "year": 2023,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2023-09-15",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2309.08600"
+  },
+  "authors": [
+   {
+    "authorId": "2343506954",
+    "name": "Hoagy Cunningham"
+   },
+   {
+    "authorId": "2287842553",
+    "name": "Aidan Ewart"
+   },
+   {
+    "authorId": "2368362042",
+    "name": "L. Smith"
+   },
+   {
+    "authorId": "82997662",
+    "name": "R. Huben"
+   },
+   {
+    "authorId": "2241776844",
+    "name": "Lee Sharkey"
+   }
+  ]
+ },
+ "ARXIV:2211.00593": {
+  "paperId": "6edd112383ad494f5f2eba72b6f4ffae122ce61f",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2211-00593",
+   "ArXiv": "2211.00593",
+   "DOI": "10.48550/arXiv.2211.00593",
+   "CorpusId": 253244237
+  },
+  "title": "Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small",
+  "venue": "International Conference on Learning Representations",
+  "year": 2022,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2022-11-01",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2211.00593"
+  },
+  "authors": [
+   {
+    "authorId": "2144759142",
+    "name": "Kevin Wang"
+   },
+   {
+    "authorId": "2030991782",
+    "name": "Alexandre Variengien"
+   },
+   {
+    "authorId": "2131632310",
+    "name": "Arthur Conmy"
+   },
+   {
+    "authorId": "79384063",
+    "name": "Buck Shlegeris"
+   },
+   {
+    "authorId": "5164568",
+    "name": "Jacob Steinhardt"
+   }
+  ]
+ },
+ "DOI:10.1038/s42256-019-0048-x": {
+  "paperId": "bc00ff34ec7772080c7039b17f7069a2f7df0889",
+  "externalIds": {
+   "DBLP": "journals/natmi/Rudin19",
+   "PubMedCentral": "9122117",
+   "MAG": "2945976633",
+   "DOI": "10.1038/s42256-019-0048-x",
+   "CorpusId": 182656421,
+   "PubMed": "35603010"
+  },
+  "title": "Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead",
+  "venue": "Nature Machine Intelligence",
+  "year": 2018,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2018-11-26",
+  "journal": {
+   "name": "Nature machine intelligence",
+   "pages": "206 - 215",
+   "volume": "1"
+  },
+  "authors": [
+   {
+    "authorId": "48395540",
+    "name": "C. Rudin"
+   }
+  ]
+ },
+ "ARXIV:1810.03292": {
+  "paperId": "8dc8f3e0127adc6985d4695e9b69d04717b2fde8",
+  "externalIds": {
+   "MAG": "2891612330",
+   "DBLP": "journals/corr/abs-1810-03292",
+   "ArXiv": "1810.03292",
+   "CorpusId": 52938797
+  },
+  "title": "Sanity Checks for Saliency Maps",
+  "venue": "Neural Information Processing Systems",
+  "year": 2018,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2018-10-08",
+  "journal": {
+   "pages": "9525-9536"
+  },
+  "authors": [
+   {
+    "authorId": "145949622",
+    "name": "Julius Adebayo"
+   },
+   {
+    "authorId": "2058362",
+    "name": "J. Gilmer"
+   },
+   {
+    "authorId": "2254156733",
+    "name": "M. Muelly"
+   },
+   {
+    "authorId": "153440022",
+    "name": "I. Goodfellow"
+   },
+   {
+    "authorId": "1775622",
+    "name": "Moritz Hardt"
+   },
+   {
+    "authorId": "3351164",
+    "name": "Been Kim"
+   }
+  ]
+ },
+ "DOI:10.1007/978-3-031-88223-4_32": null,
+ "DOI:10.18653/v1/2025.acl-long.424": {
+  "paperId": "5e4ed3284fd1f7d94f5f0d4f3c3c6396447a7c32",
+  "externalIds": {
+   "DBLP": "conf/acl/ZhuangZGJL0025",
+   "ArXiv": "2411.18797",
+   "DOI": "10.18653/v1/2025.acl-long.424",
+   "CorpusId": 274422652
+  },
+  "title": "SEUF: Is Unlearning One Expert Enough for Mixture-of-Experts LLMs?",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2024-11-27",
+  "journal": {
+   "pages": "8664-8678"
+  },
+  "authors": [
+   {
+    "authorId": "2284763895",
+    "name": "Haomin Zhuang"
+   },
+   {
+    "authorId": "2155369380",
+    "name": "Yihua Zhang"
+   },
+   {
+    "authorId": "2256989341",
+    "name": "Ke-Han Guo"
+   },
+   {
+    "authorId": "2051552791",
+    "name": "Jinghan Jia"
+   },
+   {
+    "authorId": "2253857078",
+    "name": "Gaowen Liu"
+   },
+   {
+    "authorId": "2254478722",
+    "name": "Sijia Liu"
+   },
+   {
+    "authorId": "2258447205",
+    "name": "Xiangliang Zhang"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2026.findings-acl.532": {
+  "paperId": "f8a0038b0e33040f68d8f71a627b3589f783852a",
+  "externalIds": {
+   "DBLP": "conf/acl/ChengCAA26",
+   "ArXiv": "2601.09624",
+   "DOI": "10.18653/v1/2026.findings-acl.532",
+   "CorpusId": 284718421
+  },
+  "title": "A Mechanistic Perspective and Difficulty Metric for Unlearning",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2026-01-14",
+  "journal": {
+   "pages": "10950-10964"
+  },
+  "authors": [
+   {
+    "authorId": "2210063335",
+    "name": "Jiali Cheng"
+   },
+   {
+    "authorId": "2298635468",
+    "name": "Zi-Heng Chen"
+   },
+   {
+    "authorId": "2377797719",
+    "name": "Chirag Agarwal"
+   },
+   {
+    "authorId": "2267488904",
+    "name": "Hadi Amiri"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2025.emnlp-main.1109": null,
+ "ARXIV:2301.04213": {
+  "paperId": "9c0a434b240299cec0029a1be93ab263d7ec9963",
+  "externalIds": {
+   "ArXiv": "2301.04213",
+   "DBLP": "conf/nips/HaseBKG23",
+   "DOI": "10.48550/arXiv.2301.04213",
+   "CorpusId": 255595518
+  },
+  "title": "Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models",
+  "venue": "Neural Information Processing Systems",
+  "year": 2023,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2023-01-10",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2301.04213"
+  },
+  "authors": [
+   {
+    "authorId": "144625004",
+    "name": "Peter Hase"
+   },
+   {
+    "authorId": "143977268",
+    "name": "Mohit Bansal"
+   },
+   {
+    "authorId": "3351164",
+    "name": "Been Kim"
+   },
+   {
+    "authorId": "2214185",
+    "name": "Asma Ghandeharioun"
+   }
+  ]
+ },
+ "ARXIV:1312.6034": {
+  "paperId": "dc6ac3437f0a6e64e4404b1b9d188394f8a3bf71",
+  "externalIds": {
+   "MAG": "2169393322",
+   "ArXiv": "1312.6034",
+   "DBLP": "journals/corr/SimonyanVZ13",
+   "CorpusId": 1450294
+  },
+  "title": "Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps",
+  "venue": "International Conference on Learning Representations",
+  "year": 2013,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2013-12-20",
+  "journal": {
+   "name": "CoRR",
+   "volume": "abs/1312.6034"
+  },
+  "authors": [
+   {
+    "authorId": "34838386",
+    "name": "K. Simonyan"
+   },
+   {
+    "authorId": "1687524",
+    "name": "A. Vedaldi"
+   },
+   {
+    "authorId": "1688869",
+    "name": "Andrew Zisserman"
+   }
+  ]
+ },
+ "ARXIV:2310.12508": {
+  "paperId": "d2726daa50c4dba55913d11f63f122700f0a033a",
+  "externalIds": {
+   "ArXiv": "2310.12508",
+   "DBLP": "journals/corr/abs-2310-12508",
+   "DOI": "10.48550/arXiv.2310.12508",
+   "CorpusId": 264305818
+  },
+  "title": "SalUn: Empowering Machine Unlearning via Gradient-based Weight Saliency in Both Image Classification and Generation",
+  "venue": "International Conference on Learning Representations",
+  "year": 2023,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2023-10-19",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2310.12508"
+  },
+  "authors": [
+   {
+    "authorId": "2260827388",
+    "name": "Chongyu Fan"
+   },
+   {
+    "authorId": "2168533640",
+    "name": "Jiancheng Liu"
+   },
+   {
+    "authorId": "2155369380",
+    "name": "Yihua Zhang"
+   },
+   {
+    "authorId": "2260348273",
+    "name": "Dennis Wei"
+   },
+   {
+    "authorId": "2254236073",
+    "name": "Eric Wong"
+   },
+   {
+    "authorId": "2254478722",
+    "name": "Sijia Liu"
+   }
+  ]
+ },
+ "DOI:10.52202/079017-1767": null,
+ "ARXIV:2511.21291": {
+  "paperId": "2f6b8fe5b23f0c24cacc6f6e94aa18f53c760f7b",
+  "externalIds": {
+   "ArXiv": "2511.21291",
+   "DBLP": "journals/corr/abs-2511-21291",
+   "DOI": "10.48550/arXiv.2511.21291",
+   "CorpusId": 283262323
+  },
+  "title": "Illuminating the Black Box: Real-Time Monitoring of Backdoor Unlearning in CNNs via Explainable AI",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-11-26",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2511.21291"
+  },
+  "authors": [
+   {
+    "authorId": "2359185643",
+    "name": "Tien Dat Hoang"
+   }
+  ]
+ },
+ "ARXIV:2002.08484": {
+  "paperId": "c94e49617f569204f989643e5462691b9b3a482b",
+  "externalIds": {
+   "MAG": "3101656801",
+   "DBLP": "journals/corr/abs-2002-08484",
+   "ArXiv": "2002.08484",
+   "CorpusId": 211204970
+  },
+  "title": "Estimating Training Data Influence by Tracking Gradient Descent",
+  "venue": "Neural Information Processing Systems",
+  "year": 2020,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2020-02-01",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2002.08484"
+  },
+  "authors": [
+   {
+    "authorId": "1500313566",
+    "name": "G. Pruthi"
+   },
+   {
+    "authorId": "2155134",
+    "name": "Frederick Liu"
+   },
+   {
+    "authorId": "30740726",
+    "name": "Mukund Sundararajan"
+   },
+   {
+    "authorId": "144055676",
+    "name": "Satyen Kale"
+   }
+  ]
+ },
+ "ARXIV:2303.14186": {
+  "paperId": "4f2ae5fa2dc74af9c36ee57b359a4b3241006a92",
+  "externalIds": {
+   "DBLP": "conf/icml/ParkGILM23",
+   "ArXiv": "2303.14186",
+   "DOI": "10.48550/arXiv.2303.14186",
+   "CorpusId": 257757261
+  },
+  "title": "TRAK: Attributing Model Behavior at Scale",
+  "venue": "International Conference on Machine Learning",
+  "year": 2023,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2023-03-24",
+  "journal": {
+   "pages": "27074-27113"
+  },
+  "authors": [
+   {
+    "authorId": "2430019411",
+    "name": "Sung Min Park"
+   },
+   {
+    "authorId": "2066142336",
+    "name": "Kristian Georgiev"
+   },
+   {
+    "authorId": "2064782238",
+    "name": "Andrew Ilyas"
+   },
+   {
+    "authorId": "39224358",
+    "name": "Guillaume Leclerc"
+   },
+   {
+    "authorId": "143826246",
+    "name": "A. Ma\u0327dry"
+   }
+  ]
+ },
+ "DOI:10.1002/int.22981": {
+  "paperId": "e1dcc29f3cdaeeb551b3c17829c3f1a3bccaa7b0",
+  "externalIds": {
+   "DBLP": "journals/ijis/MengYLJ22a",
+   "DOI": "10.1002/int.22981",
+   "CorpusId": 251431187
+  },
+  "title": "Active forgetting via influence estimation for neural networks",
+  "venue": "International Journal of Intelligent Systems",
+  "year": 2022,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2022-08-05",
+  "journal": {
+   "name": "International Journal of Intelligent Systems",
+   "pages": "9080 - 9107",
+   "volume": "37"
+  },
+  "authors": [
+   {
+    "authorId": "19193562",
+    "name": "Xian-Jia Meng"
+   },
+   {
+    "authorId": "2180973491",
+    "name": "Yong Yang"
+   },
+   {
+    "authorId": "2790581",
+    "name": "Xi-Meng Liu"
+   },
+   {
+    "authorId": "2057958266",
+    "name": "Nan Jiang"
+   }
+  ]
+ },
+ "ARXIV:2410.23232": {
+  "paperId": "cb27646ad67d477b3fef0a6511e8273832c687d3",
+  "externalIds": {
+   "ArXiv": "2410.23232",
+   "DBLP": "journals/corr/abs-2410-23232",
+   "DOI": "10.48550/arXiv.2410.23232",
+   "CorpusId": 273695645
+  },
+  "title": "Attribute-to-Delete: Machine Unlearning via Datamodel Matching",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-10-30",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2410.23232"
+  },
+  "authors": [
+   {
+    "authorId": "2066142336",
+    "name": "Kristian Georgiev"
+   },
+   {
+    "authorId": "2051503911",
+    "name": "Roy Rinberg"
+   },
+   {
+    "authorId": "2430019411",
+    "name": "Sung Min Park"
+   },
+   {
+    "authorId": "2328293921",
+    "name": "Shivam Garg"
+   },
+   {
+    "authorId": "2064782238",
+    "name": "Andrew Ilyas"
+   },
+   {
+    "authorId": "2297068232",
+    "name": "Aleksander Ma\u0327dry"
+   },
+   {
+    "authorId": "2273685865",
+    "name": "Seth Neel"
+   }
+  ]
+ },
+ "ARXIV:2508.01620": {
+  "paperId": "7646ffe0469e929b1133ca51e9c73317f073ea9c",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2508-01620",
+   "ArXiv": "2508.01620",
+   "DOI": "10.48550/arXiv.2508.01620",
+   "CorpusId": 280422075
+  },
+  "title": "IMU: Influence-guided Machine Unlearning",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-08-03",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2508.01620"
+  },
+  "authors": [
+   {
+    "authorId": "2404683095",
+    "name": "Xindi Fan"
+   },
+   {
+    "authorId": "2149264949",
+    "name": "Jing Wu"
+   },
+   {
+    "authorId": "2315086314",
+    "name": "Mingyi Zhou"
+   },
+   {
+    "authorId": "47363401",
+    "name": "Pengwei Liang"
+   },
+   {
+    "authorId": "1400659302",
+    "name": "Dinh Q. Phung"
+   }
+  ]
+ },
+ "ARXIV:2411.13731": {
+  "paperId": "74577926f4b21f96aa6cc69897ea89c0665ac628",
+  "externalIds": {
+   "ArXiv": "2411.13731",
+   "DBLP": "journals/corr/abs-2411-13731",
+   "DOI": "10.48550/arXiv.2411.13731",
+   "CorpusId": 274166070
+  },
+  "title": "Delta-Influence: Unlearning Poisons via Influence Functions",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-11-20",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2411.13731"
+  },
+  "authors": [
+   {
+    "authorId": "2305733428",
+    "name": "Wenjie (Andy) Li"
+   },
+   {
+    "authorId": "2355345480",
+    "name": "Jiawei Li"
+   },
+   {
+    "authorId": "2307080504",
+    "name": "C. S. de Witt"
+   },
+   {
+    "authorId": "2331617020",
+    "name": "Ameya Prabhu"
+   },
+   {
+    "authorId": "2301015600",
+    "name": "Amartya Sanyal"
+   }
+  ]
+ },
+ "DOI:10.52202/079017-0138": null,
+ "ARXIV:2007.04612": {
+  "paperId": "3a24bfb77ed271fef948058e414850f89b0955a7",
+  "externalIds": {
+   "DBLP": "conf/icml/KohNTMPKL20",
+   "ArXiv": "2007.04612",
+   "MAG": "3041871339",
+   "CorpusId": 220424448
+  },
+  "title": "Concept Bottleneck Models",
+  "venue": "International Conference on Machine Learning",
+  "year": 2020,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2020-07-09",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2007.04612"
+  },
+  "authors": [
+   {
+    "authorId": "2572525",
+    "name": "Pang Wei Koh"
+   },
+   {
+    "authorId": "2117824274",
+    "name": "Thao T. B. Nguyen"
+   },
+   {
+    "authorId": "103603264",
+    "name": "Yew-Siang Tang"
+   },
+   {
+    "authorId": "1776721",
+    "name": "Stephen O. Mussmann"
+   },
+   {
+    "authorId": "145192191",
+    "name": "E. Pierson"
+   },
+   {
+    "authorId": "3351164",
+    "name": "Been Kim"
+   },
+   {
+    "authorId": "145419642",
+    "name": "Percy Liang"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2020.acl-main.647": {
+  "paperId": "e969aa3422a49152c22f3faf734e4561a2a3cf42",
+  "externalIds": {
+   "DBLP": "conf/acl/RavfogelEGTG20",
+   "MAG": "3035241006",
+   "ArXiv": "2004.07667",
+   "ACL": "2020.acl-main.647",
+   "DOI": "10.18653/v1/2020.acl-main.647",
+   "CorpusId": 215786522
+  },
+  "title": "Null It Out: Guarding Protected Attributes by Iterative Nullspace Projection",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2020,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2020-04-16",
+  "journal": {
+   "pages": "7237-7256"
+  },
+  "authors": [
+   {
+    "authorId": "51432464",
+    "name": "Shauli Ravfogel"
+   },
+   {
+    "authorId": "51131518",
+    "name": "Yanai Elazar"
+   },
+   {
+    "authorId": "1821892",
+    "name": "Hila Gonen"
+   },
+   {
+    "authorId": "102707804",
+    "name": "Michael Twiton"
+   },
+   {
+    "authorId": "79775260",
+    "name": "Yoav Goldberg"
+   }
+  ]
+ },
+ "DOI:10.52202/075280-2884": null,
+ "ARXIV:2605.14309": {
+  "paperId": "487dae65b4eaa900b245ad57ba6ef5ecc36ba12a",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2605-14309",
+   "ArXiv": "2605.14309",
+   "DOI": "10.48550/arXiv.2605.14309",
+   "CorpusId": 288253562
+  },
+  "title": "ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-05-14",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2605.14309"
+  },
+  "authors": [
+   {
+    "authorId": "2241049710",
+    "name": "Sheng Lin"
+   },
+   {
+    "authorId": "2424421992",
+    "name": "Jingdun Lin"
+   },
+   {
+    "authorId": "2316554963",
+    "name": "Jun-Hao Dong"
+   },
+   {
+    "authorId": "2386840267",
+    "name": "Piotr Koniusz"
+   },
+   {
+    "authorId": "2171323704",
+    "name": "Li Xu"
+   }
+  ]
+ },
+ "ARXIV:2609.27593": {
+  "paperId": "580f118e79a5013db3c95fec8f745cc97d80bb7a",
+  "externalIds": {
+   "ArXiv": "2609.27593",
+   "CorpusId": 292262987
+  },
+  "title": "Hidden not Deleted: How Networks Suppress Entangled Features",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-09-23",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "51042305",
+    "name": "Akash Samanta"
+   },
+   {
+    "authorId": "2267030779",
+    "name": "M. Singh"
+   },
+   {
+    "authorId": "2266596065",
+    "name": "Debasis Chaudhuri"
+   }
+  ]
+ },
+ "DOI:10.1162/coli_a_00422": {
+  "paperId": "3dcfa05a1c162e6cab927c5b08d0444f7b6691f4",
+  "externalIds": {
+   "ArXiv": "2102.12452",
+   "DBLP": "journals/coling/Belinkov22",
+   "ACL": "2022.cl-1.7",
+   "DOI": "10.1162/coli_a_00422",
+   "CorpusId": 236924832
+  },
+  "title": "Probing Classifiers: Promises, Shortcomings, and Advances",
+  "venue": "International Conference on Computational Logic",
+  "year": 2021,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2021-02-24",
+  "journal": {
+   "name": "Computational Linguistics",
+   "pages": "207-219",
+   "volume": "48"
+  },
+  "authors": [
+   {
+    "authorId": "2083259",
+    "name": "Yonatan Belinkov"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2022.acl-long.581": {
+  "paperId": "2c871df72c52b58f05447fcb3afc838168d94505",
+  "externalIds": {
+   "ArXiv": "2104.08696",
+   "DBLP": "conf/acl/DaiDHSCW22",
+   "ACL": "2022.acl-long.581",
+   "DOI": "10.18653/v1/2022.acl-long.581",
+   "CorpusId": 233296761
+  },
+  "title": "Knowledge Neurons in Pretrained Transformers",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2021,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2021-04-18",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2104.08696"
+  },
+  "authors": [
+   {
+    "authorId": "10780897",
+    "name": "Damai Dai"
+   },
+   {
+    "authorId": "145307652",
+    "name": "Li Dong"
+   },
+   {
+    "authorId": "34128716",
+    "name": "Y. Hao"
+   },
+   {
+    "authorId": "3335836",
+    "name": "Zhi-Fang Sui"
+   },
+   {
+    "authorId": "7267809",
+    "name": "Bao-Bao Chang"
+   },
+   {
+    "authorId": "49807919",
+    "name": "Furu Wei"
+   }
+  ]
+ },
+ "ARXIV:2410.19278": {
+  "paperId": "666aaab90b9558f82e5bde5dc62d97f9d961caa0",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2410-19278",
+   "ArXiv": "2410.19278",
+   "DOI": "10.48550/arXiv.2410.19278",
+   "CorpusId": 273638595
+  },
+  "title": "Applying sparse autoencoders to unlearn knowledge in language models",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-10-25",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2410.19278"
+  },
+  "authors": [
+   {
+    "authorId": "2327865707",
+    "name": "Eoin Farrell"
+   },
+   {
+    "authorId": "2258718745",
+    "name": "Yeu-Tong Lau"
+   },
+   {
+    "authorId": "2131632310",
+    "name": "Arthur Conmy"
+   }
+  ]
+ },
+ "ARXIV:2609.36612": {
+  "paperId": "22748350f1fe4beeec8b27dd4c95bd20016d1958",
+  "externalIds": {
+   "ArXiv": "2609.36612",
+   "CorpusId": 292441357
+  },
+  "title": "Do LLMs Really Forget? Hidden-State Leakage in Model Unlearning and How to Fix it",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-09-29",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2365265770",
+    "name": "Hadi Reisizadeh"
+   },
+   {
+    "authorId": "2183122313",
+    "name": "Jia-Jun Ruan"
+   },
+   {
+    "authorId": "2356000124",
+    "name": "Si-Jia Liu"
+   },
+   {
+    "authorId": "2346897976",
+    "name": "Ming-Yi Hong"
+   }
+  ]
+ },
+ "DOI:10.14722/ndss.2023.23087": {
+  "paperId": "128a14c3048f328c8e4ce9c274b0bf467946a57f",
+  "externalIds": {
+   "DBLP": "conf/ndss/WarneckePWR23",
+   "ArXiv": "2108.11577",
+   "DOI": "10.14722/ndss.2023.23087",
+   "CorpusId": 237303799
+  },
+  "title": "Machine Unlearning of Features and Labels",
+  "venue": "Network and Distributed System Security Symposium",
+  "year": 2021,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2021-08-26",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2108.11577"
+  },
+  "authors": [
+   {
+    "authorId": "1750929757",
+    "name": "Alexander Warnecke"
+   },
+   {
+    "authorId": "1999192083",
+    "name": "Lukas Pirch"
+   },
+   {
+    "authorId": "2198719",
+    "name": "Christian Wressnegger"
+   },
+   {
+    "authorId": "144825749",
+    "name": "K. Rieck"
+   }
+  ]
+ },
+ "DOI:10.56553/popets-2022-0072": {
+  "paperId": "0b7d657748db0f9475d2ba6027795e9cb6e054fd",
+  "externalIds": {
+   "DBLP": "journals/popets/SommerSWM22",
+   "DOI": "10.56553/popets-2022-0072",
+   "CorpusId": 249951194
+  },
+  "title": "Athena: Probabilistic Verification of Machine Unlearning",
+  "venue": "Proceedings on Privacy Enhancing Technologies",
+  "year": 2022,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2022-07-01",
+  "journal": {
+   "name": "Proc. Priv. Enhancing Technol.",
+   "pages": "268-290",
+   "volume": "2022"
+  },
+  "authors": [
+   {
+    "authorId": "145039427",
+    "name": "D. Sommer"
+   },
+   {
+    "authorId": "144173853",
+    "name": "Liwei Song"
+   },
+   {
+    "authorId": "21287668",
+    "name": "S. Wagh"
+   },
+   {
+    "authorId": "143615345",
+    "name": "Prateek Mittal"
+   }
+  ]
+ },
+ "ARXIV:2509.07290": {
+  "paperId": "937af147904b2305a7aa1d9ba5e9b311fcea103d",
+  "externalIds": {
+   "ArXiv": "2509.07290",
+   "DBLP": "journals/corr/abs-2509-07290",
+   "DOI": "10.48550/arXiv.2509.07290",
+   "CorpusId": 281218025
+  },
+  "title": "zkUnlearner: A Zero-Knowledge Framework for Verifiable Unlearning with Multi-Granularity and Forgery-Resistance",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-09-08",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2509.07290"
+  },
+  "authors": [
+   {
+    "authorId": "2308504409",
+    "name": "Nan Wang"
+   },
+   {
+    "authorId": "2380602556",
+    "name": "Nan Wu"
+   },
+   {
+    "authorId": "2351078228",
+    "name": "Xiang-Yu Hui"
+   },
+   {
+    "authorId": "2283819243",
+    "name": "Jiafan Wang"
+   },
+   {
+    "authorId": "2368818001",
+    "name": "Xin Yuan"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2023.acl-long.805": null,
+ "DOI:10.52202/079017-3346": null,
+ "ARXIV:2404.05868": {
+  "paperId": "6dc1bb04eb0df303b1820ff1de15ab78f554cfff",
+  "externalIds": {
+   "ArXiv": "2404.05868",
+   "DBLP": "journals/corr/abs-2404-05868",
+   "DOI": "10.48550/arXiv.2404.05868",
+   "CorpusId": 269009619
+  },
+  "title": "Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-04-08",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2404.05868"
+  },
+  "authors": [
+   {
+    "authorId": "2288236139",
+    "name": "Ruiqi Zhang"
+   },
+   {
+    "authorId": "1469395222",
+    "name": "Li-Cong Lin"
+   },
+   {
+    "authorId": "2257420186",
+    "name": "Yu Bai"
+   },
+   {
+    "authorId": "2257346113",
+    "name": "Song Mei"
+   }
+  ]
+ },
+ "ARXIV:2605.00364": {
+  "paperId": "c57775f40d6549767e103460ee288c6d7b843b01",
+  "externalIds": {
+   "ArXiv": "2605.00364",
+   "DBLP": "journals/corr/abs-2605-00364",
+   "DOI": "10.48550/arXiv.2605.00364",
+   "CorpusId": 287929612
+  },
+  "title": "Unlearning What Matters: Token-Level Attribution for Precise Language Model Unlearning",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-05-01",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2605.00364"
+  },
+  "authors": [
+   {
+    "authorId": "2111123862",
+    "name": "Jia-Wei Wu"
+   },
+   {
+    "authorId": "2363694890",
+    "name": "Dou-Dou Zhou"
+   }
+  ]
+ },
+ "DOI:10.1109/iccv51070.2023.00230": {
+  "paperId": "7a106b9e32a40b523e80ef1ef262f39213aeed81",
+  "externalIds": {
+   "ArXiv": "2303.07345",
+   "DBLP": "conf/iccv/GandikotaMFB23",
+   "DOI": "10.1109/ICCV51070.2023.00230",
+   "CorpusId": 257495777
+  },
+  "title": "Erasing Concepts from Diffusion Models",
+  "venue": "IEEE International Conference on Computer Vision",
+  "year": 2023,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2023-03-13",
+  "journal": {
+   "name": "2023 IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "pages": "2426-2436"
+  },
+  "authors": [
+   {
+    "authorId": "52017367",
+    "name": "Rohit Gandikota"
+   },
+   {
+    "authorId": "7654960",
+    "name": "Joanna Materzynska"
+   },
+   {
+    "authorId": "2129392987",
+    "name": "Jaden Fiotto-Kaufman"
+   },
+   {
+    "authorId": "144159726",
+    "name": "David Bau"
+   }
+  ]
+ },
+ "DOI:10.1109/cvpr42600.2020.00932": {
+  "paperId": "c956d133b78e0d9b20885593809f0b636ce34093",
+  "externalIds": {
+   "ArXiv": "1911.04933",
+   "MAG": "2985940692",
+   "DBLP": "conf/cvpr/GolatkarAS20",
+   "DOI": "10.1109/cvpr42600.2020.00932",
+   "CorpusId": 207863297
+  },
+  "title": "Eternal Sunshine of the Spotless Net: Selective Forgetting in Deep Networks",
+  "venue": "Computer Vision and Pattern Recognition",
+  "year": 2019,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2019-11-12",
+  "journal": {
+   "name": "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "pages": "9301-9309"
+  },
+  "authors": [
+   {
+    "authorId": "35838711",
+    "name": "Aditya Golatkar"
+   },
+   {
+    "authorId": "16163297",
+    "name": "A. Achille"
+   },
+   {
+    "authorId": "1715959",
+    "name": "Stefano Soatto"
+   }
+  ]
+ },
+ "DOI:10.1609/aaai.v38i11.29092": null,
+ "ARXIV:2607.21353": {
+  "paperId": "700cdf859c1a3f285eb000ec6b8913f7d1555048",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2607-21353",
+   "ArXiv": "2607.21353",
+   "DOI": "10.48550/arXiv.2607.21353",
+   "CorpusId": 290473202
+  },
+  "title": "Gradient Concentration, Not Weight Saliency, Explains Representation-Level Class Unlearning",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-07-23",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2607.21353"
+  },
+  "authors": [
+   {
+    "authorId": "2430473774",
+    "name": "Billel Habbati"
+   },
+   {
+    "authorId": "152607302",
+    "name": "A. Merlo"
+   },
+   {
+    "authorId": "2033786",
+    "name": "Luca Verderame"
+   },
+   {
+    "authorId": "3413728",
+    "name": "Meriem Guerar"
+   }
+  ]
+ },
+ "DOI:10.1609/aaai.v39i22.34544": null,
+ "DOI:10.18653/v1/2026.acl-long.82": null,
+ "ARXIV:2606.18322": {
+  "paperId": "7d69119c2b4425b88caaeef0ae7a8c70848ab670",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2606-18322",
+   "ArXiv": "2606.18322",
+   "DOI": "10.48550/arXiv.2606.18322",
+   "CorpusId": 289629384
+  },
+  "title": "SAE Interventions are Unreliable: Post-Intervention Recovery of Suppressed Behavior",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-06-16",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2606.18322"
+  },
+  "authors": [
+   {
+    "authorId": "2055099014",
+    "name": "Mingyu Cui"
+   },
+   {
+    "authorId": "2346667787",
+    "name": "Li Shen"
+   },
+   {
+    "authorId": "2423981059",
+    "name": "Xing-Yi Yang"
+   }
+  ]
+ },
+ "ARXIV:2410.12949": {
+  "paperId": "23a921483746b8b3c828bd601f54d485bec32014",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2410-12949",
+   "ArXiv": "2410.12949",
+   "DOI": "10.48550/arXiv.2410.12949",
+   "CorpusId": 273403717
+  },
+  "title": "Mechanistic Unlearning: Robust Knowledge Unlearning and Editing via Mechanistic Localization",
+  "venue": "International Conference on Machine Learning",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2024-10-16",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2410.12949"
+  },
+  "authors": [
+   {
+    "authorId": "2202361389",
+    "name": "P. Guo"
+   },
+   {
+    "authorId": "2201328926",
+    "name": "Aaquib Syed"
+   },
+   {
+    "authorId": "2284684654",
+    "name": "A. Sheshadri"
+   },
+   {
+    "authorId": "2287842553",
+    "name": "Aidan Ewart"
+   },
+   {
+    "authorId": "2533850",
+    "name": "G. Dziugaite"
+   }
+  ]
+ },
+ "ARXIV:2403.19851": {
+  "paperId": "06d2c26232ef0c4dfee63ad7cb21f2716aa703a7",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2403-19851",
+   "ArXiv": "2403.19851",
+   "DOI": "10.48550/arXiv.2403.19851",
+   "CorpusId": 268793619
+  },
+  "title": "Localizing Paragraph Memorization in Language Models",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-03-28",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2403.19851"
+  },
+  "authors": [
+   {
+    "authorId": "67135656",
+    "name": "Niklas Stoehr"
+   },
+   {
+    "authorId": "1452684657",
+    "name": "Mitchell A. Gordon"
+   },
+   {
+    "authorId": "2377972543",
+    "name": "Chi Zhang"
+   },
+   {
+    "authorId": "2387972715",
+    "name": "Owen Lewis"
+   }
+  ]
+ },
+ "ARXIV:2412.02432": {
+  "paperId": "e44b17cd78da7a0502af550d7a2107d695197c67",
+  "externalIds": {
+   "DBLP": "journals/tmlr/TorkzadehmahaniNKRDT25",
+   "ArXiv": "2412.02432",
+   "DOI": "10.48550/arXiv.2412.02432",
+   "CorpusId": 274446254
+  },
+  "title": "Improved Localized Machine Unlearning Through the Lens of Memorization",
+  "venue": "Trans. Mach. Learn. Res.",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-12-03",
+  "journal": {
+   "name": "Trans. Mach. Learn. Res.",
+   "volume": "2025"
+  },
+  "authors": [
+   {
+    "authorId": "1394265687",
+    "name": "Reihaneh Torkzadehmahani"
+   },
+   {
+    "authorId": "9237613",
+    "name": "Reza Nasirigerdeh"
+   },
+   {
+    "authorId": "2256731953",
+    "name": "G. Kaissis"
+   },
+   {
+    "authorId": "2091163163",
+    "name": "D. Rueckert"
+   },
+   {
+    "authorId": "2533850",
+    "name": "G. Dziugaite"
+   },
+   {
+    "authorId": "2064782825",
+    "name": "Eleni Triantafillou"
+   }
+  ]
+ },
+ "DOI:10.1007/978-981-92-3520-9_14": {
+  "paperId": "c3fb58dc6085b0f53ec9a019b342fe1f857f677e",
+  "externalIds": {
+   "DBLP": "conf/icic/WangWW26",
+   "DOI": "10.1007/978-981-92-3520-9_14",
+   "CorpusId": 290972927
+  },
+  "title": "EXACT: Expert Attribution via Causal Tracing for Targeted Knowledge Unlearning in Mixture-of-Experts Language Models",
+  "venue": "International Conference on Intelligent Computing",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": null,
+  "journal": {
+   "pages": "170-181"
+  },
+  "authors": [
+   {
+    "authorId": "2491965350",
+    "name": "Qi-Cheng Wang"
+   },
+   {
+    "authorId": "2495335223",
+    "name": "Quan-He Wang"
+   },
+   {
+    "authorId": "2456538391",
+    "name": "Lu Wang"
+   }
+  ]
+ },
+ "DOI:10.52202/085713-0492": null,
+ "ARXIV:2608.30649": {
+  "paperId": "f8089486da11170f28ff50f2ed8a0489efb27f76",
+  "externalIds": {
+   "ArXiv": "2608.30649",
+   "CorpusId": 291543241
+  },
+  "title": "Where Identity Lives: Localized, Retain-Free Identity Unlearning in Multimodal Large Language Models",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-08-31",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2114978388",
+    "name": "Kangwook Ko"
+   },
+   {
+    "authorId": "2276451669",
+    "name": "Jaehyuk Jang"
+   },
+   {
+    "authorId": "2335670822",
+    "name": "Wonjun Lee"
+   },
+   {
+    "authorId": "2154891216",
+    "name": "Heeseon Kim"
+   },
+   {
+    "authorId": "2261259329",
+    "name": "Changick Kim"
+   }
+  ]
+ },
+ "DOI:10.1609/aaai.v40i42.40870": null,
+ "ARXIV:2410.04332": {
+  "paperId": "e33c517c2ea2535455f002d9fc58427c5a631dff",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2410-04332",
+   "ArXiv": "2410.04332",
+   "DOI": "10.48550/arXiv.2410.04332",
+   "CorpusId": 273186481
+  },
+  "title": "Gradient Routing: Masking Gradients to Localize Computation in Neural Networks",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-10-06",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2410.04332"
+  },
+  "authors": [
+   {
+    "authorId": "2324789481",
+    "name": "Alex Cloud"
+   },
+   {
+    "authorId": "2324789468",
+    "name": "Jacob Goldman-Wetzler"
+   },
+   {
+    "authorId": null,
+    "name": "Evzen Wybitul"
+   },
+   {
+    "authorId": "2189440279",
+    "name": "Joseph Miller"
+   },
+   {
+    "authorId": "2324790222",
+    "name": "Alexander Matt Turner"
+   }
+  ]
+ },
+ "ARXIV:2512.05648": {
+  "paperId": "4a542d3c85f6453b4c13ec352448e6fbd9dc26ac",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2512-05648",
+   "ArXiv": "2512.05648",
+   "DOI": "10.48550/arXiv.2512.05648",
+   "CorpusId": 283672171
+  },
+  "title": "Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-12-05",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2512.05648"
+  },
+  "authors": [
+   {
+    "authorId": "2284065197",
+    "name": "Igor Shilov"
+   },
+   {
+    "authorId": "2324789481",
+    "name": "Alex Cloud"
+   },
+   {
+    "authorId": "27080447",
+    "name": "Aryo Pradipta Gema"
+   },
+   {
+    "authorId": "2366562977",
+    "name": "Jacob Goldman-Wetzler"
+   },
+   {
+    "authorId": "2324060746",
+    "name": "Nina Panickssery"
+   },
+   {
+    "authorId": "2294563930",
+    "name": "Henry Sleight"
+   },
+   {
+    "authorId": "2334069920",
+    "name": "Erik Jones"
+   },
+   {
+    "authorId": "48314480",
+    "name": "Cem Anil"
+   }
+  ]
+ },
+ "ARXIV:2509.20977": {
+  "paperId": "a4647c7f58f083f82d6df8cbfb69b62910dc0b04",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2509-20977",
+   "ArXiv": "2509.20977",
+   "DOI": "10.48550/arXiv.2509.20977",
+   "CorpusId": 281525631
+  },
+  "title": "CLUE: Conflict-guided Localization for LLM Unlearning Framework",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-09-25",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2509.20977"
+  },
+  "authors": [
+   {
+    "authorId": "2183269339",
+    "name": "Hang Chen"
+   },
+   {
+    "authorId": "2302470082",
+    "name": "Jiaying Zhu"
+   },
+   {
+    "authorId": "2267736563",
+    "name": "Xinyu Yang"
+   },
+   {
+    "authorId": "2302468089",
+    "name": "Wenya Wang"
+   }
+  ]
+ },
+ "ARXIV:2506.10946": {
+  "paperId": "393b4fefbd3d897dcd011fb5a410c5293ec701a9",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-10946",
+   "ArXiv": "2506.10946",
+   "DOI": "10.48550/arXiv.2506.10946",
+   "CorpusId": 279318814
+  },
+  "title": "GUARD: Guided Unlearning and Retention via Data Attribution for Large Language Models",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-06-12",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2506.10946"
+  },
+  "authors": [
+   {
+    "authorId": "2305813566",
+    "name": "Pei-Zhi Niu"
+   },
+   {
+    "authorId": "2326300614",
+    "name": "Evelyn Ma"
+   },
+   {
+    "authorId": "31205505",
+    "name": "Bo-Ya Hou"
+   },
+   {
+    "authorId": "2329541973",
+    "name": "Hui Zhou"
+   },
+   {
+    "authorId": "2394799353",
+    "name": "Duo Zhou"
+   },
+   {
+    "authorId": "2367175517",
+    "name": "Huan Zhang"
+   },
+   {
+    "authorId": "1866951",
+    "name": "S. Etesami"
+   },
+   {
+    "authorId": "2286174723",
+    "name": "Olgica Milenkovic"
+   }
+  ]
+ },
+ "ARXIV:2605.30919": {
+  "paperId": "f7491bb4408e6da7b5e506e51e9afaae052d6110",
+  "externalIds": {
+   "ArXiv": "2605.30919",
+   "DBLP": "journals/corr/abs-2605-30919",
+   "DOI": "10.48550/arXiv.2605.30919",
+   "CorpusId": 288813866
+  },
+  "title": "De-attribute to Forget for LLM Unlearning",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-05-29",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2605.30919"
+  },
+  "authors": [
+   {
+    "authorId": "2249843937",
+    "name": "Xinyang Lu"
+   },
+   {
+    "authorId": "2311112324",
+    "name": "Jiabao Pan"
+   },
+   {
+    "authorId": "2003246244",
+    "name": "Rachael Hwee Ling Sim"
+   },
+   {
+    "authorId": "2307597391",
+    "name": "See-Kiong Ng"
+   },
+   {
+    "authorId": "2238206423",
+    "name": "Anthony K. H. Tung"
+   },
+   {
+    "authorId": "145454065",
+    "name": "K. Low"
+   }
+  ]
+ },
+ "ARXIV:2509.21379": {
+  "paperId": "6bdd9c4fb560abc1a10aad200d6c1f404f56ec85",
+  "externalIds": {
+   "ArXiv": "2509.21379",
+   "CorpusId": 283438653
+  },
+  "title": "SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders",
+  "venue": "",
+  "year": 2025,
+  "publicationTypes": null,
+  "publicationDate": "2025-09-23",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2373033913",
+    "name": "E. Cassano"
+   },
+   {
+    "authorId": "2100075726",
+    "name": "Riccardo Renzulli"
+   },
+   {
+    "authorId": "2159553501",
+    "name": "Marco Nurisso"
+   },
+   {
+    "authorId": "152797184",
+    "name": "Mirko Zaffaroni"
+   },
+   {
+    "authorId": "2367515465",
+    "name": "A. Perotti"
+   },
+   {
+    "authorId": "2288262343",
+    "name": "Marco Grangetto"
+   }
+  ]
+ },
+ "ARXIV:2608.10985": {
+  "paperId": "5ec8c0d8fac47f133dc8203ba5d22b81ee9d8c8e",
+  "externalIds": {
+   "ArXiv": "2608.10985",
+   "CorpusId": 291024457
+  },
+  "title": "PEAK: Precise and Persistent Concept Erasure via k-Sparse Autoencoders",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-08-11",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2456896569",
+    "name": "Man Jiang"
+   },
+   {
+    "authorId": "2211602955",
+    "name": "Ouxiang Li"
+   },
+   {
+    "authorId": "2456895397",
+    "name": "Weibao Xue"
+   },
+   {
+    "authorId": "2392446531",
+    "name": "Zhen-Hua Tang"
+   },
+   {
+    "authorId": "2290029222",
+    "name": "Yuan Wang"
+   },
+   {
+    "authorId": "2273283775",
+    "name": "Shuo Wang"
+   },
+   {
+    "authorId": "2309903374",
+    "name": "Yan-Bin Hao"
+   }
+  ]
+ },
+ "ARXIV:2503.14530": {
+  "paperId": "f25250492276f21c0386ec34e39d08b1bfb168db",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2503-14530",
+   "ArXiv": "2503.14530",
+   "DOI": "10.1109/ICCV51701.2025.00290",
+   "CorpusId": 277113286
+  },
+  "title": "SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders",
+  "venue": "IEEE International Conference on Computer Vision",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2025-03-16",
+  "journal": {
+   "name": "2025 IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "pages": "3023-3033"
+  },
+  "authors": [
+   {
+    "authorId": "2295742465",
+    "name": "Qing Li"
+   },
+   {
+    "authorId": "2344078767",
+    "name": "Jia-Hui Geng"
+   },
+   {
+    "authorId": "2315991004",
+    "name": "De-Rui Zhu"
+   },
+   {
+    "authorId": "2266465656",
+    "name": "Feng-Yu Cai"
+   },
+   {
+    "authorId": "2350868141",
+    "name": "Chenyang Lyu"
+   },
+   {
+    "authorId": "2265969003",
+    "name": "Fakhri Karray"
+   }
+  ]
+ },
+ "ARXIV:2504.08192": {
+  "paperId": "b2888ad5e1360955b1eb30a8362e14c7326f7995",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2504-08192",
+   "ArXiv": "2504.08192",
+   "DOI": "10.48550/arXiv.2504.08192",
+   "CorpusId": 277741057
+  },
+  "title": "SAEs Can Improve Unlearning: Dynamic Sparse Autoencoder Guardrails for Precision Unlearning in LLMs",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-04-11",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2504.08192"
+  },
+  "authors": [
+   {
+    "authorId": "2042620448",
+    "name": "Aashiq Muhamed"
+   },
+   {
+    "authorId": "2269472703",
+    "name": "Jacopo Bonato"
+   },
+   {
+    "authorId": "2308097528",
+    "name": "Mona T. Diab"
+   },
+   {
+    "authorId": "2308098896",
+    "name": "Virginia Smith"
+   }
+  ]
+ },
+ "ARXIV:2503.11127": {
+  "paperId": "c2e15ffb7a815e2c0003378b43ba6d29b0cbfbe2",
+  "externalIds": {
+   "ArXiv": "2503.11127",
+   "DBLP": "journals/corr/abs-2503-11127",
+   "DOI": "10.48550/arXiv.2503.11127",
+   "CorpusId": 277043381
+  },
+  "title": "Don't Forget It! Conditional Sparse Autoencoder Clamping Works for Unlearning",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-03-14",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2503.11127"
+  },
+  "authors": [
+   {
+    "authorId": "2350345685",
+    "name": "Matthew Khoriaty"
+   },
+   {
+    "authorId": "2286842325",
+    "name": "A. Shportko"
+   },
+   {
+    "authorId": "2291627893",
+    "name": "G. Mercier"
+   },
+   {
+    "authorId": "1411379613",
+    "name": "Zach Wood-Doughty"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2025.emnlp-main.1348": null,
+ "ARXIV:2607.02513": {
+  "paperId": "5c81acbe683684913b988c37f74ef1e1866b3d5f",
+  "externalIds": {
+   "ArXiv": "2607.02513",
+   "DBLP": "journals/corr/abs-2607-02513",
+   "DOI": "10.48550/arXiv.2607.02513",
+   "CorpusId": 289749133
+  },
+  "title": "LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-07-02",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2607.02513"
+  },
+  "authors": [
+   {
+    "authorId": "2367515485",
+    "name": "Matteo Boglioni"
+   },
+   {
+    "authorId": "2345924598",
+    "name": "Thibault Rousset"
+   },
+   {
+    "authorId": "2374116695",
+    "name": "Siva Reddy"
+   },
+   {
+    "authorId": "2269460274",
+    "name": "Marius Mosbach"
+   },
+   {
+    "authorId": "2444844595",
+    "name": "Verna Dankers"
+   }
+  ]
+ },
+ "DOI:10.1145/3773966.3779386": null,
+ "DOI:10.1109/iciptm69057.2026.11466035": {
+  "paperId": "6f4b51a95cc719d8f764f80889fbc0b8adde896f",
+  "externalIds": {
+   "DOI": "10.1109/ICIPTM69057.2026.11466035",
+   "CorpusId": 287461696
+  },
+  "title": "A Patient-Level Sharded Machine Unlearning with SHAP-Driven Verification for Diabetic Healthcare Prediction Systems",
+  "venue": "2026 5th International Conference on Innovative Practices in Technology and Management (ICIPTM)",
+  "year": 2026,
+  "publicationTypes": [
+   "Conference"
+  ],
+  "publicationDate": "2026-02-19",
+  "journal": {
+   "name": "2026 5th International Conference on Innovative Practices in Technology and Management (ICIPTM)",
+   "pages": "1-6"
+  },
+  "authors": [
+   {
+    "authorId": "2289271694",
+    "name": "R. Murugan"
+   },
+   {
+    "authorId": "2174374615",
+    "name": "Rajeswari Chengoden"
+   }
+  ]
+ },
+ "DOI:10.1109/iconscept66142.2025.11437119": {
+  "paperId": "4ff21b259c573a890e1b1f2a2978d5645cb791c9",
+  "externalIds": {
+   "DOI": "10.1109/IConSCEPT66142.2025.11437119",
+   "CorpusId": 286780875
+  },
+  "title": "Towards Trustworthy AI in Ophthalmology: Unlearning with Explainable Transformers",
+  "venue": "2025 International Conference on Signal Processing, Computation, Electronics, Power and Telecommunication (IConSCEPT)",
+  "year": 2025,
+  "publicationTypes": [
+   "Conference"
+  ],
+  "publicationDate": "2025-12-06",
+  "journal": {
+   "name": "2025 International Conference on Signal Processing, Computation, Electronics, Power and Telecommunication (IConSCEPT)",
+   "pages": "1-6"
+  },
+  "authors": [
+   {
+    "authorId": "2425520521",
+    "name": "Vijayabharathy Balan"
+   },
+   {
+    "authorId": "2286740143",
+    "name": "G.Kumaravelan"
+   }
+  ]
+ },
+ "ARXIV:2507.21084": {
+  "paperId": "c095658f490b21b40d9b6479a6bf213d6fcfe797",
+  "externalIds": {
+   "DBLP": "conf/emnlp/KassemSRF25",
+   "ArXiv": "2507.21084",
+   "DOI": "10.48550/arXiv.2507.21084",
+   "CorpusId": 280337897
+  },
+  "title": "Reviving Your MNEME: Predicting The Side Effects of LLM Unlearning and Fine-Tuning via Sparse Model Diffing",
+  "venue": "Conference on Empirical Methods in Natural Language Processing",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2025-06-19",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2507.21084"
+  },
+  "authors": [
+   {
+    "authorId": "2198232749",
+    "name": "Aly M. Kassem"
+   },
+   {
+    "authorId": "2319419519",
+    "name": "Zhuan Shi"
+   },
+   {
+    "authorId": "2599281",
+    "name": "Negar Rostamzadeh"
+   },
+   {
+    "authorId": "2338893151",
+    "name": "Golnoosh Farnadi"
+   }
+  ]
+ },
+ "ARXIV:2602.18505": {
+  "paperId": "92851f5547bb9a1d8594417081996e726d25bc13",
+  "externalIds": {
+   "DBLP": "conf/www/JangLKJW26",
+   "ArXiv": "2602.18505",
+   "DOI": "10.1145/3774904.3792896",
+   "CorpusId": 285973098
+  },
+  "title": "Suppression or Deletion: A Restoration-Based Representation-Level Analysis of Machine Unlearning",
+  "venue": "The Web Conference",
+  "year": 2026,
+  "publicationTypes": [
+   "Book",
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2026-02-18",
+  "journal": {
+   "name": "Proceedings of the ACM Web Conference 2026"
+  },
+  "authors": [
+   {
+    "authorId": "121926651",
+    "name": "Yurim Jang"
+   },
+   {
+    "authorId": "2328107437",
+    "name": "Jaeung Lee"
+   },
+   {
+    "authorId": "2294374621",
+    "name": "Dohyung Kim"
+   },
+   {
+    "authorId": "2275602203",
+    "name": "Jaemin Jo"
+   },
+   {
+    "authorId": "2276610259",
+    "name": "Simon S. Woo"
+   }
+  ]
+ },
+ "ARXIV:2605.27569": {
+  "paperId": "41aab91ffb57623ee6c3fd97c04b08bb4962c3b7",
+  "externalIds": {
+   "ArXiv": "2605.27569",
+   "DBLP": "journals/corr/abs-2605-27569",
+   "DOI": "10.48550/arXiv.2605.27569",
+   "CorpusId": 288701223
+  },
+  "title": "RULER: Representation-Level Verification of Machine Unlearning",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-05-26",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2605.27569"
+  },
+  "authors": [
+   {
+    "authorId": "2315932267",
+    "name": "Georgina Cosma"
+   },
+   {
+    "authorId": "26932342",
+    "name": "Axel Finke"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2026.eacl-long.35": null,
+ "ARXIV:2605.20282": {
+  "paperId": "7a9b65b3d1bb20b538f359acd3c33a57b133c0fa",
+  "externalIds": {
+   "ArXiv": "2605.20282",
+   "CorpusId": 288653199
+  },
+  "title": "Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-05-19",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2323726209",
+    "name": "Zhen-Yu Yu"
+   },
+   {
+    "authorId": "2276506757",
+    "name": "Yan Zeng"
+   },
+   {
+    "authorId": "2408466262",
+    "name": "Chun-Lei Meng"
+   },
+   {
+    "authorId": "2343637623",
+    "name": "Guang-Zhen Yao"
+   },
+   {
+    "authorId": "2292209827",
+    "name": "Shuigeng Zhou"
+   }
+  ]
+ },
+ "ARXIV:2606.25001": {
+  "paperId": "efb2cfc13aa79f0d59ae35b7d2f41b547a3b5023",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2606-25001",
+   "ArXiv": "2606.25001",
+   "DOI": "10.48550/arXiv.2606.25001",
+   "CorpusId": 289629979
+  },
+  "title": "Erased, but Not Gone: Output Forgetting Is Not True Forgetting",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-06-23",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2606.25001"
+  },
+  "authors": [
+   {
+    "authorId": "2444887922",
+    "name": "T. Yong"
+   },
+   {
+    "authorId": "2279840910",
+    "name": "W. Ong"
+   },
+   {
+    "authorId": "2303520625",
+    "name": "C. Chan"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2025.emnlp-main.985": {
+  "paperId": "71af2709d4493bf8d592b7063af2626be43d5ee4",
+  "externalIds": {
+   "ArXiv": "2406.11614",
+   "DBLP": "conf/emnlp/HongYYRG25",
+   "DOI": "10.18653/v1/2025.emnlp-main.985",
+   "CorpusId": 270560986
+  },
+  "title": "Intrinsic Test of Unlearning Using Parametric Knowledge Traces",
+  "venue": "Conference on Empirical Methods in Natural Language Processing",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2024-06-17",
+  "journal": {
+   "pages": "19513-19535"
+  },
+  "authors": [
+   {
+    "authorId": "2306946364",
+    "name": "Yi-Huai Hong"
+   },
+   {
+    "authorId": "2306950395",
+    "name": "Lei Yu"
+   },
+   {
+    "authorId": "2307764517",
+    "name": "Haiqin Yang"
+   },
+   {
+    "authorId": "2143278592",
+    "name": "Shauli Ravfogel"
+   },
+   {
+    "authorId": "22245981",
+    "name": "Mor Geva"
+   }
+  ]
+ },
+ "ARXIV:2605.24614": {
+  "paperId": "50fcf2f67deaa1e1142dfcb230025cc4fb3f3df2",
+  "externalIds": {
+   "ArXiv": "2605.24614",
+   "DBLP": "journals/corr/abs-2605-24614",
+   "DOI": "10.48550/arXiv.2605.24614",
+   "CorpusId": 288669578
+  },
+  "title": "Measuring the Depth of LLM Unlearning via Activation Patching",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-05-23",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2605.24614"
+  },
+  "authors": [
+   {
+    "authorId": "2328107437",
+    "name": "Jaeung Lee"
+   },
+   {
+    "authorId": null,
+    "name": "Dohyun Kim"
+   },
+   {
+    "authorId": "2275602203",
+    "name": "Jaemin Jo"
+   }
+  ]
+ },
+ "ARXIV:2506.10236": {
+  "paperId": "16f486ef332e958ecf95092430c8c7064c221f91",
+  "externalIds": {
+   "ArXiv": "2506.10236",
+   "DBLP": "journals/corr/abs-2506-10236",
+   "DOI": "10.48550/arXiv.2506.10236",
+   "CorpusId": 279319129
+  },
+  "title": "Prompt Attacks Reveal Superficial Knowledge Removal in Unlearning Methods",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-06-11",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2506.10236"
+  },
+  "authors": [
+   {
+    "authorId": "2072584079",
+    "name": "Yeonwoo Jang"
+   },
+   {
+    "authorId": "29662547",
+    "name": "Shariqah Hossain"
+   },
+   {
+    "authorId": "2106628426",
+    "name": "Ashwin Sreevatsa"
+   },
+   {
+    "authorId": "152152546",
+    "name": "Diogo Cruz"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2025.findings-emnlp.778": null,
+ "ARXIV:2602.06248": {
+  "paperId": "af102eff141f2fee6dc62245a35999d60ed5a1fd",
+  "externalIds": {
+   "ArXiv": "2602.06248",
+   "DBLP": "journals/corr/abs-2602-06248",
+   "DOI": "10.48550/arXiv.2602.06248",
+   "CorpusId": 285401424
+  },
+  "title": "REBEL: Hidden Knowledge Recovery via Evolutionary-Based Evaluation Loop",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-02-05",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2602.06248"
+  },
+  "authors": [
+   {
+    "authorId": "2409494378",
+    "name": "P. Rybak"
+   },
+   {
+    "authorId": "2339006464",
+    "name": "Pawel Batorski"
+   },
+   {
+    "authorId": "2284685141",
+    "name": "Paul Swoboda"
+   },
+   {
+    "authorId": "1790922",
+    "name": "P. Spurek"
+   }
+  ]
+ },
+ "ARXIV:2411.00204": {
+  "paperId": "507d3a2290f6827942dc8c39832a672964bdda7f",
+  "externalIds": {
+   "ArXiv": "2411.00204",
+   "DBLP": "journals/tmlr/RezaeiCF0BR25",
+   "CorpusId": 273798735
+  },
+  "title": "RESTOR: Knowledge Recovery in Machine Unlearning",
+  "venue": "Trans. Mach. Learn. Res.",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-10-31",
+  "journal": {
+   "name": "Trans. Mach. Learn. Res.",
+   "volume": "2025"
+  },
+  "authors": [
+   {
+    "authorId": "2204576892",
+    "name": "Keivan Rezaei"
+   },
+   {
+    "authorId": "2302810573",
+    "name": "K. Chandu"
+   },
+   {
+    "authorId": "34389431",
+    "name": "S. Feizi"
+   },
+   {
+    "authorId": "2266363632",
+    "name": "Yejin Choi"
+   },
+   {
+    "authorId": "2223951216",
+    "name": "Faeze Brahman"
+   },
+   {
+    "authorId": "3023068",
+    "name": "Abhilasha Ravichander"
+   }
+  ]
+ },
+ "DOI:10.52202/085713-0900": null,
+ "ARXIV:2511.04228": {
+  "paperId": "fb29969264009c3d6eea50d8c6c5f72fb006fa79",
+  "externalIds": {
+   "ArXiv": "2511.04228",
+   "DBLP": "journals/corr/abs-2511-04228",
+   "DOI": "10.48550/arXiv.2511.04228",
+   "CorpusId": 282812334
+  },
+  "title": "REMIND: Input Loss Landscapes Reveal Residual Memorization in Post-Unlearning LLMs",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-11-06",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2511.04228"
+  },
+  "authors": [
+   {
+    "authorId": "66034952",
+    "name": "Liran Cohen"
+   },
+   {
+    "authorId": "2390930569",
+    "name": "Yaniv Nemcovesky"
+   },
+   {
+    "authorId": "2257258307",
+    "name": "Avi Mendelson"
+   }
+  ]
+ },
+ "ARXIV:2409.05668": {
+  "paperId": "f25f48c19a473ad36c0944a220e1edbd9ee45913",
+  "externalIds": {
+   "ArXiv": "2409.05668",
+   "DBLP": "journals/corr/abs-2409-05668",
+   "DOI": "10.48550/arXiv.2409.05668",
+   "CorpusId": 272524187
+  },
+  "title": "Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Diffusion Models",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-09-09",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2409.05668"
+  },
+  "authors": [
+   {
+    "authorId": "2320308325",
+    "name": "Aakash Sen Sharma"
+   },
+   {
+    "authorId": "2311272940",
+    "name": "Niladri Sarkar"
+   },
+   {
+    "authorId": "2141033650",
+    "name": "Vikram S Chundawat"
+   },
+   {
+    "authorId": "40900825",
+    "name": "A. Mali"
+   },
+   {
+    "authorId": "2316561345",
+    "name": "Murari Mandal"
+   }
+  ]
+ },
+ "DOI:10.1016/j.patcog.2025.112916": {
+  "paperId": "6602500e8589deebc1155fa15212b1087bb586af",
+  "externalIds": {
+   "DBLP": "journals/pr/HanYWLD26",
+   "DOI": "10.1016/j.patcog.2025.112916",
+   "CorpusId": 285287450
+  },
+  "title": "Probing unlearned diffusion models: A transferable adversarial attack perspective",
+  "venue": "Pattern Recognition",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-12-01",
+  "journal": {
+   "name": "Pattern Recognit.",
+   "pages": "112916",
+   "volume": "174"
+  },
+  "authors": [
+   {
+    "authorId": "2277447235",
+    "name": "Xiaoxuan Han"
+   },
+   {
+    "authorId": "2143935738",
+    "name": "Songlin Yang"
+   },
+   {
+    "authorId": "2392427711",
+    "name": "Wei Wang"
+   },
+   {
+    "authorId": "2286344285",
+    "name": "Yang Li"
+   },
+   {
+    "authorId": "2277272453",
+    "name": "Jing Dong"
+   }
+  ]
+ },
+ "ARXIV:2603.17828": {
+  "paperId": "c073c919e5ab52d3349a22c4855dc8ba7ee2e726",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2603-17828",
+   "ArXiv": "2603.17828",
+   "DOI": "10.48550/arXiv.2603.17828",
+   "CorpusId": 286643379
+  },
+  "title": "TINA: Text-Free Inversion Attack for Unlearned Text-to-Image Diffusion Models",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-03-18",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2603.17828"
+  },
+  "authors": [
+   {
+    "authorId": "2319825956",
+    "name": "Qian-Long Xiang"
+   },
+   {
+    "authorId": "2319850720",
+    "name": "Miao Zhang"
+   },
+   {
+    "authorId": "2249695294",
+    "name": "Hao-Yu Zhang"
+   },
+   {
+    "authorId": "2384696769",
+    "name": "Kun Wang"
+   },
+   {
+    "authorId": "2340193263",
+    "name": "Jun-Hui Hou"
+   },
+   {
+    "authorId": "2284688853",
+    "name": "Li-Qiang Nie"
+   }
+  ]
+ },
+ "ARXIV:2602.00350": {
+  "paperId": "e2f13eded7e9a12b2befdff7f8f1bcfb0896cd34",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2602-00350",
+   "ArXiv": "2602.00350",
+   "DOI": "10.48550/arXiv.2602.00350",
+   "CorpusId": 285269919
+  },
+  "title": "ReLAPSe: Reinforcement-Learning-trained Adversarial Prompt Search for Erased concepts in unlearned diffusion models",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-01-30",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2602.00350"
+  },
+  "authors": [
+   {
+    "authorId": "2381368458",
+    "name": "Ignacy Kolton"
+   },
+   {
+    "authorId": "2381369616",
+    "name": "Kacper Marzol"
+   },
+   {
+    "authorId": "2339006464",
+    "name": "Pawel Batorski"
+   },
+   {
+    "authorId": "2282473032",
+    "name": "M. Mazur"
+   },
+   {
+    "authorId": "2284685141",
+    "name": "Paul Swoboda"
+   },
+   {
+    "authorId": "1790922",
+    "name": "P. Spurek"
+   }
+  ]
+ },
+ "ARXIV:2610.05401": {
+  "paperId": "de41cc480a5b189011074bdb971e77cff04af5e3",
+  "externalIds": {
+   "ArXiv": "2610.05401",
+   "CorpusId": 292656129
+  },
+  "title": "No Concept Escapes the Audit: Auditing-Aware Unlearning for Verifiable Concept Erasure in Diffusion Models",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-10-04",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2384366000",
+    "name": "Kai-Yuan Deng"
+   },
+   {
+    "authorId": "2507882291",
+    "name": "Yu-Chen Li"
+   },
+   {
+    "authorId": "2309663078",
+    "name": "Gen Li"
+   },
+   {
+    "authorId": "2290756492",
+    "name": "Yang Xiao"
+   },
+   {
+    "authorId": "2319129513",
+    "name": "Geng Yuan"
+   },
+   {
+    "authorId": "2345878035",
+    "name": "Xiao-Yong Yuan"
+   },
+   {
+    "authorId": "2064059011",
+    "name": "Bo Hui"
+   },
+   {
+    "authorId": "2342430924",
+    "name": "Xiao-Long Ma"
+   }
+  ]
+ },
+ "ARXIV:2610.05601": {
+  "paperId": "ac90a158a587df016728ccadb980f0b6c4ca4376",
+  "externalIds": {
+   "ArXiv": "2610.05601",
+   "CorpusId": 292654733
+  },
+  "title": "Your Unlearning Gives You Away: Identifying Erased Concepts in Diffusion Models",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-10-04",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2384366000",
+    "name": "Kai-Yuan Deng"
+   },
+   {
+    "authorId": "2507882291",
+    "name": "Yu-Chen Li"
+   },
+   {
+    "authorId": "2290756492",
+    "name": "Yang Xiao"
+   },
+   {
+    "authorId": "2064059011",
+    "name": "Bo Hui"
+   },
+   {
+    "authorId": "2319129513",
+    "name": "Geng Yuan"
+   },
+   {
+    "authorId": "2342430924",
+    "name": "Xiao-Long Ma"
+   }
+  ]
+ },
+ "ARXIV:2504.06658": {
+  "paperId": "5ddd5b1cee6fd3a8d411262bb1bbf699d7da43df",
+  "externalIds": {
+   "ArXiv": "2504.06658",
+   "DBLP": "journals/corr/abs-2504-06658",
+   "DOI": "10.48550/arXiv.2504.06658",
+   "CorpusId": 277634570
+  },
+  "title": "A Neuro-inspired Interpretation of Unlearning in Large Language Models through Sample-level Unlearning Difficulty",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-04-09",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2504.06658"
+  },
+  "authors": [
+   {
+    "authorId": "2314871557",
+    "name": "Xiaohua Feng"
+   },
+   {
+    "authorId": "1527113700",
+    "name": "Yuyuan Li"
+   },
+   {
+    "authorId": "2330010524",
+    "name": "Chengye Wang"
+   },
+   {
+    "authorId": "49723071",
+    "name": "Junlin Liu"
+   },
+   {
+    "authorId": "2310870343",
+    "name": "Li Zhang"
+   },
+   {
+    "authorId": "2251485995",
+    "name": "Chao-Jun Chen"
+   }
+  ]
+ },
+ "ARXIV:2509.22263": {
+  "paperId": "83545b7fe1ac8d0828b52eb532f6781c64a0d814",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2509-22263",
+   "ArXiv": "2509.22263",
+   "DOI": "10.48550/arXiv.2509.22263",
+   "CorpusId": 281659413
+  },
+  "title": "Erase or Hide? Suppressing Spurious Unlearning Neurons for Robust Unlearning",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-09-26",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2509.22263"
+  },
+  "authors": [
+   {
+    "authorId": "2153401901",
+    "name": "Nakyeong Yang"
+   },
+   {
+    "authorId": "2212067752",
+    "name": "Dong-Kyum Kim"
+   },
+   {
+    "authorId": "2288207973",
+    "name": "Jea Kwon"
+   },
+   {
+    "authorId": "2152163351",
+    "name": "Minsu Kim"
+   },
+   {
+    "authorId": "2249538747",
+    "name": "Kyomin Jung"
+   },
+   {
+    "authorId": "2303654512",
+    "name": "Meeyoung Cha"
+   }
+  ]
+ },
+ "ARXIV:2605.15138": {
+  "paperId": "f82a99bf9bbdf5680223ff7bcf55f50ad6ada2df",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2605-15138",
+   "ArXiv": "2605.15138",
+   "DOI": "10.48550/arXiv.2605.15138",
+   "CorpusId": 288253375
+  },
+  "title": "Forgetting That Sticks: Quantization-Permanent Unlearning via Circuit Attribution",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-05-14",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2605.15138"
+  },
+  "authors": [
+   {
+    "authorId": "2391618498",
+    "name": "Saisab Sadhu"
+   },
+   {
+    "authorId": "2138282585",
+    "name": "Pratinav Seth"
+   },
+   {
+    "authorId": "2331408424",
+    "name": "Vinay Kumar Sankarapu"
+   }
+  ]
+ },
+ "ARXIV:2610.03502": {
+  "paperId": "2dac768cfdcdc83542ad825209965a78b773626a",
+  "externalIds": {
+   "ArXiv": "2610.03502",
+   "CorpusId": 292589804
+  },
+  "title": "Certified Mechanistic Edits: Behavioral Guarantees for Skill Removal and Preservation",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-10-02",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2297499547",
+    "name": "Md Sazid Uddin"
+   },
+   {
+    "authorId": "40461566",
+    "name": "Mark Mazumder"
+   },
+   {
+    "authorId": "2348260787",
+    "name": "M. F. Mridha"
+   }
+  ]
+ },
+ "ARXIV:2410.08069": {
+  "paperId": "a9be8ff362b7e24aec3f45147270b8a6d7ce4e9a",
+  "externalIds": {
+   "DBLP": "conf/iclr/ChoiDB25",
+   "ArXiv": "2410.08069",
+   "DOI": "10.48550/arXiv.2410.08069",
+   "CorpusId": 273233304
+  },
+  "title": "Unlearning-based Neural Interpretations",
+  "venue": "International Conference on Learning Representations",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-10-10",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2410.08069"
+  },
+  "authors": [
+   {
+    "authorId": "2087535968",
+    "name": "Ching-Lam Choi"
+   },
+   {
+    "authorId": "2325152350",
+    "name": "Alexandre Duplessis"
+   },
+   {
+    "authorId": "2257277646",
+    "name": "S. Belongie"
+   }
+  ]
+ },
+ "ARXIV:2506.18312": {
+  "paperId": "dc895b78c4a0b69f44bc5e673f81500c888d8b13",
+  "externalIds": {
+   "ArXiv": "2506.18312",
+   "DBLP": "journals/corr/abs-2506-18312",
+   "DOI": "10.48550/arXiv.2506.18312",
+   "CorpusId": 279999966
+  },
+  "title": "Large-Scale Training Data Attribution for Music Generative Models via Unlearning",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-06-23",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2506.18312"
+  },
+  "authors": [
+   {
+    "authorId": "2248956014",
+    "name": "Woo-Sung Choi"
+   },
+   {
+    "authorId": "151486141",
+    "name": "Junghyun Koo"
+   },
+   {
+    "authorId": "93894852",
+    "name": "Kin-Wai Cheuk"
+   },
+   {
+    "authorId": "2346981544",
+    "name": "Joan Serr\u00e0"
+   },
+   {
+    "authorId": "2284489123",
+    "name": "Marco A. Mart\u00ednez Ram\u00edrez"
+   },
+   {
+    "authorId": "3314562",
+    "name": "Yukara Ikemiya"
+   },
+   {
+    "authorId": "1894623",
+    "name": "N. Murata"
+   },
+   {
+    "authorId": "51245193",
+    "name": "Yuhta Takida"
+   },
+   {
+    "authorId": "2239201934",
+    "name": "Wei-Hsiang Liao"
+   },
+   {
+    "authorId": "2253398841",
+    "name": "Yuki Mitsufuji"
+   }
+  ]
+ },
+ "ARXIV:2601.22651": {
+  "paperId": "ab2b5c7cdb03c4d858e291d8381ffc3344639832",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2601-22651",
+   "ArXiv": "2601.22651",
+   "DOI": "10.48550/arXiv.2601.22651",
+   "CorpusId": 285241543
+  },
+  "title": "GUDA: Counterfactual Group-wise Training Data Attribution for Diffusion Models via Unlearning",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-01-30",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2601.22651"
+  },
+  "authors": [
+   {
+    "authorId": "1894623",
+    "name": "N. Murata"
+   },
+   {
+    "authorId": "51245193",
+    "name": "Yuhta Takida"
+   },
+   {
+    "authorId": "153892533",
+    "name": "Chieh-Hsin Lai"
+   },
+   {
+    "authorId": "22633281",
+    "name": "Toshimitsu Uesaka"
+   },
+   {
+    "authorId": "2326978655",
+    "name": "Bac Nguyen"
+   },
+   {
+    "authorId": "2490652",
+    "name": "Stefano Ermon"
+   },
+   {
+    "authorId": "2253398841",
+    "name": "Yuki Mitsufuji"
+   }
+  ]
+ },
+ "DOI:10.1109/iccv.2015.425": {
+  "paperId": "6424b69f3ff4d35249c0bb7ef912fbc2c86f4ff4",
+  "externalIds": {
+   "MAG": "1834627138",
+   "ArXiv": "1411.7766",
+   "DBLP": "conf/iccv/LiuLWT15",
+   "DOI": "10.1109/ICCV.2015.425",
+   "CorpusId": 459456
+  },
+  "title": "Deep Learning Face Attributes in the Wild",
+  "venue": "IEEE International Conference on Computer Vision",
+  "year": 2014,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2014-11-27",
+  "journal": {
+   "name": "2015 IEEE International Conference on Computer Vision (ICCV)",
+   "pages": "3730-3738"
+  },
+  "authors": [
+   {
+    "authorId": "2117940996",
+    "name": "Zi-Wei Liu"
+   },
+   {
+    "authorId": "47571885",
+    "name": "Ping Luo"
+   },
+   {
+    "authorId": "31843833",
+    "name": "Xiaogang Wang"
+   },
+   {
+    "authorId": "50295995",
+    "name": "Xia-Oou Tang"
+   }
+  ]
+ },
+ "ARXIV:2607.05726": {
+  "paperId": "9d657274d7aa3c8a9d94b245136077a7cbfca726",
+  "externalIds": {
+   "ArXiv": "2607.05726",
+   "DBLP": "journals/corr/abs-2607-05726",
+   "DOI": "10.48550/arXiv.2607.05726",
+   "CorpusId": 289941049
+  },
+  "title": "Association Restoration Test: Revealing Restorable Shortcuts after Unlearning",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-07-07",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2607.05726"
+  },
+  "authors": [
+   {
+    "authorId": "2055011128",
+    "name": "Amy Lu"
+   },
+   {
+    "authorId": "2052296119",
+    "name": "Chang Ji"
+   }
+  ]
+ },
+ "ARXIV:2504.14798": {
+  "paperId": "d4697581aeea20129bb36b625c4c8671e2037fcf",
+  "externalIds": {
+   "ArXiv": "2504.14798",
+   "CorpusId": 277955641
+  },
+  "title": "RUB: Evaluating Residual Knowledge in Unlearned Models",
+  "venue": "",
+  "year": 2025,
+  "publicationTypes": null,
+  "publicationDate": "2025-04-21",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2235060849",
+    "name": "Hao Xuan"
+   },
+   {
+    "authorId": "2348481539",
+    "name": "Xingyu Li"
+   }
+  ]
+ },
+ "DOI:10.52202/079017-3117": null,
+ "ARXIV:2505.15214": {
+  "paperId": "56cf3a89eac98e941ee55ded5c566d8c2e96de1f",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2505-15214",
+   "ArXiv": "2505.15214",
+   "DOI": "10.48550/arXiv.2505.15214",
+   "CorpusId": 278782342
+  },
+  "title": "R-TOFU: Unlearning in Large Reasoning Models",
+  "venue": "Conference on Empirical Methods in Natural Language Processing",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2025-05-21",
+  "journal": {
+   "pages": "5239-5258"
+  },
+  "authors": [
+   {
+    "authorId": "2333409137",
+    "name": "Sangyeon Yoon"
+   },
+   {
+    "authorId": "2294565775",
+    "name": "Wonje Jeung"
+   },
+   {
+    "authorId": "2303466208",
+    "name": "Albert No"
+   }
+  ]
+ },
+ "ARXIV:2402.16835": {
+  "paperId": "0044140fdd4547a380b0b82052ae0b6ffd95216c",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2402-16835",
+   "ArXiv": "2402.16835",
+   "DOI": "10.48550/arXiv.2402.16835",
+   "CorpusId": 268032022
+  },
+  "title": "Eight Methods to Evaluate Robust Unlearning in LLMs",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle",
+   "Review"
+  ],
+  "publicationDate": "2024-02-26",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2402.16835"
+  },
+  "authors": [
+   {
+    "authorId": "2287830769",
+    "name": "Aengus Lynch"
+   },
+   {
+    "authorId": "2287831019",
+    "name": "Phillip Guo"
+   },
+   {
+    "authorId": "2287842553",
+    "name": "Aidan Ewart"
+   },
+   {
+    "authorId": "2284064052",
+    "name": "Stephen Casper"
+   },
+   {
+    "authorId": "1397904824",
+    "name": "Dylan Hadfield-Menell"
+   }
+  ]
+ },
+ "DOI:10.1109/cvpr52729.2023.02157": {
+  "paperId": "0231f2aed9a96cb516242fb57f2cb63f5651c4d8",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2211-05105",
+   "ArXiv": "2211.05105",
+   "DOI": "10.1109/CVPR52729.2023.02157",
+   "CorpusId": 253420366
+  },
+  "title": "Safe Latent Diffusion: Mitigating Inappropriate Degeneration in Diffusion Models",
+  "venue": "Computer Vision and Pattern Recognition",
+  "year": 2022,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2022-11-09",
+  "journal": {
+   "name": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "pages": "22522-22531"
+  },
+  "authors": [
+   {
+    "authorId": "40896023",
+    "name": "P. Schramowski"
+   },
+   {
+    "authorId": "2166299958",
+    "name": "Manuel Brack"
+   },
+   {
+    "authorId": null,
+    "name": "Bj\u00f6rn Deiseroth"
+   },
+   {
+    "authorId": "2066493115",
+    "name": "K. Kersting"
+   }
+  ]
+ },
+ "DOI:10.52202/079017-3055": {
+  "paperId": "1968fb11be2e1ace9a440df4c551d1bc4a61dd2e",
+  "externalIds": {
+   "ArXiv": "2402.11846",
+   "DBLP": "conf/nips/ZhangFZYJLZLK0024",
+   "DOI": "10.52202/079017-3055",
+   "CorpusId": 270522031
+  },
+  "title": "UnlearnCanvas: Stylized Image Dataset for Enhanced Machine Unlearning Evaluation in Diffusion Models",
+  "venue": "Neural Information Processing Systems",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-02-19",
+  "journal": {
+   "name": "Advances in Neural Information Processing Systems 37"
+  },
+  "authors": [
+   {
+    "authorId": "2155369380",
+    "name": "Yihua Zhang"
+   },
+   {
+    "authorId": "2260827388",
+    "name": "Chongyu Fan"
+   },
+   {
+    "authorId": "2108441128",
+    "name": "Yimeng Zhang"
+   },
+   {
+    "authorId": "100630765",
+    "name": "Yuguang Yao"
+   },
+   {
+    "authorId": "2051552791",
+    "name": "Jinghan Jia"
+   },
+   {
+    "authorId": "2168533640",
+    "name": "Jiancheng Liu"
+   },
+   {
+    "authorId": "4376770",
+    "name": "Gaoyuan Zhang"
+   },
+   {
+    "authorId": "2253857078",
+    "name": "Gaowen Liu"
+   },
+   {
+    "authorId": "2828296",
+    "name": "R. Kompella"
+   },
+   {
+    "authorId": "2161013139",
+    "name": "Xiaoming Liu"
+   },
+   {
+    "authorId": "2297212494",
+    "name": "Sijia Liu"
+   }
+  ]
+ },
+ "ARXIV:2512.17320": {
+  "paperId": "bf2236f2ec1aa8c4eab15307ae35e6c46559a914",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2512-17320",
+   "ArXiv": "2512.17320",
+   "DOI": "10.48550/arXiv.2512.17320",
+   "CorpusId": 284058198
+  },
+  "title": "EMMA: Concept Erasure Benchmark with Comprehensive Semantic Metrics and Diverse Categories",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-12-19",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2512.17320"
+  },
+  "authors": [
+   {
+    "authorId": "2221145675",
+    "name": "Lu Wei"
+   },
+   {
+    "authorId": "2268760114",
+    "name": "Yuta Nakashima"
+   },
+   {
+    "authorId": "26385137",
+    "name": "Noa Garcia"
+   }
+  ]
+ },
+ "ARXIV:2512.22877": {
+  "paperId": "9114a922bd237ee75447a0754a1e47498d09e4ea",
+  "externalIds": {
+   "ArXiv": "2512.22877",
+   "DBLP": "journals/corr/abs-2512-22877",
+   "DOI": "10.1109/WACV61042.2026.00059",
+   "CorpusId": 284313705
+  },
+  "title": "M-ErasureBench: A Comprehensive Multimodal Evaluation Benchmark for Concept Erasure in Diffusion Models",
+  "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2025-12-28",
+  "journal": {
+   "name": "2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+   "pages": "527-536"
+  },
+  "authors": [
+   {
+    "authorId": "2320403779",
+    "name": "Ju-Hsuan Weng"
+   },
+   {
+    "authorId": "2293361071",
+    "name": "Jia-Wei Liao"
+   },
+   {
+    "authorId": "2293319754",
+    "name": "Cheng-Fu Chou"
+   },
+   {
+    "authorId": "2293349749",
+    "name": "Jun-Cheng Chen"
+   }
+  ]
+ },
+ "ARXIV:2607.24101": {
+  "paperId": "27718823284f90ab34242686286ad0f5e2ec2b8b",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2607-24101",
+   "ArXiv": "2607.24101",
+   "DOI": "10.48550/arXiv.2607.24101",
+   "CorpusId": 290625205
+  },
+  "title": "LU-500: A Logo Benchmark for Concept Unlearning",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-07-27",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2607.24101"
+  },
+  "authors": [
+   {
+    "authorId": "2366221503",
+    "name": "Ke-Yu Li"
+   },
+   {
+    "authorId": "2175310417",
+    "name": "Jin Gao"
+   },
+   {
+    "authorId": "2175969702",
+    "name": "Jia-Ling Zhang"
+   },
+   {
+    "authorId": "2278379365",
+    "name": "Dequan Wang"
+   }
+  ]
+ },
+ "DOI:10.1016/j.engappai.2025.112087": {
+  "paperId": "16bd112239794ef6841c824b388399a62e637b61",
+  "externalIds": {
+   "ArXiv": "2504.12574",
+   "DBLP": "journals/eaai/YuIWXX25",
+   "DOI": "10.1016/j.engappai.2025.112087",
+   "CorpusId": 277856816
+  },
+  "title": "ForgetMe: Benchmarking the selective forgetting capabilities of generative models",
+  "venue": "Engineering applications of artificial intelligence",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-04-17",
+  "journal": {
+   "name": "Eng. Appl. Artif. Intell.",
+   "pages": "112087",
+   "volume": "161"
+  },
+  "authors": [
+   {
+    "authorId": "2323726209",
+    "name": "Zhen-Yu Yu"
+   },
+   {
+    "authorId": "2300642998",
+    "name": "Mohd. Yamani Idna Idris"
+   },
+   {
+    "authorId": "2323672482",
+    "name": "Pei Wang"
+   },
+   {
+    "authorId": "2244764367",
+    "name": "Yuelong Xia"
+   },
+   {
+    "authorId": "2381271643",
+    "name": "Yong Xiang"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2025.naacl-long.207": null,
+ "DOI:10.18653/v1/2025.findings-acl.1058": {
+  "paperId": "b0f7681357f00725c068f2b15d92cf1bd5fbf535",
+  "externalIds": {
+   "ArXiv": "2410.18057",
+   "DBLP": "journals/corr/abs-2410-18057",
+   "DOI": "10.18653/v1/2025.findings-acl.1058",
+   "CorpusId": 273532584
+  },
+  "title": "CLEAR: Character Unlearning in Textual and Visual Modalities",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2024-10-23",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2410.18057"
+  },
+  "authors": [
+   {
+    "authorId": "2308480291",
+    "name": "Alexey Dontsov"
+   },
+   {
+    "authorId": "2249532603",
+    "name": "D. Korzh"
+   },
+   {
+    "authorId": "2301152807",
+    "name": "Alexey Zhavoronkin"
+   },
+   {
+    "authorId": "2327215860",
+    "name": "Boris Mikheev"
+   },
+   {
+    "authorId": "2327216754",
+    "name": "Denis Bobkov"
+   },
+   {
+    "authorId": "82901572",
+    "name": "Aibek Alanov"
+   },
+   {
+    "authorId": "2279751953",
+    "name": "Oleg Y. Rogov"
+   },
+   {
+    "authorId": "2257279038",
+    "name": "I. Oseledets"
+   },
+   {
+    "authorId": "2273087216",
+    "name": "Elena Tutubalina"
+   }
+  ]
+ },
+ "ARXIV:2505.01456": {
+  "paperId": "58526734ba877bed5e5ada633d8e3c9cf49aca8c",
+  "externalIds": {
+   "ArXiv": "2505.01456",
+   "DBLP": "journals/corr/abs-2505-01456",
+   "DOI": "10.48550/arXiv.2505.01456",
+   "CorpusId": 275302239
+  },
+  "title": "Unlearning Sensitive Information in Multimodal LLMs: Benchmark and Attack-Defense Evaluation",
+  "venue": "Trans. Mach. Learn. Res.",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-05-01",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2505.01456"
+  },
+  "authors": [
+   {
+    "authorId": "2061083016",
+    "name": "Vaidehi Patil"
+   },
+   {
+    "authorId": "31238770",
+    "name": "Yi-Lin Sung"
+   },
+   {
+    "authorId": "2266467463",
+    "name": "Peter Hase"
+   },
+   {
+    "authorId": "2290878135",
+    "name": "Jie Peng"
+   },
+   {
+    "authorId": "2327031146",
+    "name": "Tian-Long Chen"
+   },
+   {
+    "authorId": "2253396640",
+    "name": "Mohit Bansal"
+   }
+  ]
+ },
+ "DOI:10.18653/v1/2025.findings-acl.375": null,
+ "ARXIV:2608.11149": {
+  "paperId": "ba958357353a2f39c2d813929e6f5784789fe342",
+  "externalIds": {
+   "ArXiv": "2608.11149",
+   "CorpusId": 291024416
+  },
+  "title": "PRMU: A Corpus-Free Benchmark for Person-Centric Knowledge Unlearning in Multimodal Large Language Models",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-08-11",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2245591079",
+    "name": "Hua-Feng Chen"
+   },
+   {
+    "authorId": "2349377485",
+    "name": "Yueming Lyu"
+   },
+   {
+    "authorId": "2381349880",
+    "name": "Ziyuan Chen"
+   },
+   {
+    "authorId": "2456909091",
+    "name": "Wen-Da Tan"
+   },
+   {
+    "authorId": "2395770090",
+    "name": "Chen-Yang Si"
+   },
+   {
+    "authorId": "2370445253",
+    "name": "Liu Guo"
+   },
+   {
+    "authorId": "2349381601",
+    "name": "Caifeng Shan"
+   }
+  ]
+ },
+ "DOI:10.1109/isncc66965.2025.11250473": {
+  "paperId": "eb8c97f19abe3b7d5b775d3d22c757b4911c87f8",
+  "externalIds": {
+   "DBLP": "conf/isncc/KimLLMKJSK25",
+   "DOI": "10.1109/ISNCC66965.2025.11250473",
+   "CorpusId": 283145503
+  },
+  "title": "Selective LLM Unlearning via SAE-Based Token Importance Score",
+  "venue": "International Symposium on Networks, Computers and Communications",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-10-27",
+  "journal": {
+   "name": "2025 International Symposium on Networks, Computers and Communications (ISNCC)",
+   "pages": "1-6"
+  },
+  "authors": [
+   {
+    "authorId": "2320715602",
+    "name": "So Yeon Kim"
+   },
+   {
+    "authorId": "2393758679",
+    "name": "Junghun Lim"
+   },
+   {
+    "authorId": "2206754779",
+    "name": "Dong-Woo Lee"
+   },
+   {
+    "authorId": "2393437098",
+    "name": "S. Min"
+   },
+   {
+    "authorId": "2393916147",
+    "name": "I. Kim"
+   },
+   {
+    "authorId": "2393433346",
+    "name": "M. Jo"
+   },
+   {
+    "authorId": "2489497379",
+    "name": "Ji-Young Shin"
+   },
+   {
+    "authorId": "2329037139",
+    "name": "Wongyum Kim"
+   }
+  ]
+ },
+ "DOI:10.1109/access.2026.3688958": {
+  "paperId": "a634b12ed6c7b54bd6b86c71894698891f3b4019",
+  "externalIds": {
+   "DBLP": "journals/access/ArslanA26",
+   "DOI": "10.1109/ACCESS.2026.3688958",
+   "CorpusId": 288079611
+  },
+  "title": "ULTRA: A Standardized Certification Metric for Machine Unlearning",
+  "venue": "IEEE Access",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": null,
+  "journal": {
+   "name": "IEEE Access",
+   "pages": "66955-66970",
+   "volume": "14"
+  },
+  "authors": [
+   {
+    "authorId": "2209728511",
+    "name": "Seyfullah Arslan"
+   },
+   {
+    "authorId": "32574139",
+    "name": "F\u0131rat Aydemir"
+   }
+  ]
+ },
+ "DOI:10.1145/3461702.3462533": {
+  "paperId": "1e47d5f0fb35a9e19df0a1e4d697e71eaa00f224",
+  "externalIds": {
+   "MAG": "3094629855",
+   "DBLP": "conf/aies/ShokriSZ21",
+   "DOI": "10.1145/3461702.3462533",
+   "CorpusId": 220514835
+  },
+  "title": "On the Privacy Risks of Model Explanations",
+  "venue": "AAAI/ACM Conference on AI, Ethics, and Society",
+  "year": 2019,
+  "publicationTypes": [
+   "Book",
+   "JournalArticle"
+  ],
+  "publicationDate": "2019-06-29",
+  "journal": {
+   "name": "Proceedings of the 2021 AAAI/ACM Conference on AI, Ethics, and Society"
+  },
+  "authors": [
+   {
+    "authorId": "2520493",
+    "name": "R. Shokri"
+   },
+   {
+    "authorId": "35149351",
+    "name": "Martin Strobel"
+   },
+   {
+    "authorId": "34803282",
+    "name": "Yair Zick"
+   }
+  ]
+ },
+ "ARXIV:2407.17663": {
+  "paperId": "4a95e054e90b6802f2f5eaf8626b2a484fe6a868",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2407-17663",
+   "ArXiv": "2407.17663",
+   "DOI": "10.48550/arXiv.2407.17663",
+   "CorpusId": 271432087
+  },
+  "title": "Explaining the Model, Protecting Your Data: Revealing and Mitigating the Data Privacy Risks of Post-Hoc Model Explanations via Membership Inference",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-07-24",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2407.17663"
+  },
+  "authors": [
+   {
+    "authorId": "2230177657",
+    "name": "Catherine Huang"
+   },
+   {
+    "authorId": "89583148",
+    "name": "Martin Pawelczyk"
+   },
+   {
+    "authorId": "1892673",
+    "name": "H. Lakkaraju"
+   }
+  ]
+ },
+ "DOI:10.1109/sp54263.2024.00248": {
+  "paperId": "0ef8f6ef0ba5fddda7d4e260068424417bdfa245",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2404-03233",
+   "ArXiv": "2404.03233",
+   "DOI": "10.1109/SP54263.2024.00248",
+   "CorpusId": 268889909
+  },
+  "title": "Learn What You Want to Unlearn: Unlearning Inversion Attacks against Machine Unlearning",
+  "venue": "IEEE Symposium on Security and Privacy",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-04-04",
+  "journal": {
+   "name": "2024 IEEE Symposium on Security and Privacy (SP)",
+   "pages": "3257-3275"
+  },
+  "authors": [
+   {
+    "authorId": "2243027394",
+    "name": "Hongsheng Hu"
+   },
+   {
+    "authorId": "2268714053",
+    "name": "Shuo Wang"
+   },
+   {
+    "authorId": "2269146746",
+    "name": "Tian Dong"
+   },
+   {
+    "authorId": "2273925304",
+    "name": "Minhui Xue"
+   }
+  ]
+ },
+ "ARXIV:2607.17890": {
+  "paperId": "71c5bb88e6c2b235e21117a842cef6c6c0b584e2",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2607-17890",
+   "ArXiv": "2607.17890",
+   "DOI": "10.48550/arXiv.2607.17890",
+   "CorpusId": 290377450
+  },
+  "title": "Stress Testing Concept Erasure with Large Language Model Agents",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-07-20",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2607.17890"
+  },
+  "authors": [
+   {
+    "authorId": "2316174546",
+    "name": "Yuyang Xue"
+   },
+   {
+    "authorId": "2258683216",
+    "name": "Feng Chen"
+   },
+   {
+    "authorId": "2364086051",
+    "name": "Zhi-Hua Liu"
+   },
+   {
+    "authorId": "2859062",
+    "name": "E. Moroshko"
+   },
+   {
+    "authorId": "2451112259",
+    "name": "Jing-Yu Sun"
+   },
+   {
+    "authorId": "2335302006",
+    "name": "Steven McDonagh"
+   },
+   {
+    "authorId": "1919157",
+    "name": "S. Tsaftaris"
+   }
+  ]
+ },
+ "ARXIV:2608.11408": {
+  "paperId": "38344533a72837f30f027d7a2e7431bccc0b7a55",
+  "externalIds": {
+   "ArXiv": "2608.11408",
+   "CorpusId": 291033949
+  },
+  "title": "Measure, Don't Optimize: Forecasting Recovery in LLM Unlearning",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-08-11",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2269766748",
+    "name": "Zirui Song"
+   },
+   {
+    "authorId": "2393880408",
+    "name": "Hua-Xing Liu"
+   },
+   {
+    "authorId": "2260296919",
+    "name": "Xiang Wang"
+   },
+   {
+    "authorId": "2294834537",
+    "name": "Shuai Li"
+   },
+   {
+    "authorId": "2328394390",
+    "name": "Xin-Ye Li"
+   },
+   {
+    "authorId": "2359208881",
+    "name": "Lang Gao"
+   },
+   {
+    "authorId": "2402936640",
+    "name": "Jinghui Zhang"
+   },
+   {
+    "authorId": "2393235440",
+    "name": "Zheng Lu"
+   },
+   {
+    "authorId": "2375741837",
+    "name": "Feng-Xian Ji"
+   },
+   {
+    "authorId": "2457022909",
+    "name": "X. Chang"
+   },
+   {
+    "authorId": "2323528016",
+    "name": "Xiu-Ying Chen"
+   }
+  ]
+ },
+ "ARXIV:2609.02285": {
+  "paperId": "1d98c0f86724bb5453ef3a837b480ccda9abf618",
+  "externalIds": {
+   "ArXiv": "2609.02285",
+   "CorpusId": 291611240
+  },
+  "title": "Entangled Representations Amplify Collateral Damage in Unlearning",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-09-02",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2474415518",
+    "name": "Ev\u017een Wybitul"
+   },
+   {
+    "authorId": "2107677984",
+    "name": "Tim G. J. Rudner"
+   },
+   {
+    "authorId": "2390826034",
+    "name": "C. D. de Witt"
+   }
+  ]
+ },
+ "ARXIV:2609.34442": {
+  "paperId": "ad9aabce2f4a9b4c49e2c41cc7d6155d7dff0121",
+  "externalIds": {
+   "ArXiv": "2609.34442",
+   "CorpusId": 292434008
+  },
+  "title": "Making LLMs Truly Forget: Deep Unlearning by Searching, Selecting, and Severing Knowledge Paths",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-09-28",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2506267707",
+    "name": "Jia-Lu Wang"
+   },
+   {
+    "authorId": "2305813566",
+    "name": "Pei-Zhi Niu"
+   },
+   {
+    "authorId": "26379330",
+    "name": "Hao-Teng Yin"
+   },
+   {
+    "authorId": "2187577989",
+    "name": "Hans Hao-Hsun Hsu"
+   },
+   {
+    "authorId": "2261366591",
+    "name": "Pan Li"
+   },
+   {
+    "authorId": "2261458415",
+    "name": "Rong-Zhe Wei"
+   }
+  ]
+ },
+ "ARXIV:2505.16174": {
+  "paperId": "e85ef44cde49846f002f6e2a49b34e3f8c0921f2",
+  "externalIds": {
+   "ArXiv": "2505.16174",
+   "DBLP": "journals/corr/abs-2505-16174",
+   "DOI": "10.48550/arXiv.2505.16174",
+   "CorpusId": 278788961
+  },
+  "title": "Erased or Dormant? Rethinking Concept Erasure Through Reversibility",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-05-22",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2505.16174"
+  },
+  "authors": [
+   {
+    "authorId": "2274069043",
+    "name": "Ping Liu"
+   },
+   {
+    "authorId": "2363271790",
+    "name": "Chi Zhang"
+   }
+  ]
+ },
+ "ARXIV:2604.03114": {
+  "paperId": "aba8b1fc8052330e456ce78ec89ed1a65825241e",
+  "externalIds": {
+   "ArXiv": "2604.03114",
+   "CorpusId": 287122069
+  },
+  "title": "Suppression Is Not Forgetting: Residual Recoverability in Visual Concept Unlearning for VLMs",
+  "venue": "",
+  "year": 2026,
+  "publicationTypes": null,
+  "publicationDate": "2026-04-03",
+  "journal": null,
+  "authors": [
+   {
+    "authorId": "2364701396",
+    "name": "Zhang-Yun Tan"
+   },
+   {
+    "authorId": "2155280541",
+    "name": "Ze-Liang Zhang"
+   },
+   {
+    "authorId": "2346899530",
+    "name": "Jia-Ni Liu"
+   },
+   {
+    "authorId": "2153545235",
+    "name": "Susan Liang"
+   },
+   {
+    "authorId": "2383420094",
+    "name": "Y. Y. Tang"
+   },
+   {
+    "authorId": "2109049552",
+    "name": "Li-Sha Chen"
+   },
+   {
+    "authorId": "2279729207",
+    "name": "Chen-Liang Xu"
+   }
+  ]
+ },
+ "ARXIV:2602.19215": {
+  "paperId": "642a7fc0f8dea083a4e0d77fdb026d7856f20d15",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2602-19215",
+   "ArXiv": "2602.19215",
+   "DOI": "10.48550/arXiv.2602.19215",
+   "CorpusId": 285973291
+  },
+  "title": "Understanding Empirical Unlearning with Combinatorial Interpretability",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-02-22",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2602.19215"
+  },
+  "authors": [
+   {
+    "authorId": "2356719077",
+    "name": "Shingo Kodama"
+   },
+   {
+    "authorId": "2267243275",
+    "name": "Niv Cohen"
+   },
+   {
+    "authorId": "2322505957",
+    "name": "Micah Adler"
+   },
+   {
+    "authorId": "2613669",
+    "name": "N. Shavit"
+   }
+  ]
+ }
+}

@@ -54,7 +54,7 @@ def arc_text(ax, text, r, a_center, fs, color, weight="bold", spacing=1.0, flip=
 
 # =============================== Fig. 1: sunburst ===============================
 dims = [("a", "Unlearning targets", ["Samples", "Classes", "Concepts", "Identities", "Factual\nknowledge"]),
-        ("b", "Explanation families", ["Attribution &\nsaliency", "Influence-\nbased", "Concept-\nbased", "Mechanistic"]),
+        ("b", "Explanation families", ["Attribution &\nsaliency", "Influence-\nbased", "Concept-\nbased", "Representation\n& mechanistic"]),
         ("c", "Intervention loci", ["Data", "Objective", "Gradient", "Parameter", "Expert", "Representation", "Output"]),
         ("d", "Lifecycle roles", ["Localize", "Guide", "Monitor", "Diagnose", "Verify", "Stress-test"]),
         ("e", "Evidence of\nforgetting", ["Behavioural", "Explanation-\nderived", "Representation-\nlevel", "Privacy",
@@ -113,6 +113,8 @@ ax.set_xlim(-2.8, 2.8); ax.set_ylim(-2.1, 2.15)
 Ri, Rm, Ro, Rg = 0.62, 1.05, 1.52, 1.68
 ax.add_patch(Wedge((0, 0), Rg + 0.2, 0, 360, width=0.2, fc=tint(NAVY, 0.12), ec="white", lw=1))
 arc_text(ax, "HUMAN-CENTRED AUDITING AND GOVERNANCE", Rg + 0.1, 90, 6.2, "white")
+ax.add_patch(Circle((-(Rg + 0.1), 0), 0.105, fc="white", ec=NAVY, lw=1.0, zorder=6))
+ax.text(-(Rg + 0.1), 0, "G", ha="center", va="center", fontsize=7, fontweight="bold", color=NAVY, zorder=7)
 arc_text(ax, "MACHINE LEARNING · SECURITY · LAW · POLICY", Rg + 0.1, 270, 5.8, "white", flip=True)
 g = 1.4
 la0, la1 = 96, 264
@@ -139,7 +141,7 @@ for i, txt in enumerate(right):
     ex, ey = (Rg + 0.32) * math.cos(rad), (Rg + 0.32) * math.sin(rad)
     ax.text(ex, ey, txt, ha="left", va="center", fontsize=6.8, color="#1E1E1E", linespacing=1.05)
     if i == 0:
-        ax.text(ex, ey - 0.3, " · ".join(sub_right), ha="left", va="center", fontsize=5.6, color=OR, style="italic")
+        ax.text(ex + 0.12, ey - 0.3, " · ".join(sub_right), ha="left", va="center", fontsize=5.6, color=OR, style="italic")
 ax.add_patch(Wedge((0, 0), Rm - 0.03, 92, 268, width=Rm - Ri - 0.03, fc=tint(BL, -0.0), ec="white", lw=1.2))
 ax.add_patch(Wedge((0, 0), Rm - 0.03, -88, 88, width=Rm - Ri - 0.03, fc=OR, ec="white", lw=1.2))
 arc_text(ax, "EVIDENCE", (Ri + Rm) / 2, 180, 6.6, "white", flip=False)

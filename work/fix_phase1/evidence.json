@@ -1,0 +1,202 @@
+{
+ "shokri2016membership": {
+  "doi": "10.1109/SP.2017.41",
+  "title": "Membership Inference Attacks Against Machine Learning Models",
+  "authors": [
+   "Reza Shokri",
+   "Marco Stronati",
+   "Congzheng Song",
+   "Vitaly Shmatikov"
+  ],
+  "container": "2017 IEEE Symposium on Security and Privacy (SP)",
+  "type": "proceedings-article",
+  "year": 2017,
+  "volume": null,
+  "issue": null,
+  "page": "3-18",
+  "publisher": "IEEE",
+  "event": "2017 IEEE Symposium on Security and Privacy (SP)"
+ },
+ "li2025sauce": {
+  "doi": "10.1109/ICCV51701.2025.00290",
+  "title": "SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders",
+  "authors": [
+   "Jiahui Geng",
+   "Qing Li"
+  ],
+  "container": "2025 IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "type": "proceedings-article",
+  "year": 2025,
+  "volume": null,
+  "issue": null,
+  "page": "3023-3033",
+  "publisher": "IEEE",
+  "event": "2025 IEEE/CVF International Conference on Computer Vision (ICCV)"
+ },
+ "jang2026suppression": {
+  "doi": "10.1145/3774904.3792896",
+  "error": "HTTP Error 404: Not Found"
+ },
+ "weng2025m": {
+  "doi": "10.1109/WACV61042.2026.00059",
+  "title": "M-ErasureBench: A Comprehensive Multimodal Evaluation Benchmark for Concept Erasure in Diffusion Models",
+  "authors": [
+   "Ju-Hsuan Weng",
+   "Jia-Wei Liao",
+   "Cheng-Fu Chou",
+   "Jun-Cheng Chen"
+  ],
+  "container": "2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+  "type": "proceedings-article",
+  "year": 2026,
+  "volume": null,
+  "issue": null,
+  "page": "527-536",
+  "publisher": "IEEE",
+  "event": "2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+ },
+ "ahsan2026forget": {
+  "doi": "10.1145/3773966.3779386",
+  "title": "Forget and Explain: Transparent Verification of GNN Unlearning",
+  "authors": [
+   "Imran Ahsan",
+   "Hyunwook Yu",
+   "Jinsung Kim",
+   "Mucheol Kim"
+  ],
+  "container": "Proceedings of the Nineteenth ACM International Conference on Web Search and Data Mining",
+  "type": "proceedings-article",
+  "year": 2026,
+  "volume": null,
+  "issue": null,
+  "page": "1063-1067",
+  "publisher": "ACM",
+  "event": "WSDM '26:The Nineteenth ACM International Conference on Web Search and Data Mining"
+ },
+ "to2025harry": {
+  "doi": "10.18653/v1/2025.findings-emnlp.778",
+  "title": "Harry Potter is Still Here! Probing Knowledge Leakage in Targeted Unlearned Large Language Models",
+  "authors": [
+   "Bang Trinh Tran To",
+   "Thai Le"
+  ],
+  "container": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  "type": "proceedings-article",
+  "year": 2025,
+  "volume": null,
+  "issue": null,
+  "page": "14427-14439",
+  "publisher": "Association for Computational Linguistics",
+  "event": "Findings of the Association for Computational Linguistics: EMNLP 2025"
+ },
+ "huo2025mmunlearner": {
+  "doi": "10.18653/v1/2025.findings-acl.375",
+  "title": "MMUnlearner: Reformulating Multimodal Machine Unlearning in the Era of Multimodal Large Language Models",
+  "authors": [
+   "Jiahao Huo",
+   "Yibo Yan",
+   "Xu Zheng",
+   "Yuanhuiyi Lyu",
+   "Xin Zou",
+   "Zhihua Wei",
+   "Xuming Hu"
+  ],
+  "container": "Findings of the Association for Computational Linguistics: ACL 2025",
+  "type": "proceedings-article",
+  "year": 2025,
+  "volume": null,
+  "issue": null,
+  "page": "7190-7206",
+  "publisher": "Association for Computational Linguistics",
+  "event": "Findings of the Association for Computational Linguistics: ACL 2025"
+ },
+ "lee2025localization": {
+  "doi": "10.18653/v1/2025.emnlp-main.1109",
+  "title": "Does Localization Inform Unlearning? A Rigorous Examination of Local Parameter Attribution for Knowledge Unlearning in Language Models",
+  "authors": [
+   "Hwiyeong Lee",
+   "Uiji Hwang",
+   "Hyelim Lim",
+   "Taeuk Kim"
+  ],
+  "container": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  "type": "proceedings-article",
+  "year": 2025,
+  "volume": null,
+  "issue": null,
+  "page": "21868-21880",
+  "publisher": "Association for Computational Linguistics",
+  "event": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+ },
+ "kurmanji2023towards": {
+  "doi": "10.52202/075280-0095",
+  "title": "Towards Unbounded Machine Unlearning",
+  "authors": [
+   "Meghdad Kurmanji",
+   "Peter Triantafillou",
+   "Jamie Hayes",
+   "Eleni Triantafillou"
+  ],
+  "container": "Advances in Neural Information Processing Systems 36",
+  "type": "proceedings-article",
+  "year": 2023,
+  "volume": null,
+  "issue": null,
+  "page": "1957-1987",
+  "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+  "event": "Advances in Neural Information Processing Systems 36"
+ },
+ "kim2025selective": {
+  "doi": "10.1109/isncc66965.2025.11250473",
+  "title": "Selective LLM Unlearning via SAE-Based Token Importance Score",
+  "authors": [
+   "So Yeon Kim",
+   "Jung Hun Lim",
+   "Dong Woo Lee",
+   "Seong Hyun Min",
+   "In Jae Kim",
+   "Ma Il Jo",
+   "Ji Young Shin",
+   "Won Gyum Kim"
+  ],
+  "container": "2025 International Symposium on Networks, Computers and Communications (ISNCC)",
+  "type": "proceedings-article",
+  "year": 2025,
+  "volume": null,
+  "issue": null,
+  "page": "1-6",
+  "publisher": "IEEE",
+  "event": "2025 International Symposium on Networks, Computers and Communications (ISNCC)"
+ },
+ "arslan2026ultra": {
+  "doi": "10.1109/access.2026.3688958",
+  "title": "ULTRA: A Standardized Certification Metric for Machine Unlearning",
+  "authors": [
+   "Seyfullah Arslan",
+   "F\u0131rat Aydemir"
+  ],
+  "container": "IEEE Access",
+  "type": "journal-article",
+  "year": 2026,
+  "volume": "14",
+  "issue": null,
+  "page": "66955-66970",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "event": null
+ },
+ "patil2025unlearning": {
+  "title": "Unlearning Sensitive Information in Multimodal LLMs: Benchmark and Attack-Defense Evaluation",
+  "venue": "Accepted by TMLR",
+  "venueid": "TMLR",
+  "authors": [
+   "Vaidehi Patil",
+   "Yi-Lin Sung",
+   "Peter Hase",
+   "Jie Peng",
+   "Tianlong Chen",
+   "Mohit Bansal"
+  ],
+  "forum": "https://openreview.net/forum?id=YcnjgKbZQS",
+  "pdate": "2024-12-21"
+ }
+}

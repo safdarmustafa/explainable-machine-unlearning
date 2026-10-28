@@ -1,0 +1,1060 @@
+{
+ "10.3390/fi17040151": {
+  "title": "GDPR and Large Language Models: Technical and Legal Obstacles",
+  "authors": [
+   "Georgios Feretzakis",
+   "Evangelia Vagena",
+   "Konstantinos Kalodanis",
+   "Paraskevi Peristera",
+   "Dimitris Kalles",
+   "Athanasios Anastasiou"
+  ],
+  "year": 2025,
+  "container": "Future Internet",
+  "type": "journal-article",
+  "volume": "17",
+  "issue": "4",
+  "page": "151",
+  "event": null
+ },
+ "10.1007/s43681-024-00573-9": {
+  "title": "Right to be forgotten in the Era of large language models: implications, challenges, and solutions",
+  "authors": [
+   "Dawen Zhang",
+   "Pamela Finckenberg-Broman",
+   "Thong Hoang",
+   "Shidong Pan",
+   "Zhenchang Xing",
+   "Mark Staples",
+   "Xiwei Xu"
+  ],
+  "year": 2024,
+  "container": "AI and Ethics",
+  "type": "journal-article",
+  "volume": "5",
+  "issue": "3",
+  "page": "2445-2454",
+  "event": null
+ },
+ "10.1109/SP.2015.35": {
+  "title": "Towards Making Systems Forget with Machine Unlearning",
+  "authors": [
+   "Yinzhi Cao",
+   "Junfeng Yang"
+  ],
+  "year": 2015,
+  "container": "2015 IEEE Symposium on Security and Privacy",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "463-480",
+  "event": "2015 IEEE Symposium on Security and Privacy (SP)"
+ },
+ "10.1109/SP40001.2021.00019": {
+  "title": "Machine Unlearning",
+  "authors": [
+   "Lucas Bourtoule",
+   "Varun Chandrasekaran",
+   "Christopher A. Choquette-Choo",
+   "Hengrui Jia",
+   "Adelin Travers",
+   "Baiwu Zhang",
+   "David Lie",
+   "Nicolas Papernot"
+  ],
+  "year": 2021,
+  "container": "2021 IEEE Symposium on Security and Privacy (SP)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "141-159",
+  "event": "2021 IEEE Symposium on Security and Privacy (SP)"
+ },
+ "10.1609/aaai.v35i13.17371": {
+  "title": "Amnesiac Machine Learning",
+  "authors": [
+   "Laura Graves",
+   "Vineel Nagisetty",
+   "Vijay Ganesh"
+  ],
+  "year": 2021,
+  "container": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "type": "journal-article",
+  "volume": "35",
+  "issue": "13",
+  "page": "11516-11524",
+  "event": null
+ },
+ "10.1609/aaai.v37i6.25879": {
+  "title": "Can Bad Teaching Induce Forgetting? Unlearning in Deep Networks Using an Incompetent Teacher",
+  "authors": [
+   "Vikram S Chundawat",
+   "Ayush K Tarun",
+   "Murari Mandal",
+   "Mohan Kankanhalli"
+  ],
+  "year": 2023,
+  "container": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "type": "journal-article",
+  "volume": "37",
+  "issue": "6",
+  "page": "7210-7217",
+  "event": null
+ },
+ "10.52202/075280-2246": {
+  "title": "Model Sparsity Can Simplify Machine Unlearning",
+  "authors": [
+   "Jinghan Jia",
+   "Jiancheng Liu",
+   "Parikshit Ram",
+   "Yuguang Yao",
+   "Gaowen Liu",
+   "Yang Liu",
+   "Pranay Sharma",
+   "Sijia Liu"
+  ],
+  "year": 2023,
+  "container": "Advances in Neural Information Processing Systems 36",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "51584-51605",
+  "event": "Advances in Neural Information Processing Systems 36"
+ },
+ "10.1145/3460120.3484756": {
+  "title": "When Machine Unlearning Jeopardizes Privacy",
+  "authors": [
+   "Min Chen",
+   "Zhikun Zhang",
+   "Tianhao Wang",
+   "Michael Backes",
+   "Mathias Humbert",
+   "Yang Zhang"
+  ],
+  "year": 2021,
+  "container": "Proceedings of the 2021 ACM SIGSAC Conference on Computer and Communications Security",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "896-911",
+  "event": "CCS '21: 2021 ACM SIGSAC Conference on Computer and Communications Security"
+ },
+ "10.1145/3807451": {
+  "title": "Towards Reliable Forgetting: A Survey on Machine Unlearning Verification",
+  "authors": [
+   "Lulu Xue",
+   "Shengshan Hu",
+   "Wei Lu",
+   "Yan Shen",
+   "Dongxu Li",
+   "Peijin Guo",
+   "Ziqi Zhou",
+   "Minghui Li",
+   "Yanjun Zhang",
+   "Leo Zhang"
+  ],
+  "year": 2026,
+  "container": "ACM Computing Surveys",
+  "type": "journal-article",
+  "volume": "58",
+  "issue": "12",
+  "page": "1-35",
+  "event": null
+ },
+ "10.1145/3749987": {
+  "title": "A Survey of Machine Unlearning",
+  "authors": [
+   "Thanh Tam Nguyen",
+   "Thanh Trung Huynh",
+   "Zhao Ren",
+   "Phi Le Nguyen",
+   "Alan Wee-Chung Liew",
+   "Hongzhi Yin",
+   "Quoc Viet Hung Nguyen"
+  ],
+  "year": 2025,
+  "container": "ACM Transactions on Intelligent Systems and Technology",
+  "type": "journal-article",
+  "volume": "16",
+  "issue": "5",
+  "page": "1-46",
+  "event": null
+ },
+ "10.1002/widm.70082": {
+  "title": "From Forgetting to Future: A Survey of Machine Unlearning Approaches",
+  "authors": [
+   "Sheetal Sehgal",
+   "Ankita Verma",
+   "Himani Bansal"
+  ],
+  "year": 2026,
+  "container": "WIREs Data Mining and Knowledge Discovery",
+  "type": "journal-article",
+  "volume": "16",
+  "issue": "2",
+  "page": null,
+  "event": null
+ },
+ "10.1109/tetci.2024.3379240": {
+  "title": "Machine Unlearning: Solutions and Challenges",
+  "authors": [
+   "Jie Xu",
+   "Zihan Wu",
+   "Cong Wang",
+   "Xiaohua Jia"
+  ],
+  "year": 2024,
+  "container": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+  "type": "journal-article",
+  "volume": "8",
+  "issue": "3",
+  "page": "2150-2168",
+  "event": null
+ },
+ "10.1038/s42256-025-00985-0": {
+  "title": "Rethinking machine unlearning for large language models",
+  "authors": [
+   "Sijia Liu",
+   "Yuanshun Yao",
+   "Jinghan Jia",
+   "Stephen Casper",
+   "Nathalie Baracaldo",
+   "Peter Hase",
+   "Yuguang Yao",
+   "Chris Yuhao Liu",
+   "Xiaojun Xu",
+   "Hang Li",
+   "Kush R. Varshney",
+   "Mohit Bansal",
+   "Sanmi Koyejo",
+   "Yang Liu"
+  ],
+  "year": 2025,
+  "container": "Nature Machine Intelligence",
+  "type": "journal-article",
+  "volume": "7",
+  "issue": "2",
+  "page": "181-194",
+  "event": null
+ },
+ "10.1145/2939672.2939778": {
+  "title": "\"Why Should I Trust You?\"",
+  "authors": [
+   "Marco Tulio Ribeiro",
+   "Sameer Singh",
+   "Carlos Guestrin"
+  ],
+  "year": 2016,
+  "container": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "1135-1144",
+  "event": "KDD '16: The 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
+ },
+ "10.1109/ICCV.2017.74": {
+  "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+  "authors": [
+   "Ramprasaath R. Selvaraju",
+   "Michael Cogswell",
+   "Abhishek Das",
+   "Ramakrishna Vedantam",
+   "Devi Parikh",
+   "Dhruv Batra"
+  ],
+  "year": 2017,
+  "container": "2017 IEEE International Conference on Computer Vision (ICCV)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "618-626",
+  "event": "2017 IEEE International Conference on Computer Vision (ICCV)"
+ },
+ "10.52202/068431-1262": {
+  "title": "Locating and Editing Factual Associations in GPT",
+  "authors": [
+   "Kevin Meng",
+   "David Bau",
+   "Alex Andonian",
+   "Yonatan Belinkov"
+  ],
+  "year": 2022,
+  "container": "Advances in Neural Information Processing Systems 35",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "17359-17372",
+  "event": "Advances in Neural Information Processing Systems 35"
+ },
+ "10.1038/s42256-019-0048-x": {
+  "title": "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead",
+  "authors": [
+   "Cynthia Rudin"
+  ],
+  "year": 2019,
+  "container": "Nature Machine Intelligence",
+  "type": "journal-article",
+  "volume": "1",
+  "issue": "5",
+  "page": "206-215",
+  "event": null
+ },
+ "10.1007/978-3-031-88223-4_32": {
+  "title": "Verifying Machine Unlearning with Explainable AI",
+  "authors": [
+   "\u00c0lex Pujol Vidal",
+   "Anders S. Johansen",
+   "Mohammad N. S. Jahromi",
+   "Sergio Escalera",
+   "Kamal Nasrollahi",
+   "Thomas B. Moeslund"
+  ],
+  "year": 2025,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "volume": null,
+  "issue": null,
+  "page": "458-473",
+  "event": null
+ },
+ "10.18653/v1/2025.acl-long.424": {
+  "title": "SEUF: Is Unlearning One Expert Enough for Mixture-of-Experts LLMs?",
+  "authors": [
+   "Haomin Zhuang",
+   "Yihua Zhang",
+   "Kehan Guo",
+   "Jinghan Jia",
+   "Gaowen Liu",
+   "Sijia Liu",
+   "Xiangliang Zhang"
+  ],
+  "year": 2025,
+  "container": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "8664-8678",
+  "event": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ "10.18653/v1/2026.findings-acl.532": {
+  "title": "A Mechanistic Perspective and Difficulty Metric for Unlearning",
+  "authors": [
+   "Jiali Cheng",
+   "Ziheng Chen",
+   "Chirag Agarwal",
+   "Hadi Amiri"
+  ],
+  "year": 2026,
+  "container": "Findings of the Association for Computational Linguistics: ACL 2026",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "10950-10964",
+  "event": "Findings of the Association for Computational Linguistics: ACL 2026"
+ },
+ "10.18653/v1/2025.emnlp-main.1109": {
+  "title": "Does Localization Inform Unlearning? A Rigorous Examination of Local Parameter Attribution for Knowledge Unlearning in Language Models",
+  "authors": [
+   "Hwiyeong Lee",
+   "Uiji Hwang",
+   "Hyelim Lim",
+   "Taeuk Kim"
+  ],
+  "year": 2025,
+  "container": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "21868-21880",
+  "event": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+ },
+ "10.52202/075280-0774": {
+  "title": "Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models",
+  "authors": [
+   "Peter Hase",
+   "Mohit Bansal",
+   "Been Kim",
+   "Asma Ghandeharioun"
+  ],
+  "year": 2023,
+  "container": "Advances in Neural Information Processing Systems 36",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "17643-17668",
+  "event": "Advances in Neural Information Processing Systems 36"
+ },
+ "10.52202/079017-1767": {
+  "title": "WAGLE: Strategic Weight Attribution for Effective and Modular Unlearning in Large Language Models",
+  "authors": [
+   "Jinghan Jia",
+   "Jiancheng Liu",
+   "Yihua Zhang",
+   "Parikshit Ram",
+   "Nathalie Baracaldo",
+   "Sijia Liu"
+  ],
+  "year": 2024,
+  "container": "Advances in Neural Information Processing Systems 37",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "55620-55646",
+  "event": "Advances in Neural Information Processing Systems 37"
+ },
+ "10.1002/int.22981": {
+  "title": "Active forgetting via influence estimation for neural networks",
+  "authors": [
+   "Xianjia Meng",
+   "Yong Yang",
+   "Ximeng Liu",
+   "Nan Jiang"
+  ],
+  "year": 2022,
+  "container": "International Journal of Intelligent Systems",
+  "type": "journal-article",
+  "volume": "37",
+  "issue": "11",
+  "page": "9080-9107",
+  "event": null
+ },
+ "10.52202/079017-0138": {
+  "title": "Data Attribution for Text-to-Image Models by Unlearning Synthesized Images",
+  "authors": [
+   "Sheng-Yu Wang",
+   "Aaron Hertzmann",
+   "Alexei Efros",
+   "Jun-Yan Zhu",
+   "Richard Zhang"
+  ],
+  "year": 2024,
+  "container": "Advances in Neural Information Processing Systems 37",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "4235-4266",
+  "event": "Advances in Neural Information Processing Systems 37"
+ },
+ "10.18653/v1/2020.acl-main.647": {
+  "title": "Null It Out: Guarding Protected Attributes by Iterative Nullspace Projection",
+  "authors": [
+   "Shauli Ravfogel",
+   "Yanai Elazar",
+   "Hila Gonen",
+   "Michael Twiton",
+   "Yoav Goldberg"
+  ],
+  "year": 2020,
+  "container": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "7237-7256",
+  "event": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics"
+ },
+ "10.52202/075280-2884": {
+  "title": "LEACE: Perfect linear concept erasure in closed form",
+  "authors": [
+   "Nora Belrose",
+   "David Schneider-Joseph",
+   "Shauli Ravfogel",
+   "Ryan Cotterell",
+   "Edward Raff",
+   "Stella Biderman"
+  ],
+  "year": 2023,
+  "container": "Advances in Neural Information Processing Systems 36",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "66044-66063",
+  "event": "Advances in Neural Information Processing Systems 36"
+ },
+ "10.1162/coli_a_00422": {
+  "title": "Probing Classifiers: Promises, Shortcomings, and Advances",
+  "authors": [
+   "Yonatan Belinkov"
+  ],
+  "year": 2022,
+  "container": "Computational Linguistics",
+  "type": "journal-article",
+  "volume": "48",
+  "issue": "1",
+  "page": "207-219",
+  "event": null
+ },
+ "10.18653/v1/2022.acl-long.581": {
+  "title": "Knowledge Neurons in Pretrained Transformers",
+  "authors": [
+   "Damai Dai",
+   "Li Dong",
+   "Yaru Hao",
+   "Zhifang Sui",
+   "Baobao Chang",
+   "Furu Wei"
+  ],
+  "year": 2022,
+  "container": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "8493-8502",
+  "event": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ "10.14722/ndss.2023.23087": {
+  "title": "Machine Unlearning of Features and Labels",
+  "authors": [
+   "Alexander Warnecke",
+   "Lukas Pirch",
+   "Christian Wressnegger)",
+   "Konrad Rieck"
+  ],
+  "year": 2023,
+  "container": "Proceedings 2023 Network and Distributed System Security Symposium",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "event": "Network and Distributed System Security Symposium"
+ },
+ "10.56553/popets-2022-0072": {
+  "title": "Athena: Probabilistic Verification of Machine Unlearning",
+  "authors": [
+   "David M. Sommer",
+   "Liwei Song",
+   "Sameer Wagh",
+   "Prateek Mittal"
+  ],
+  "year": 2022,
+  "container": "Proceedings on Privacy Enhancing Technologies",
+  "type": "journal-article",
+  "volume": "2022",
+  "issue": "3",
+  "page": "268-290",
+  "event": null
+ },
+ "10.18653/v1/2023.acl-long.805": {
+  "title": "Knowledge Unlearning for Mitigating Privacy Risks in Language Models",
+  "authors": [
+   "Joel Jang",
+   "Dongkeun Yoon",
+   "Sohee Yang",
+   "Sungmin Cha",
+   "Moontae Lee",
+   "Lajanugen Logeswaran",
+   "Minjoon Seo"
+  ],
+  "year": 2023,
+  "container": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "14389-14408",
+  "event": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ "10.52202/079017-3346": {
+  "title": "Large Language Model Unlearning",
+  "authors": [
+   "Yuanshun Yao",
+   "Xiaojun Xu",
+   "Yang Liu"
+  ],
+  "year": 2024,
+  "container": "Advances in Neural Information Processing Systems 37",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "105425-105475",
+  "event": "Advances in Neural Information Processing Systems 37"
+ },
+ "10.1109/iccv51070.2023.00230": {
+  "title": "Erasing Concepts from Diffusion Models",
+  "authors": [
+   "Rohit Gandikota",
+   "Joanna Materzy\u0144ska",
+   "Jaden Fiotto-Kaufman",
+   "David Bau"
+  ],
+  "year": 2023,
+  "container": "2023 IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "2426-2436",
+  "event": "2023 IEEE/CVF International Conference on Computer Vision (ICCV)"
+ },
+ "10.1109/cvpr42600.2020.00932": {
+  "title": "Eternal Sunshine of the Spotless Net: Selective Forgetting in Deep Networks",
+  "authors": [
+   "Aditya Golatkar",
+   "Alessandro Achille",
+   "Stefano Soatto"
+  ],
+  "year": 2020,
+  "container": "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "9301-9309",
+  "event": "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+ },
+ "10.1609/aaai.v38i11.29092": {
+  "title": "Fast Machine Unlearning without Retraining through Selective Synaptic Dampening",
+  "authors": [
+   "Jack Foster",
+   "Stefan Schoepf",
+   "Alexandra Brintrup"
+  ],
+  "year": 2024,
+  "container": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "type": "journal-article",
+  "volume": "38",
+  "issue": "11",
+  "page": "12043-12051",
+  "event": null
+ },
+ "10.1609/aaai.v39i22.34544": {
+  "title": "On Effects of Steering Latent Representation for Large Language Model Unlearning",
+  "authors": [
+   "Huu-Tien Dang",
+   "Tin Pham",
+   "Hoang Thanh-Tung",
+   "Naoya Inoue"
+  ],
+  "year": 2025,
+  "container": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "type": "journal-article",
+  "volume": "39",
+  "issue": "22",
+  "page": "23733-23742",
+  "event": null
+ },
+ "10.18653/v1/2026.acl-long.82": {
+  "title": "CRISP: Persistent Concept Unlearning via Sparse Autoencoders",
+  "authors": [
+   "Tomer Ashuach",
+   "Dana Arad",
+   "Aaron Mueller",
+   "Martin Tutek",
+   "Yonatan Belinkov"
+  ],
+  "year": 2026,
+  "container": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "1806-1825",
+  "event": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ "10.1007/978-981-92-3520-9_14": {
+  "title": "EXACT: Expert Attribution via Causal Tracing for Targeted Knowledge Unlearning in Mixture-of-Experts Language Models",
+  "authors": [
+   "Qicheng Wang",
+   "Quanhe Wang",
+   "Lu Wang"
+  ],
+  "year": 2026,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "volume": null,
+  "issue": null,
+  "page": "170-181",
+  "event": null
+ },
+ "10.52202/085713-0492": {
+  "title": "Localizing Knowledge in Diffusion Transformers",
+  "authors": [
+   "Arman Zarei",
+   "Samyadeep Basu",
+   "Keivan Rezaei",
+   "Zihao Lin",
+   "Sayan Nag",
+   "Soheil Feizi"
+  ],
+  "year": 2025,
+  "container": "Advances in Neural Information Processing Systems 38",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "16354-16382",
+  "event": "Advances in Neural Information Processing Systems 38"
+ },
+ "10.1609/aaai.v40i42.40870": {
+  "title": "Cross-Modal Unlearning via Influential Neuron Path Editing in Multimodal Large Language Models",
+  "authors": [
+   "Kunhao Li",
+   "Wenhao Li",
+   "Di Wu",
+   "Lei Yang",
+   "Jun Bai",
+   "Ju Jia",
+   "Jason Xue"
+  ],
+  "year": 2026,
+  "container": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "type": "journal-article",
+  "volume": "40",
+  "issue": "42",
+  "page": "35589-35597",
+  "event": null
+ },
+ "10.18653/v1/2025.emnlp-main.1348": {
+  "title": "Model Unlearning via Sparse Autoencoder Subspace Guided Projections",
+  "authors": [
+   "Xu Wang",
+   "Zihao Li",
+   "Benyou Wang",
+   "Yan Hu",
+   "Difan Zou"
+  ],
+  "year": 2025,
+  "container": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "26541-26557",
+  "event": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+ },
+ "10.1145/3773966.3779386": {
+  "title": "Forget and Explain: Transparent Verification of GNN Unlearning",
+  "authors": [
+   "Imran Ahsan",
+   "Hyunwook Yu",
+   "Jinsung Kim",
+   "Mucheol Kim"
+  ],
+  "year": 2026,
+  "container": "Proceedings of the Nineteenth ACM International Conference on Web Search and Data Mining",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "1063-1067",
+  "event": "WSDM '26:The Nineteenth ACM International Conference on Web Search and Data Mining"
+ },
+ "10.1109/iciptm69057.2026.11466035": {
+  "title": "A Patient-Level Sharded Machine Unlearning with SHAP-Driven Verification for Diabetic Healthcare Prediction Systems",
+  "authors": [
+   "Ramalingam Murugan",
+   "Rajeswari Chengoden"
+  ],
+  "year": 2026,
+  "container": "2026 5th International Conference on Innovative Practices in Technology and Management (ICIPTM)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "1-6",
+  "event": "2026 5th International Conference on Innovative Practices in Technology and Management (ICIPTM)"
+ },
+ "10.1109/iconscept66142.2025.11437119": {
+  "title": "Towards Trustworthy AI in Ophthalmology: Unlearning with Explainable Transformers",
+  "authors": [
+   "Vijayabharathy Balan",
+   "G.Kumaravelan"
+  ],
+  "year": 2025,
+  "container": "2025 International Conference on Signal Processing, Computation, Electronics, Power and Telecommunication (IConSCEPT)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "1-6",
+  "event": "2025 International Conference on Signal Processing, Computation, Electronics, Power and Telecommunication (IConSCEPT)"
+ },
+ "10.18653/v1/2026.eacl-long.35": {
+  "title": "Auditing Language Model Unlearning via Information Decomposition",
+  "authors": [
+   "Anmol Goel",
+   "Alan Ritter",
+   "Iryna Gurevych"
+  ],
+  "year": 2026,
+  "container": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "808-826",
+  "event": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ "10.18653/v1/2025.emnlp-main.985": {
+  "title": "Intrinsic Test of Unlearning Using Parametric Knowledge Traces",
+  "authors": [
+   "Yihuai Hong",
+   "Lei Yu",
+   "Haiqin Yang",
+   "Shauli Ravfogel",
+   "Mor Geva"
+  ],
+  "year": 2025,
+  "container": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "19524-19546",
+  "event": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+ },
+ "10.18653/v1/2025.findings-emnlp.778": {
+  "title": "Harry Potter is Still Here! Probing Knowledge Leakage in Targeted Unlearned Large Language Models",
+  "authors": [
+   "Bang Trinh Tran To",
+   "Thai Le"
+  ],
+  "year": 2025,
+  "container": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "14427-14439",
+  "event": "Findings of the Association for Computational Linguistics: EMNLP 2025"
+ },
+ "10.52202/085713-0900": {
+  "title": "The Unseen Threat: Residual Knowledge in Machine Unlearning under Perturbed Samples",
+  "authors": [
+   "Hsiang Hsu",
+   "Pradeep Niroula",
+   "Zichang He",
+   "Ivan Brugere",
+   "Freddy Lecue",
+   "Richard Chen"
+  ],
+  "year": 2025,
+  "container": "Advances in Neural Information Processing Systems 38",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "30277-30319",
+  "event": "Advances in Neural Information Processing Systems 38"
+ },
+ "10.1016/j.patcog.2025.112916": {
+  "title": "Probing unlearned diffusion models: A transferable adversarial attack perspective",
+  "authors": [
+   "Xiaoxuan Han",
+   "Songlin Yang",
+   "Wei Wang",
+   "Yang Li",
+   "Jing Dong"
+  ],
+  "year": 2026,
+  "container": "Pattern Recognition",
+  "type": "journal-article",
+  "volume": "174",
+  "issue": null,
+  "page": "112916",
+  "event": null
+ },
+ "10.1109/iccv.2015.425": {
+  "title": "Deep Learning Face Attributes in the Wild",
+  "authors": [
+   "Ziwei Liu",
+   "Ping Luo",
+   "Xiaogang Wang",
+   "Xiaoou Tang"
+  ],
+  "year": 2015,
+  "container": "2015 IEEE International Conference on Computer Vision (ICCV)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "3730-3738",
+  "event": "2015 IEEE International Conference on Computer Vision (ICCV)"
+ },
+ "10.52202/079017-3117": {
+  "title": "RWKU: Benchmarking Real-World Knowledge Unlearning for Large Language Models",
+  "authors": [
+   "Zhuoran Jin",
+   "Pengfei Cao",
+   "Chenhao Wang",
+   "Zhitao He",
+   "Hongbang Yuan",
+   "Jiachun Li",
+   "Yubo Chen",
+   "Kang Liu",
+   "Jun Zhao"
+  ],
+  "year": 2024,
+  "container": "Advances in Neural Information Processing Systems 37",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "98213-98263",
+  "event": "Advances in Neural Information Processing Systems 37"
+ },
+ "10.1109/cvpr52729.2023.02157": {
+  "title": "Safe Latent Diffusion: Mitigating Inappropriate Degeneration in Diffusion Models",
+  "authors": [
+   "Patrick Schramowski",
+   "Manuel Brack",
+   "Bj\u00f6rn Deiseroth",
+   "Kristian Kersting"
+  ],
+  "year": 2023,
+  "container": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "22522-22531",
+  "event": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+ },
+ "10.52202/079017-3055": {
+  "title": "UnlearnCanvas: Stylized Image Dataset for Enhanced Machine Unlearning Evaluation in Diffusion Models",
+  "authors": [
+   "Yihua Zhang",
+   "Chongyu Fan",
+   "Yimeng Zhang",
+   "Yuguang Yao",
+   "Jinghan Jia",
+   "Jiancheng Liu",
+   "Gaoyuan Zhang",
+   "Gaowen Liu",
+   "Ramana Kompella",
+   "Xiaoming Liu",
+   "Sijia Liu"
+  ],
+  "year": 2024,
+  "container": "Advances in Neural Information Processing Systems 37",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "96387-96423",
+  "event": "Advances in Neural Information Processing Systems 37"
+ },
+ "10.1016/j.engappai.2025.112087": {
+  "title": "ForgetMe: Benchmarking the selective forgetting capabilities of generative models",
+  "authors": [
+   "Zhenyu Yu",
+   "Mohd Yamani Idna Idris",
+   "Pei Wang",
+   "Yuelong Xia",
+   "Yong Xiang"
+  ],
+  "year": 2025,
+  "container": "Engineering Applications of Artificial Intelligence",
+  "type": "journal-article",
+  "volume": "161",
+  "issue": null,
+  "page": "112087",
+  "event": null
+ },
+ "10.18653/v1/2025.naacl-long.207": {
+  "title": "Protecting Privacy in Multimodal Large Language Models with MLLMU-Bench",
+  "authors": [
+   "Zheyuan Liu",
+   "Guangyao Dou",
+   "Mengzhao Jia",
+   "Zhaoxuan Tan",
+   "Qingkai Zeng",
+   "Yongle Yuan",
+   "Meng Jiang"
+  ],
+  "year": 2025,
+  "container": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "4105-4135",
+  "event": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)"
+ },
+ "10.18653/v1/2025.findings-acl.1058": {
+  "title": "CLEAR: Character Unlearning in Textual and Visual Modalities",
+  "authors": [
+   "Alexey Dontsov",
+   "Dmitrii Korzh",
+   "Alexey Zhavoronkin",
+   "Boris Mikheev",
+   "Denis Bobkov",
+   "Aibek Alanov",
+   "Oleg Rogov",
+   "Ivan Oseledets",
+   "Elena Tutubalina"
+  ],
+  "year": 2025,
+  "container": "Findings of the Association for Computational Linguistics: ACL 2025",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "20582-20603",
+  "event": "Findings of the Association for Computational Linguistics: ACL 2025"
+ },
+ "10.18653/v1/2025.findings-acl.375": {
+  "title": "MMUnlearner: Reformulating Multimodal Machine Unlearning in the Era of Multimodal Large Language Models",
+  "authors": [
+   "Jiahao Huo",
+   "Yibo Yan",
+   "Xu Zheng",
+   "Yuanhuiyi Lyu",
+   "Xin Zou",
+   "Zhihua Wei",
+   "Xuming Hu"
+  ],
+  "year": 2025,
+  "container": "Findings of the Association for Computational Linguistics: ACL 2025",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "7190-7206",
+  "event": "Findings of the Association for Computational Linguistics: ACL 2025"
+ },
+ "10.1109/isncc66965.2025.11250473": {
+  "title": "Selective LLM Unlearning via SAE-Based Token Importance Score",
+  "authors": [
+   "So Yeon Kim",
+   "Jung Hun Lim",
+   "Dong Woo Lee",
+   "Seong Hyun Min",
+   "In Jae Kim",
+   "Ma Il Jo",
+   "Ji Young Shin",
+   "Won Gyum Kim"
+  ],
+  "year": 2025,
+  "container": "2025 International Symposium on Networks, Computers and Communications (ISNCC)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "1-6",
+  "event": "2025 International Symposium on Networks, Computers and Communications (ISNCC)"
+ },
+ "10.1109/access.2026.3688958": {
+  "title": "ULTRA: A Standardized Certification Metric for Machine Unlearning",
+  "authors": [
+   "Seyfullah Arslan",
+   "F\u0131rat Aydemir"
+  ],
+  "year": 2026,
+  "container": "IEEE Access",
+  "type": "journal-article",
+  "volume": "14",
+  "issue": null,
+  "page": "66955-66970",
+  "event": null
+ },
+ "10.1145/3461702.3462533": {
+  "title": "On the Privacy Risks of Model Explanations",
+  "authors": [
+   "Reza Shokri",
+   "Martin Strobel",
+   "Yair Zick"
+  ],
+  "year": 2021,
+  "container": "Proceedings of the 2021 AAAI/ACM Conference on AI, Ethics, and Society",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "231-241",
+  "event": "AIES '21: AAAI/ACM Conference on AI, Ethics, and Society"
+ },
+ "10.1109/sp54263.2024.00248": {
+  "title": "Learn What You Want to Unlearn: Unlearning Inversion Attacks against Machine Unlearning",
+  "authors": [
+   "Hongsheng Hu",
+   "Shuo Wang",
+   "Tian Dong",
+   "Minhui Xue"
+  ],
+  "year": 2024,
+  "container": "2024 IEEE Symposium on Security and Privacy (SP)",
+  "type": "proceedings-article",
+  "volume": null,
+  "issue": null,
+  "page": "3257-3275",
+  "event": "2024 IEEE Symposium on Security and Privacy (SP)"
+ }
+}

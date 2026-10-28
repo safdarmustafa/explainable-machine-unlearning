@@ -1,0 +1,1234 @@
+{
+ "2402.16835": {
+  "title": "Eight Methods to Evaluate Robust Unlearning in LLMs",
+  "authors": [
+   "Aengus Lynch",
+   "Phillip Guo",
+   "Aidan Ewart",
+   "Stephen Casper",
+   "Dylan Hadfield-Menell"
+  ],
+  "published": "2024-02-26T18:57:37Z",
+  "updated": "2024-02-26T18:57:37Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2412.02432": {
+  "title": "Improved Localized Machine Unlearning Through the Lens of Memorization",
+  "authors": [
+   "Reihaneh Torkzadehmahani",
+   "Reza Nasirigerdeh",
+   "Georgios Kaissis",
+   "Daniel Rueckert",
+   "Gintare Karolina Dziugaite",
+   "Eleni Triantafillou"
+  ],
+  "published": "2024-12-03T12:57:08Z",
+  "updated": "2024-12-03T12:57:08Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2410.19278": {
+  "title": "Applying sparse autoencoders to unlearn knowledge in language models",
+  "authors": [
+   "Eoin Farrell",
+   "Yeu-Tong Lau",
+   "Arthur Conmy"
+  ],
+  "published": "2024-10-25T03:21:14Z",
+  "updated": "2024-11-02T23:02:44Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "1703.01365": {
+  "title": "Axiomatic Attribution for Deep Networks",
+  "authors": [
+   "Mukund Sundararajan",
+   "Ankur Taly",
+   "Qiqi Yan"
+  ],
+  "published": "2017-03-04T00:18:49Z",
+  "updated": "2017-06-13T01:52:38Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2410.08069": {
+  "title": "Unlearning-based Neural Interpretations",
+  "authors": [
+   "Ching Lam Choi",
+   "Alexandre Duplessis",
+   "Serge Belongie"
+  ],
+  "published": "2024-10-10T16:02:39Z",
+  "updated": "2025-02-10T22:59:07Z",
+  "journal_ref": "Choi, Ching Lam, Alexandre Duplessis, and Serge Belongie. 'Unlearning-Based Neural Interpretations'. In The Thirteenth International Conference on Learning Representations, 2025",
+  "comment": "Accepted to ICLR 2025",
+  "doi": ""
+ },
+ "2409.18025": {
+  "title": "An Adversarial Perspective on Machine Unlearning for AI Safety",
+  "authors": [
+   "Jakub \u0141ucki",
+   "Boyi Wei",
+   "Yangsibo Huang",
+   "Peter Henderson",
+   "Florian Tram\u00e8r",
+   "Javier Rando"
+  ],
+  "published": "2024-09-26T16:32:19Z",
+  "updated": "2025-05-31T19:22:41Z",
+  "journal_ref": "",
+  "comment": "Published in Transactions on Machine Learning Research (TMLR); Best technical paper at Neurips 2024 SoLaR workshop",
+  "doi": ""
+ },
+ "2506.10946": {
+  "title": "GUARD: Guided Unlearning and Retention via Data Attribution for Large Language Models",
+  "authors": [
+   "Peizhi Niu",
+   "Evelyn Ma",
+   "Boya Hou",
+   "Huiting Zhou",
+   "Duo Zhou",
+   "Huan Zhang",
+   "S. Rasoul Etesami",
+   "Olgica Milenkovic"
+  ],
+  "published": "2025-06-12T17:49:09Z",
+  "updated": "2026-10-13T03:11:51Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2303.14186": {
+  "title": "TRAK: Attributing Model Behavior at Scale",
+  "authors": [
+   "Sung Min Park",
+   "Kristian Georgiev",
+   "Andrew Ilyas",
+   "Guillaume Leclerc",
+   "Aleksander Madry"
+  ],
+  "published": "2023-03-24T17:56:22Z",
+  "updated": "2023-04-03T17:37:50Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2404.05868": {
+  "title": "Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning",
+  "authors": [
+   "Ruiqi Zhang",
+   "Licong Lin",
+   "Yu Bai",
+   "Song Mei"
+  ],
+  "published": "2024-04-08T21:05:42Z",
+  "updated": "2024-10-10T22:00:41Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2407.17663": {
+  "title": "Explaining the Model, Protecting Your Data: Revealing and Mitigating the Data Privacy Risks of Post-Hoc Model Explanations via Membership Inference",
+  "authors": [
+   "Catherine Huang",
+   "Martin Pawelczyk",
+   "Himabindu Lakkaraju"
+  ],
+  "published": "2024-07-24T22:16:37Z",
+  "updated": "2024-07-24T22:16:37Z",
+  "journal_ref": "",
+  "comment": "ICML 2024 Workshop on the Next Generation of AI Safety",
+  "doi": ""
+ },
+ "2410.23232": {
+  "title": "Attribute-to-Delete: Machine Unlearning via Datamodel Matching",
+  "authors": [
+   "Kristian Georgiev",
+   "Roy Rinberg",
+   "Sung Min Park",
+   "Shivam Garg",
+   "Andrew Ilyas",
+   "Aleksander Madry",
+   "Seth Neel"
+  ],
+  "published": "2024-10-30T17:20:10Z",
+  "updated": "2024-11-11T20:02:41Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2506.10236": {
+  "title": "Prompt Attacks Reveal Superficial Knowledge Removal in Unlearning Methods",
+  "authors": [
+   "Yeonwoo Jang",
+   "Shariqah Hossain",
+   "Ashwin Sreevatsa",
+   "Diogo Cruz"
+  ],
+  "published": "2025-06-11T23:36:30Z",
+  "updated": "2025-08-14T05:03:53Z",
+  "journal_ref": "",
+  "comment": "19 pages, 6 figures. Accepted at COLM 2025 SoLaR Workshop",
+  "doi": ""
+ },
+ "2411.00204": {
+  "title": "RESTOR: Knowledge Recovery in Machine Unlearning",
+  "authors": [
+   "Keivan Rezaei",
+   "Khyathi Chandu",
+   "Soheil Feizi",
+   "Yejin Choi",
+   "Faeze Brahman",
+   "Abhilasha Ravichander"
+  ],
+  "published": "2024-10-31T20:54:35Z",
+  "updated": "2025-05-26T15:51:41Z",
+  "journal_ref": "",
+  "comment": "Accepted to TMLR 2025",
+  "doi": ""
+ },
+ "2505.16831": {
+  "title": "Unlearning Isn't Deletion: Investigating Reversibility of Machine Unlearning in LLMs",
+  "authors": [
+   "Xiaoyu Xu",
+   "Xiang Yue",
+   "Yang Liu",
+   "Qingqing Ye",
+   "Huadi Zheng",
+   "Peizhao Hu",
+   "Minxin Du",
+   "Haibo Hu"
+  ],
+  "published": "2025-05-22T16:02:10Z",
+  "updated": "2026-05-16T02:05:58Z",
+  "journal_ref": "",
+  "comment": "ICML 2026, accepted to appear",
+  "doi": ""
+ },
+ "2506.18312": {
+  "title": "Large-Scale Training Data Attribution for Music Generative Models via Unlearning",
+  "authors": [
+   "Woosung Choi",
+   "Junghyun Koo",
+   "Kin Wai Cheuk",
+   "Joan Serr\u00e0",
+   "Marco A. Mart\u00ednez-Ram\u00edrez",
+   "Yukara Ikemiya",
+   "Naoki Murata",
+   "Yuhta Takida",
+   "Wei-Hsiang Liao",
+   "Yuki Mitsufuji"
+  ],
+  "published": "2025-06-23T05:58:43Z",
+  "updated": "2025-10-07T03:17:15Z",
+  "journal_ref": "",
+  "comment": "accepted at NeurIPS 2025 Creative AI Track",
+  "doi": ""
+ },
+ "2503.11127": {
+  "title": "Don't Forget It! Conditional Sparse Autoencoder Clamping Works for Unlearning",
+  "authors": [
+   "Matthew Khoriaty",
+   "Andrii Shportko",
+   "Gustavo Mercier",
+   "Zach Wood-Doughty"
+  ],
+  "published": "2025-03-14T06:43:19Z",
+  "updated": "2025-03-14T06:43:19Z",
+  "journal_ref": "",
+  "comment": "6 pages, 6 figures",
+  "doi": ""
+ },
+ "2504.08192": {
+  "title": "SAEs Can Improve Unlearning: Dynamic Sparse Autoencoder Guardrails for Precision Unlearning in LLMs",
+  "authors": [
+   "Aashiq Muhamed",
+   "Jacopo Bonato",
+   "Mona Diab",
+   "Virginia Smith"
+  ],
+  "published": "2025-04-11T01:24:03Z",
+  "updated": "2026-10-10T00:07:02Z",
+  "journal_ref": "",
+  "comment": "COLM 2025",
+  "doi": ""
+ },
+ "2002.08484": {
+  "title": "Estimating Training Data Influence by Tracing Gradient Descent",
+  "authors": [
+   "Garima Pruthi",
+   "Frederick Liu",
+   "Mukund Sundararajan",
+   "Satyen Kale"
+  ],
+  "published": "2020-02-19T22:40:32Z",
+  "updated": "2020-11-14T18:47:35Z",
+  "journal_ref": "",
+  "comment": "NeurIPS 2020",
+  "doi": ""
+ },
+ "2403.19851": {
+  "title": "Localizing Paragraph Memorization in Language Models",
+  "authors": [
+   "Niklas Stoehr",
+   "Mitchell Gordon",
+   "Chiyuan Zhang",
+   "Owen Lewis"
+  ],
+  "published": "2024-03-28T21:53:24Z",
+  "updated": "2024-03-28T21:53:24Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2310.12508": {
+  "title": "SalUn: Empowering Machine Unlearning via Gradient-based Weight Saliency in Both Image Classification and Generation",
+  "authors": [
+   "Chongyu Fan",
+   "Jiancheng Liu",
+   "Yihua Zhang",
+   "Eric Wong",
+   "Dennis Wei",
+   "Sijia Liu"
+  ],
+  "published": "2023-10-19T06:17:17Z",
+  "updated": "2024-04-04T07:45:38Z",
+  "journal_ref": "",
+  "comment": "Accepted by ICLR 2024 as a Spotlight paper",
+  "doi": ""
+ },
+ "2505.16174": {
+  "title": "Erased or Dormant? Rethinking Concept Erasure Through Reversibility",
+  "authors": [
+   "Ping Liu",
+   "Chi Zhang"
+  ],
+  "published": "2025-05-22T03:26:46Z",
+  "updated": "2025-09-18T15:23:42Z",
+  "journal_ref": "",
+  "comment": "Dr. Chi Zhang is the corresponding author",
+  "doi": ""
+ },
+ "2505.15214": {
+  "title": "R-TOFU: Unlearning in Large Reasoning Models",
+  "authors": [
+   "Sangyeon Yoon",
+   "Wonje Jeung",
+   "Albert No"
+  ],
+  "published": "2025-05-21T07:44:30Z",
+  "updated": "2025-05-27T07:37:47Z",
+  "journal_ref": "",
+  "comment": "19 pages",
+  "doi": ""
+ },
+ "2410.04332": {
+  "title": "Gradient Routing: Masking Gradients to Localize Computation in Neural Networks",
+  "authors": [
+   "Alex Cloud",
+   "Jacob Goldman-Wetzler",
+   "Ev\u017een Wybitul",
+   "Joseph Miller",
+   "Alexander Matt Turner"
+  ],
+  "published": "2024-10-06T02:43:49Z",
+  "updated": "2024-11-29T18:52:41Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2507.21084": {
+  "title": "Reviving Your MNEME: Predicting The Side Effects of LLM Unlearning and Fine-Tuning via Sparse Model Diffing",
+  "authors": [
+   "Aly M. Kassem",
+   "Zhuan Shi",
+   "Negar Rostamzadeh",
+   "Golnoosh Farnadi"
+  ],
+  "published": "2025-06-19T18:24:13Z",
+  "updated": "2025-06-19T18:24:13Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2309.08600": {
+  "title": "Sparse Autoencoders Find Highly Interpretable Features in Language Models",
+  "authors": [
+   "Hoagy Cunningham",
+   "Aidan Ewart",
+   "Logan Riggs",
+   "Robert Huben",
+   "Lee Sharkey"
+  ],
+  "published": "2023-09-15T17:56:55Z",
+  "updated": "2023-10-04T13:17:38Z",
+  "journal_ref": "",
+  "comment": "20 pages, 18 figures, 2 tables",
+  "doi": ""
+ },
+ "2211.00593": {
+  "title": "Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small",
+  "authors": [
+   "Kevin Wang",
+   "Alexandre Variengien",
+   "Arthur Conmy",
+   "Buck Shlegeris",
+   "Jacob Steinhardt"
+  ],
+  "published": "2022-11-01T17:08:44Z",
+  "updated": "2022-11-01T17:08:44Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "1312.6034": {
+  "title": "Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps",
+  "authors": [
+   "Karen Simonyan",
+   "Andrea Vedaldi",
+   "Andrew Zisserman"
+  ],
+  "published": "2013-12-20T16:45:54Z",
+  "updated": "2014-04-19T11:54:52Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2110.11891": {
+  "title": "On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning",
+  "authors": [
+   "Anvith Thudi",
+   "Hengrui Jia",
+   "Ilia Shumailov",
+   "Nicolas Papernot"
+  ],
+  "published": "2021-10-22T16:16:56Z",
+  "updated": "2022-02-19T20:55:07Z",
+  "journal_ref": "",
+  "comment": "published in 31st USENIX Security Symposium",
+  "doi": ""
+ },
+ "1610.05820": {
+  "title": "Membership Inference Attacks against Machine Learning Models",
+  "authors": [
+   "Reza Shokri",
+   "Marco Stronati",
+   "Congzheng Song",
+   "Vitaly Shmatikov"
+  ],
+  "published": "2016-10-18T22:38:33Z",
+  "updated": "2017-03-31T22:17:07Z",
+  "journal_ref": "",
+  "comment": "In the proceedings of the IEEE Symposium on Security and Privacy, 2017",
+  "doi": ""
+ },
+ "2503.14530": {
+  "title": "SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders",
+  "authors": [
+   "Qing Li",
+   "Jiahui Geng",
+   "Derui Zhu",
+   "Fengyu Cai",
+   "Chenyang Lyu",
+   "Fakhri Karray"
+  ],
+  "published": "2025-03-16T17:32:23Z",
+  "updated": "2025-03-20T05:47:10Z",
+  "journal_ref": "",
+  "comment": "More comparative experiments are needed",
+  "doi": ""
+ },
+ "2409.05668": {
+  "title": "Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Diffusion Models",
+  "authors": [
+   "Aakash Sen Sharma",
+   "Niladri Sarkar",
+   "Vikram Chundawat",
+   "Ankur A Mali",
+   "Murari Mandal"
+  ],
+  "published": "2024-09-09T14:38:31Z",
+  "updated": "2024-12-12T07:13:19Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2506.09227": {
+  "title": "SoK: Machine Unlearning for Large Language Models",
+  "authors": [
+   "Jie Ren",
+   "Yue Xing",
+   "Yingqian Cui",
+   "Charu C. Aggarwal",
+   "Hui Liu"
+  ],
+  "published": "2025-06-10T20:30:39Z",
+  "updated": "2025-06-10T20:30:39Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2411.13731": {
+  "title": "Delta-Influence: Unlearning Poisons via Influence Functions",
+  "authors": [
+   "Wenjie Li",
+   "Jiawei Li",
+   "Pengcheng Zeng",
+   "Christian Schroeder de Witt",
+   "Ameya Prabhu",
+   "Amartya Sanyal"
+  ],
+  "published": "2024-11-20T22:15:10Z",
+  "updated": "2025-10-18T12:33:46Z",
+  "journal_ref": "",
+  "comment": "Accepted at NeurIPS Workshop on Attributing Model Behavior at Scale (ATTRIB @ NeurIPS 2024)",
+  "doi": ""
+ },
+ "2504.14798": {
+  "title": "RUB: Evaluating Residual Knowledge in Unlearned Models",
+  "authors": [
+   "Hao Xuan",
+   "Xingyu Li"
+  ],
+  "published": "2025-04-21T01:56:15Z",
+  "updated": "2026-06-16T23:14:55Z",
+  "journal_ref": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, June 2026, pages 8550-8559",
+  "comment": "",
+  "doi": ""
+ },
+ "2301.04213": {
+  "title": "Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models",
+  "authors": [
+   "Peter Hase",
+   "Mohit Bansal",
+   "Been Kim",
+   "Asma Ghandeharioun"
+  ],
+  "published": "2023-01-10T21:26:08Z",
+  "updated": "2023-10-16T17:42:58Z",
+  "journal_ref": "",
+  "comment": "NeurIPS 2023 (Spotlight). 26 pages, 22 figures",
+  "doi": ""
+ },
+ "1810.03292": {
+  "title": "Sanity Checks for Saliency Maps",
+  "authors": [
+   "Julius Adebayo",
+   "Justin Gilmer",
+   "Michael Muelly",
+   "Ian Goodfellow",
+   "Moritz Hardt",
+   "Been Kim"
+  ],
+  "published": "2018-10-08T07:27:11Z",
+  "updated": "2020-11-06T13:40:14Z",
+  "journal_ref": "",
+  "comment": "Updating Guided Backprop experiments due to bug. The results and conclusions remain the same",
+  "doi": ""
+ },
+ "2505.01456": {
+  "title": "Unlearning Sensitive Information in Multimodal LLMs: Benchmark and Attack-Defense Evaluation",
+  "authors": [
+   "Vaidehi Patil",
+   "Yi-Lin Sung",
+   "Peter Hase",
+   "Jie Peng",
+   "Tianlong Chen",
+   "Mohit Bansal"
+  ],
+  "published": "2025-05-01T01:54:00Z",
+  "updated": "2025-05-01T01:54:00Z",
+  "journal_ref": "",
+  "comment": "The dataset and code are publicly available at https://github.com/Vaidehi99/UnLOK-VQA",
+  "doi": ""
+ },
+ "2504.06658": {
+  "title": "A Neuro-inspired Interpretation of Unlearning in Large Language Models through Sample-level Unlearning Difficulty",
+  "authors": [
+   "Xiaohua Feng",
+   "Yuyuan Li",
+   "Chengye Wang",
+   "Junlin Liu",
+   "Li Zhang",
+   "Chaochao Chen"
+  ],
+  "published": "2025-04-09T07:48:10Z",
+  "updated": "2025-04-09T07:48:10Z",
+  "journal_ref": "",
+  "comment": "16 pages",
+  "doi": ""
+ },
+ "2007.04612": {
+  "title": "Concept Bottleneck Models",
+  "authors": [
+   "Pang Wei Koh",
+   "Thao Nguyen",
+   "Yew Siang Tang",
+   "Stephen Mussmann",
+   "Emma Pierson",
+   "Been Kim",
+   "Percy Liang"
+  ],
+  "published": "2020-07-09T07:47:28Z",
+  "updated": "2020-12-29T00:32:21Z",
+  "journal_ref": "",
+  "comment": "Edited for clarity from the ICML 2020 version",
+  "doi": ""
+ },
+ "2410.12949": {
+  "title": "Mechanistic Unlearning: Robust Knowledge Unlearning and Editing via Mechanistic Localization",
+  "authors": [
+   "Phillip Guo",
+   "Aaquib Syed",
+   "Abhay Sheshadri",
+   "Aidan Ewart",
+   "Gintare Karolina Dziugaite"
+  ],
+  "published": "2024-10-16T18:35:02Z",
+  "updated": "2024-12-05T02:55:35Z",
+  "journal_ref": "",
+  "comment": "31 pages, 45 figures, 7 tables",
+  "doi": ""
+ },
+ "2605.20282": {
+  "title": "Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning",
+  "authors": [
+   "Zhenyu Yu",
+   "Yangchen Zeng",
+   "Chunlei Meng",
+   "Guangzhen Yao",
+   "Shuigeng Zhou"
+  ],
+  "published": "2026-05-19T05:43:57Z",
+  "updated": "2026-06-26T12:32:10Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2605.30919": {
+  "title": "De-attribute to Forget for LLM Unlearning",
+  "authors": [
+   "Xinyang Lu",
+   "Jiabao Pan",
+   "Rachael Hwee Ling Sim",
+   "See-Kiong Ng",
+   "Anthony Kum Hoe Tung",
+   "Bryan Kian Hsiang Low"
+  ],
+  "published": "2026-05-29T07:03:20Z",
+  "updated": "2026-07-04T15:08:50Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2509.22263": {
+  "title": "Erase or Hide? Suppressing Spurious Unlearning Neurons for Robust Unlearning",
+  "authors": [
+   "Nakyeong Yang",
+   "Dong-Kyum Kim",
+   "Jea Kwon",
+   "Minsung Kim",
+   "Kyomin Jung",
+   "Meeyoung Cha"
+  ],
+  "published": "2025-09-26T12:27:23Z",
+  "updated": "2026-03-04T00:06:17Z",
+  "journal_ref": "",
+  "comment": "accepted to ICLR 2026",
+  "doi": ""
+ },
+ "2602.06248": {
+  "title": "REBEL: Hidden Knowledge Recovery via Evolutionary-Based Evaluation Loop",
+  "authors": [
+   "Patryk Rybak",
+   "Pawe\u0142 Batorski",
+   "Paul Swoboda",
+   "Przemys\u0142aw Spurek"
+  ],
+  "published": "2026-02-05T22:54:56Z",
+  "updated": "2026-02-05T22:54:56Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2605.27569": {
+  "title": "RULER: Representation-Level Verification of Machine Unlearning",
+  "authors": [
+   "Georgina Cosma",
+   "Axel Finke"
+  ],
+  "published": "2026-05-26T18:41:48Z",
+  "updated": "2026-08-19T15:42:28Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2608.11149": {
+  "title": "PRMU: A Corpus-Free Benchmark for Person-Centric Knowledge Unlearning in Multimodal Large Language Models",
+  "authors": [
+   "Huafeng Chen",
+   "Yueming Lyu",
+   "Ziyuan Chen",
+   "Wenda Tan",
+   "Chenyang Si",
+   "Liucheng Guo",
+   "Caifeng Shan"
+  ],
+  "published": "2026-08-11T17:09:28Z",
+  "updated": "2026-08-11T17:09:28Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2602.19215": {
+  "title": "Understanding Empirical Unlearning with Combinatorial Interpretability",
+  "authors": [
+   "Shingo Kodama",
+   "Niv Cohen",
+   "Micah Adler",
+   "Nir Shavit"
+  ],
+  "published": "2026-02-22T14:51:48Z",
+  "updated": "2026-02-22T14:51:48Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2508.01620": {
+  "title": "IMU: Influence-guided Machine Unlearning",
+  "authors": [
+   "Xindi Fan",
+   "Jing Wu",
+   "Mingyi Zhou",
+   "Pengwei Liang",
+   "Mehrtash Harandi",
+   "Dinh Phung"
+  ],
+  "published": "2025-08-03T07:00:28Z",
+  "updated": "2026-04-14T06:57:22Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2604.08271": {
+  "title": "An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations",
+  "authors": [
+   "Yichen Gao",
+   "Altay Unal",
+   "Akshay Rangamani",
+   "Zhihui Zhu"
+  ],
+  "published": "2026-04-09T14:02:23Z",
+  "updated": "2026-04-09T14:02:23Z",
+  "journal_ref": "",
+  "comment": "9 pages main text, 21 pages total, 6 figures. Accepted at AISTATS 2026",
+  "doi": ""
+ },
+ "2603.17828": {
+  "title": "TINA: Text-Free Inversion Attack for Unlearned Text-to-Image Diffusion Models",
+  "authors": [
+   "Qianlong Xiang",
+   "Miao Zhang",
+   "Haoyu Zhang",
+   "Kun Wang",
+   "Junhui Hou",
+   "Liqiang Nie"
+  ],
+  "published": "2026-03-18T15:25:03Z",
+  "updated": "2026-03-18T15:25:03Z",
+  "journal_ref": "",
+  "comment": "16 pages, accepted by CVPR 2026",
+  "doi": ""
+ },
+ "2602.00350": {
+  "title": "ReLAPSe: Reinforcement-Learning-trained Adversarial Prompt Search for Erased concepts in unlearned diffusion models",
+  "authors": [
+   "Ignacy Kolton",
+   "Kacper Marzol",
+   "Pawe\u0142 Batorski",
+   "Marcin Mazur",
+   "Paul Swoboda",
+   "Przemys\u0142aw Spurek"
+  ],
+  "published": "2026-01-30T21:56:50Z",
+  "updated": "2026-01-30T21:56:50Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2509.21379": {
+  "title": "SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders",
+  "authors": [
+   "Enrico Cassano",
+   "Riccardo Renzulli",
+   "Marco Nurisso",
+   "Mirko Zaffaroni",
+   "Alan Perotti",
+   "Marco Grangetto"
+  ],
+  "published": "2025-09-23T11:29:30Z",
+  "updated": "2026-05-29T14:42:07Z",
+  "journal_ref": "",
+  "comment": "Accepted at ICML 2026",
+  "doi": ""
+ },
+ "2607.05726": {
+  "title": "Association Restoration Test: Revealing Restorable Shortcuts after Unlearning",
+  "authors": [
+   "Amy Lu",
+   "Changxiu Ji"
+  ],
+  "published": "2026-07-07T01:20:52Z",
+  "updated": "2026-07-07T01:20:52Z",
+  "journal_ref": "",
+  "comment": "Preprint. 16 pages",
+  "doi": ""
+ },
+ "2607.21353": {
+  "title": "Gradient Concentration, Not Weight Saliency, Explains Representation-Level Class Unlearning",
+  "authors": [
+   "Billel Habbati",
+   "Alessio Merlo",
+   "Luca Verderame",
+   "Meriem Guerar"
+  ],
+  "published": "2026-07-23T14:17:51Z",
+  "updated": "2026-07-23T14:17:51Z",
+  "journal_ref": "",
+  "comment": "51 pages, 7 figures. Submitted to Neural Networks",
+  "doi": ""
+ },
+ "2607.24101": {
+  "title": "LU-500: A Logo Benchmark for Concept Unlearning",
+  "authors": [
+   "Keyu Li",
+   "Jin Gao",
+   "Jialing Zhang",
+   "Dequan Wang"
+  ],
+  "published": "2026-07-27T07:40:34Z",
+  "updated": "2026-07-29T12:52:15Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2604.03114": {
+  "title": "Suppression Is Not Forgetting: Residual Recoverability in Visual Concept Unlearning for VLMs",
+  "authors": [
+   "Zhangyun Tan",
+   "Zeliang Zhang",
+   "Jiani Liu",
+   "Susan Liang",
+   "Yolo Y. Tang",
+   "Lisha Chen",
+   "Chenliang Xu"
+  ],
+  "published": "2026-04-03T15:36:00Z",
+  "updated": "2026-09-28T19:48:12Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2609.27593": {
+  "title": "Hidden not Deleted: How Networks Suppress Entangled Features",
+  "authors": [
+   "Akash Samanta",
+   "Manish Pratap Singh",
+   "Debasis Chaudhuri"
+  ],
+  "published": "2026-09-23T09:10:12Z",
+  "updated": "2026-09-23T09:10:12Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2606.25001": {
+  "title": "Erased, but Not Gone: Output Forgetting Is Not True Forgetting",
+  "authors": [
+   "Teresa Pui Yee Yong",
+   "Win Kent Ong",
+   "Chee Seng Chan"
+  ],
+  "published": "2026-06-23T16:23:53Z",
+  "updated": "2026-10-09T07:06:19Z",
+  "journal_ref": "",
+  "comment": "25 pages",
+  "doi": ""
+ },
+ "2601.22651": {
+  "title": "GUDA: Counterfactual Group-wise Training Data Attribution for Diffusion Models via Unlearning",
+  "authors": [
+   "Naoki Murata",
+   "Yuhta Takida",
+   "Chieh-Hsin Lai",
+   "Toshimitsu Uesaka",
+   "Bac Nguyen",
+   "Stefano Ermon",
+   "Yuki Mitsufuji"
+  ],
+  "published": "2026-01-30T07:10:59Z",
+  "updated": "2026-06-01T06:29:25Z",
+  "journal_ref": "",
+  "comment": "Accepted at ICML 2026. Code is available at https://github.com/sony/guda",
+  "doi": ""
+ },
+ "2512.17320": {
+  "title": "EMMA: Concept Erasure Benchmark with Comprehensive Semantic Metrics and Diverse Categories",
+  "authors": [
+   "Lu Wei",
+   "Yuta Nakashima",
+   "Noa Garcia"
+  ],
+  "published": "2025-12-19T08:08:19Z",
+  "updated": "2026-03-31T06:40:35Z",
+  "journal_ref": "",
+  "comment": "Accepted by CVPR 2026",
+  "doi": ""
+ },
+ "2605.00364": {
+  "title": "Unlearning What Matters: Token-Level Attribution for Precise Language Model Unlearning",
+  "authors": [
+   "Jiawei Wu",
+   "Doudou Zhou"
+  ],
+  "published": "2026-05-01T02:59:03Z",
+  "updated": "2026-05-06T12:12:22Z",
+  "journal_ref": "",
+  "comment": "17 pages, 2 figures",
+  "doi": ""
+ },
+ "2608.30649": {
+  "title": "Where Identity Lives: Localized, Retain-Free Identity Unlearning in Multimodal Large Language Models",
+  "authors": [
+   "Kangwook Ko",
+   "Jaehyuk Jang",
+   "Wonjun Lee",
+   "Hee-Seon Kim",
+   "Changick Kim"
+  ],
+  "published": "2026-08-31T11:51:05Z",
+  "updated": "2026-08-31T11:51:05Z",
+  "journal_ref": "",
+  "comment": "Accepted to Findings of the Association for Computational Linguistics: EMNLP 2026",
+  "doi": ""
+ },
+ "2607.17890": {
+  "title": "Stress Testing Concept Erasure with Large Language Model Agents",
+  "authors": [
+   "Yuyang Xue",
+   "Feng Chen",
+   "Zhihua Liu",
+   "Edward Moroshko",
+   "Jingyu Sun",
+   "Steven McDonagh",
+   "Sotirios A. Tsaftaris"
+  ],
+  "published": "2026-07-20T12:38:50Z",
+  "updated": "2026-07-22T09:45:01Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2609.02285": {
+  "title": "Entangled Representations Amplify Collateral Damage in Unlearning",
+  "authors": [
+   "Ev\u017een Wybitul",
+   "Tim G. J. Rudner",
+   "Christian Schroeder de Witt"
+  ],
+  "published": "2026-09-02T08:35:14Z",
+  "updated": "2026-09-02T08:35:14Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2605.24614": {
+  "title": "Measuring the Depth of LLM Unlearning via Activation Patching",
+  "authors": [
+   "Jaeung Lee",
+   "Dohyun Kim",
+   "Jaemin Jo"
+  ],
+  "published": "2026-05-23T14:52:28Z",
+  "updated": "2026-10-03T11:28:51Z",
+  "journal_ref": "",
+  "comment": "EMNLP 2026 Main Conference (Oral)",
+  "doi": ""
+ },
+ "2607.02513": {
+  "title": "LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning",
+  "authors": [
+   "Matteo Boglioni",
+   "Thibault Rousset",
+   "Siva Reddy",
+   "Marius Mosbach",
+   "Verna Dankers"
+  ],
+  "published": "2026-07-02T17:59:52Z",
+  "updated": "2026-09-25T18:09:33Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2511.21291": {
+  "title": "Illuminating the Black Box: Real-Time Monitoring of Backdoor Unlearning in CNNs via Explainable AI",
+  "authors": [
+   "Tien Dat Hoang"
+  ],
+  "published": "2025-11-26T11:29:11Z",
+  "updated": "2025-11-26T11:29:11Z",
+  "journal_ref": "",
+  "comment": "5 pages, 4 figures, IEEE conference format",
+  "doi": ""
+ },
+ "2509.07290": {
+  "title": "zkUnlearner: A Zero-Knowledge Framework for Verifiable Unlearning with Multi-Granularity and Forgery-Resistance",
+  "authors": [
+   "Nan Wang",
+   "Nan Wu",
+   "Xiangyu Hui",
+   "Jiafan Wang",
+   "Xin Yuan"
+  ],
+  "published": "2025-09-08T23:50:35Z",
+  "updated": "2025-09-08T23:50:35Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2609.36612": {
+  "title": "Do LLMs Really Forget? Hidden-State Leakage in Model Unlearning and How to Fix it",
+  "authors": [
+   "Hadi Reisizadeh",
+   "Jiajun Ruan",
+   "Sijia Liu",
+   "Mingyi Hong"
+  ],
+  "published": "2026-09-29T03:26:55Z",
+  "updated": "2026-09-29T03:26:55Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2509.20977": {
+  "title": "CLUE: Conflict-guided Localization for LLM Unlearning Framework",
+  "authors": [
+   "Hang Chen",
+   "Jiaying Zhu",
+   "Xinyu Yang",
+   "Wenya Wang"
+  ],
+  "published": "2025-09-25T10:23:16Z",
+  "updated": "2025-09-25T10:23:16Z",
+  "journal_ref": "",
+  "comment": "10 pages",
+  "doi": ""
+ },
+ "2511.04228": {
+  "title": "REMIND: Input Loss Landscapes Reveal Residual Memorization in Post-Unlearning LLMs",
+  "authors": [
+   "Liran Cohen",
+   "Yaniv Nemcovesky",
+   "Avi Mendelson"
+  ],
+  "published": "2025-11-06T09:58:19Z",
+  "updated": "2025-11-06T09:58:19Z",
+  "journal_ref": "",
+  "comment": "Pre-print version under review",
+  "doi": ""
+ },
+ "2512.05648": {
+  "title": "Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs",
+  "authors": [
+   "Igor Shilov",
+   "Alex Cloud",
+   "Aryo Pradipta Gema",
+   "Jacob Goldman-Wetzler",
+   "Nina Panickssery",
+   "Henry Sleight",
+   "Erik Jones",
+   "Cem Anil"
+  ],
+  "published": "2025-12-05T11:48:37Z",
+  "updated": "2025-12-05T11:48:37Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2602.18505": {
+  "title": "Suppression or Deletion: A Restoration-Based Representation-Level Analysis of Machine Unlearning",
+  "authors": [
+   "Yurim Jang",
+   "Jaeung Lee",
+   "Dohyun Kim",
+   "Jaemin Jo",
+   "Simon S. Woo"
+  ],
+  "published": "2026-02-18T07:46:30Z",
+  "updated": "2026-02-18T07:46:30Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2606.18322": {
+  "title": "SAE Interventions are Unreliable: Post-Intervention Recovery of Suppressed Behavior",
+  "authors": [
+   "Mingyue Cui",
+   "Linghui Shen",
+   "Xingyi Yang"
+  ],
+  "published": "2026-06-16T15:04:17Z",
+  "updated": "2026-06-16T15:04:17Z",
+  "journal_ref": "",
+  "comment": "Code: https://github.com/Mingyuee88/sae-post-intervention-recovery, Project page: https://mingyuee88.github.io/sae-post-intervention-recovery/",
+  "doi": ""
+ },
+ "2512.22877": {
+  "title": "M-ErasureBench: A Comprehensive Multimodal Evaluation Benchmark for Concept Erasure in Diffusion Models",
+  "authors": [
+   "Ju-Hsuan Weng",
+   "Jia-Wei Liao",
+   "Cheng-Fu Chou",
+   "Jun-Cheng Chen"
+  ],
+  "published": "2025-12-28T10:58:36Z",
+  "updated": "2025-12-28T10:58:36Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2605.14309": {
+  "title": "ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition",
+  "authors": [
+   "Shen Lin",
+   "Jing Lin",
+   "Junhao Dong",
+   "Piotr Koniusz",
+   "Li Xu"
+  ],
+  "published": "2026-05-14T03:22:12Z",
+  "updated": "2026-05-15T04:01:43Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2605.15138": {
+  "title": "Forgetting That Sticks: Quantization-Permanent Unlearning via Circuit Attribution",
+  "authors": [
+   "Saisab Sadhu",
+   "Pratinav Seth",
+   "Vinay Kumar Sankarapu"
+  ],
+  "published": "2026-05-14T17:44:10Z",
+  "updated": "2026-05-14T17:44:10Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2608.10985": {
+  "title": "PEAK: Precise and Persistent Concept Erasure via k-Sparse Autoencoders",
+  "authors": [
+   "Man Jiang",
+   "Ouxiang Li",
+   "Weibao Xue",
+   "Zhenhua Tang",
+   "Yuan Wang",
+   "Shuo Wang",
+   "Yanbin Hao"
+  ],
+  "published": "2026-08-11T14:38:01Z",
+  "updated": "2026-08-11T14:38:01Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2608.11408": {
+  "title": "Measure, Don't Optimize: Forecasting Recovery in LLM Unlearning",
+  "authors": [
+   "Zirui Song",
+   "Huaxing Liu",
+   "Xiang Wang",
+   "Shuai Li",
+   "Xinye Li",
+   "Lang Gao",
+   "Jinghui Zhang",
+   "Zheng Lu",
+   "Fengxian Ji",
+   "Xiaojun Chang",
+   "Xiuying Chen"
+  ],
+  "published": "2026-08-11T20:16:20Z",
+  "updated": "2026-08-11T20:16:20Z",
+  "journal_ref": "",
+  "comment": "In processing",
+  "doi": ""
+ },
+ "2609.34442": {
+  "title": "Making LLMs Truly Forget: Deep Unlearning by Searching, Selecting, and Severing Knowledge Paths",
+  "authors": [
+   "Jialu Wang",
+   "Peizhi Niu",
+   "Haoteng Yin",
+   "Hans Hao-Hsun Hsu",
+   "Pan Li",
+   "Rongzhe Wei"
+  ],
+  "published": "2026-09-28T06:59:47Z",
+  "updated": "2026-09-28T06:59:47Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2610.05601": {
+  "title": "Your Unlearning Gives You Away: Identifying Erased Concepts in Diffusion Models",
+  "authors": [
+   "Kaiyuan Deng",
+   "Yuchen Li",
+   "Yang Xiao",
+   "Bo Hui",
+   "Geng Yuan",
+   "Xiaolong Ma"
+  ],
+  "published": "2026-10-04T23:12:01Z",
+  "updated": "2026-10-04T23:12:01Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2610.05401": {
+  "title": "No Concept Escapes the Audit: Auditing-Aware Unlearning for Verifiable Concept Erasure in Diffusion Models",
+  "authors": [
+   "Kaiyuan Deng",
+   "Yuchen Li",
+   "Gen Li",
+   "Yang Xiao",
+   "Geng Yuan",
+   "Xiaoyong Yuan",
+   "Bo Hui",
+   "Xiaolong Ma"
+  ],
+  "published": "2026-10-04T17:37:49Z",
+  "updated": "2026-10-11T20:57:56Z",
+  "journal_ref": "",
+  "comment": "",
+  "doi": ""
+ },
+ "2610.03502": {
+  "title": "Certified Mechanistic Edits: Behavioral Guarantees for Skill Removal and Preservation",
+  "authors": [
+   "Md Sazid Uddin",
+   "Md. Khairul Alam Mazumder",
+   "M. F. Mridha"
+  ],
+  "published": "2026-10-02T16:01:23Z",
+  "updated": "2026-10-02T16:01:23Z",
+  "journal_ref": "",
+  "comment": "12 pages, 6 figures, 4 tables",
+  "doi": ""
+ }
+}

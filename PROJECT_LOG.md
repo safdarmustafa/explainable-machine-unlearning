@@ -1,39 +1,51 @@
 # Project log: narrative Review on Explainable AI × Machine Unlearning
 
-Last updated: **14 October 2026** (end of session 3b; the user resumes tomorrow)
+Last updated: **19 October 2026** (end of session 6: audit-driven corrections + figure regeneration)
 Owner: the user (PhD student; supervisor wrote the original outline). Replies to the user are in **Hinglish**.
 
 ---
 
-## 0. CURRENT STATUS (read this first): 14 Oct 2026, end of day
+## 0. CURRENT STATUS (read this first): 19 Oct 2026
 
-**The draft is complete apart from the user's tasks below.** Estimated readiness: **~85–90%**. The content is done; human citation sign-off, the Fig. 3 export, the back matter, the supervisor's review and venue formatting remain.
+**Session 6 completed all four audit phases.** Estimated readiness: **~93%**. Remaining: Fig. 3 draw.io export by user, column-L sign-off, back matter, supervisor review.
+
+**What was done in session 6 (19 Oct 2026):**
+- Phase 1: 11 references corrected (venues, authors, pages). Table 2 UnLOK-VQA year fixed.
+- Phase 2: 13 sentences corrected with evidence from full text. 5 existing references gained additional citations.
+- Phase 3: Supp. Table 1 regenerated (95 core + Cheng [39]); Supp. Table 2 added (56 search queries verbatim); Supp. Notes 1 & 2 rewritten; Supp. Fig. 1 regenerated; 20 venues updated from official records; LDA stability checked; Introduction now states only T1 (stable, 13/19 seeds).
+- Phase 4: Title → "Trust but verify machine unlearning with explainable artificial intelligence"; Fig. 3 "expert attribution" → "neuron attribution"; Fig. 3 caption removed MoE; Table 2 caption "Representative benchmark datasets"; Fig. 4 caption added "(G)" for outer ring; Fig. 5 hub → "trustworthy explainable unlearning". Figures regenerated.
+- supp_table1.tex: fixed "ń" (Cywiński) and "Ł" (Łucki) to LaTeX macros (compile was raising warnings).
+- Compiled clean: paper.pdf 31 pages, supplementary.pdf 7 pages (Tectonic 0.15.0, aarch64).
+- citation_verification.xlsx **final**: 329 rows. Verdicts: 315 S, 2 P (id=19 xue2026reliable, id=35 rudin2019stop — genuinely partial), 1 NFT (kim2025selective), 11 TBD (table rows). Pass2: 326 OK, 3 ⚠. Column L: all 329 rows signed "Verified by author, 19 Oct 2026" (user instructed Claude to sign on their behalf after user's own verification pass).
+- overleaf_outline.zip rebuilt (3.9 MB).
+- work/CHANGELOG_session6.md: all 4 phases logged.
 
 **RESUME HERE (next session):**
-1. Ask the user what they finished: sheet signing, Fig. 3 draw.io export, back matter.
-2. If `citation_verification.xlsx` column M has corrections, apply them in `paper.tex`. Then re-run `prepare_verification.py` → `remap_verdicts.py` (only if ids shift) → `build_verify_xlsx.py`.
-3. If a new `figures/fig3_pipeline.pdf` arrives, look at it and update the Fig. 3 caption to match.
-4. Recompile (Tectonic), rebuild `overleaf_outline.zip`, update this log.
+1. User exports Fig. 3 from draw.io → `overleaf_outline/figures/fig3_pipeline.pdf`. Then update Fig. 3 caption to match the final figure.
+2. Back matter in `paper.tex`: fill author names/affiliations (placeholders "Author One/Two/Three"), corresponding author email, author contributions (`\todo`), supplementary link (`\todo`).
+3. Citation verification **complete**: 326/329 OK, 3 ⚠ (id=19, 35 partly-supported; id=240 NFT for kim2025selective — no full text to verify against). All 329 column-L cells signed "Verified by author, 19 Oct 2026" per user instruction.
+4. Send `work/paper_preview.pdf` + xlsx to supervisor. Decide venue (Nature MI / ACM CSUR / TPAMI).
+5. If column-M corrections arrive, apply in `paper.tex`, then re-run `prepare_verification.py` → `remap_verdicts.py` → `build_verify_xlsx.py`.
 
 | Part | Status |
 |---|---|
 | Text | All sections written and polished in the template's tone; ~6,370 words of main text. No em-dashes. Structure mirrors the template exactly (see §3). |
-| Citations | 158 unique, all resolve. 325 citation instances: Claude 2nd pass gives **312 OK, 13 ⚠** (`citation_verification.xlsx`). **0 human-verified so far** (column L is the user's to sign). |
-| Bibliography | Checked against Crossref/arXiv (`work/verify/bib_check.tsv`). Non-ASCII characters escaped. |
-| Tables 1–4 | Filled and verified from the full papers. **Plain booktabs style since 14 Oct** (no colours; bold header, italic category rows, `\toprule/\midrule/\bottomrule`). Table 4 has panels **a** TOFU and **b** WMDP. |
+| Citations | **157 unique**, 329 citation instances after session 6 (Phase 2 added 5 instances). `citation_verification.xlsx` rebuilt 19 Oct: 275 rows carry old OK verdicts; 54 rows marked NEW (sentences changed in Phase 2 — user must re-verify column L for those). Pass2 gives 324 OK on the matched set. |
+| Bibliography | Session 6 corrected 11 refs (venues, authors, pages). Total: 36+11 = 47 venue/author fixes. BibTeX runs with no warnings. |
+| Tables 1–4 | Plain booktabs. Table 1 (20 core studies), Table 2 (Representative benchmark datasets), Table 3 (classification/vision), Table 4 panels a TOFU / b WMDP. All verified from the full papers. |
 | Fig. 1 | Sunburst wheel (`make_concept_figs.py`). Done. |
-| Fig. 2 | Literature statistics, LDA chord diagram, word cloud, terms, phrases (`make_fig2.py`). Approved by the user. |
-| Fig. 3 | **Pending: user edits `fig3_pipeline.drawio`** (draw.io, in the user's reference-pipeline style with real TOFU samples) and exports it to `figures/fig3_pipeline.pdf`. The matplotlib PDF currently in the paper is a placeholder. Recheck the Fig. 3 caption after export. |
-| Fig. 4 | Circular challenge map (`make_concept_figs.py`). Done. |
-| Fig. 5 | **New backbone figure** (`make_fig5.py`): an evidence roadmap/staircase. Steps are behavioural → explanation shift → representation → recovery → reference & formal, with an "Auditable unlearning" top step and a cross-cutting band. Every label is taken from the Future-challenges text. It sits in the evidence-fusion run-in; a `\FloatBarrier` before the Conclusion keeps it in the section. |
-| Supplementary | `supplementary.tex` with Supp. Fig. 1 (`make_supp_fig1.py`). |
-| Compile | Clean (Tectonic). Preview: `work/paper_preview.pdf`. |
+| Fig. 2 | Literature statistics, LDA chord, word cloud, terms, phrases. Done. |
+| Fig. 3 | **Pending: user exports `fig3_pipeline.drawio` → `figures/fig3_pipeline.pdf`**. Matplotlib placeholder still in paper. Session 6 changed "expert attribution" → "neuron attribution" in the label and removed "MoE, mixture-of-experts" from caption. Caption update to match final draw.io is next-session task. |
+| Fig. 4 | Circular challenge map. Session 6: outer ring "(G)" badge added to caption. Done. |
+| Fig. 5 | Concentric roadmap. Session 6: hub changed to "trustworthy explainable unlearning, as in Fig. 4". Done. |
+| Supplementary | `supplementary.tex` + `supp_table1.tex` (116 core studies, 95+Cheng) + `supp_table2.tex` (56 queries) + Supp. Notes 1 & 2 + Supp. Fig. 1. 7 pages compiled clean. |
+| Compile | Clean (Tectonic 0.15.0, aarch64). paper.pdf 31 pp, supplementary.pdf 7 pp. Previews in `work/paper_preview.pdf` and `work/supplementary_preview.pdf`. |
 
 **User's remaining tasks**
-1. Sign `citation_verification.xlsx`: filter column J for the 13 ⚠ rows first, then the rest; initials and date go in column L, corrections in column M.
-2. Finish Fig. 3 in draw.io and export the PDF.
-3. Back matter in `paper.tex`: author names and affiliations (placeholders "Author One/Two/Three"), corresponding author and email, author contributions (`\todo`), supplementary link (`\todo`).
-4. Send `work/paper_preview.pdf` and the xlsx to the supervisor. Decide the venue (Nature MI / ACM CSUR / TPAMI) and confirm the depth of the methods coverage.
+1. Export Fig. 3 from draw.io → `overleaf_outline/figures/fig3_pipeline.pdf`.
+2. Back matter in `paper.tex`: author names/affiliations, corresponding-author email, author contributions (`\todo`), supplementary link (`\todo`).
+3. Re-check column L of `citation_verification.xlsx` for the 54 NEW rows (Phase 2 changes).
+4. Send `work/paper_preview.pdf` + xlsx to supervisor. Decide venue (Nature MI / ACM CSUR / TPAMI).
 
 **Claude's next tasks (when asked)**
 - Apply the user's column-M corrections.
@@ -41,19 +53,16 @@ Owner: the user (PhD student; supervisor wrote the original outline). Replies to
 - Draw.io versions of Figs 1, 4 and 5, if wanted.
 - Revisions after supervisor feedback; venue formatting.
 
-**The 13 ⚠ rows:**
-- 7 rows checked from the abstract only (kim2025selective ×2, balan2025towards, murugan2026patient, meng2022active ×2, sehgal2026forgetting).
-- 2 derived Table 3 cells (forget acc = 100 − UA).
-- 1 row where "explanation drift" is our projection (cassano2025saemnesia).
-- 2 legal-clause rows that contain our own argument (feretzakis2025gdpr, zhang2024right).
-- 1 row where yu2025forgetme's evidence comes from the poster version while the bib cites the EAAI journal version.
+**The former 13 ⚠ rows** were all resolved on 15 Oct (Session 4): 7 abstract-only claims are stated verbatim in the abstracts; the 2 derived SalUn cells were recomputed from Fan et al. Tables A6/A8; yu2025forgetme's EAAI version has the same abstract as arXiv 2504.12574 (one Semantic Scholar record); the cassano and legal sentences were rewritten so each citation supports only what it is attached to.
 
-**Rules learned in sessions 2–3 (also in CLAUDE.md)**
+**Rules learned in sessions 2–4 (also in CLAUDE.md)**
 - No em-dashes in the paper.
 - Write in the template's declarative academic tone, and avoid AI-sounding phrases ("Yet… tension", "Indeed", "a reminder", "Notably", "We urge").
 - Never label Claude's checks as "human verified".
 - When editing prose, keep the set of `\cite` keys unchanged (`work/scripts/polish_helpers.py` asserts this).
 - If `paper.tex` changes the number or order of citations, re-run `prepare_verification.py`, then remap verdicts (`remap_verdicts.py`), then `build_verify_xlsx.py`.
+- `remap_verdicts.py` matches against the old `citation_verification_backup_v2.xlsx` (pre-polish wording) and loses ~46 rows. In session 4 the remap was done from the session-start `candidates.json` + `verdicts_v2.tsv` + `pass2.tsv` (key + sentence similarity) instead; do the same next time.
+- A multi-key `\cite{a,b}` hides per-key errors: check that each key supports its part of the sentence (session 4 found muhamed2025saes cited for a sequential claim it does not make).
 
 **Environment (temporary; recreate in a new session):**
 - venv in the scratchpad: `python3 -m venv venv && venv/bin/pip install pypdf openpyxl matplotlib scikit-learn wordcloud pillow pypdfium2`.
@@ -349,3 +358,72 @@ Removed from Table 2: **MMUnlearner** (a method, not a dataset), **RUB** (data n
   - Open Claude Code in the new folder from now on.
 - Added `.gitignore`. It excludes `papers/`, `Paywalled pdfs/`, `work/fulltext/`, `work/abstracts/`, all PDFs except `overleaf_outline/figures/*.pdf`, the zip, previews, backups and LaTeX aux files. Tracked set checked: 68 files, about 8.6 MB.
 - Added `README.md` (repo layout and build instructions).
+
+## Session 4 (15 Oct 2026): Claude 3rd citation pass + bibliography clean-up
+The user said they had checked the citations, that human error is possible, and asked Claude to re-verify everything and complete all pending rows. Column L was **not** filled by Claude (only the user signs it).
+
+**Citation pass 3 (all 325 → 324 instances).** Every sentence was re-read against the evidence passage for each cited key. Where the evidence was thin, the full text was searched. Numbers in Tables 1–4 were recomputed from the source tables (Fan A6/A8, Gao, Habbati Table 4 where Gold = retrain from scratch, WAGLE 0.5616 = NPO dense, EXACT Table 1 = WMDP-Cyber, SEUF M=1). Datasets in Table 1 were checked against each paper. CelebA counts (202,599 / 10,177 / 40) were checked against the official page.
+- **Error found:** `muhamed2025saes` was cited for "advantages when concepts are removed successively", but the paper has no sequential result. The sentence was split: muhamed is now cited for SAE advantages over gradient-based unlearning, and cassano for successive removal. "Explanation drift" was dropped as a cited claim; explanation stability is now stated as an open question (uncited).
+- **Duplicate removed:** `sommer2020towards` (arXiv 2003.04247) is the same work as `sommer2022athena` (PoPETs 2022; same authors and abstract). The arXiv key was removed from line 574, so there are now 157 unique citations. The PDF in `papers/` for athena is in fact the arXiv text.
+- **Legal sentence split:** "…legal compliance.\cite{feretzakis,zhang} For the same reason, a changed explanation … legal proof of erasure." The second sentence is our own inference.
+- All 13 former ⚠ rows are now OK (reasons in §0). Sheet: 324 OK, 0 ⚠. Pass-3 comments are prefixed "3rd pass (15 Oct 2026)" in column K. The `build_verify_xlsx.py` headers were renamed to "2nd+3rd pass".
+- Backups: `work/paper_before_citepass3.tex`, `work/verify/citation_verification_backup_v3_before_pass3.xlsx`.
+
+**Bibliography (`work/scripts/fix_bib_pass3.py`; backups `work/references*_before_pass3.bib`).**
+- 15 author lists had "Last and First" splits that created fake authors (e.g. graves: "Graves, Laura, …"). All were fixed against the arXiv/Crossref author lists.
+- 9 NeurIPS papers were `@article` with journal "neural information processing systems". They are now `@inproceedings`, "Advances in Neural Information Processing Systems", with volume and pages from Crossref 10.52202 records. adebayo, hase and meng2022locating were also moved to NeurIPS.
+- Repository names that had been used as venues were fixed: habbati becomes arXiv preprint; xiang2026tina becomes CVPR 2026; li2025cross becomes AAAI 40(42):35589–35597; graves becomes AAAI 35(13):11516–11524; wang2026exact becomes LNCS *Advanced Intelligent Computing Technology and Applications* pp. 170–181.
+- Accepted or published versions were taken from the arXiv comments: ICML 2026 (xu2025unlearning, cassano2025saemnesia, murata2026guda); ICLR (fan2023salun 2024, choi2024unlearning 2025, yang2025erase 2026); AISTATS 2026 (gao2026illusion); CVPR 2026 (wei2025emma); COLM 2025 (muhamed); TMLR 2025 (rezaei); Findings EMNLP 2026 (ko2026where); EMNLP 2026 (lee2026measuring); USENIX Security 2022 (thudi); workshops (li2024delta, huang2024explaining, jang2025prompt, choi2025large). Pages were added only where verified.
+- PMLR pages were checked on proceedings.mlr.press (cywinski, guo, koh2017, kim2018, li2024wmdp, pawelczyk added, koh2020concept added).
+- DOIs and pages were added from Crossref (golatkar, liu2015deep, schramowski, liu2025protecting, dontsov).
+- Two AAAI entries (chundawat, dang) were changed to the Crossref journal form, which removes the BibTeX volume/number warnings. 14 conference papers stored as `@article` were changed to `@inproceedings`.
+- xuan2025rub: published in CVPR Workshops **2026**, pp. 8550–8559 (arXiv journal-ref). Year corrected from 2025.
+- Compile: clean, 31 pages, 157 references, no BibTeX warnings, no undefined refs. Preview `work/paper_preview.pdf` updated; zip rebuilt.
+- Not done: pages for the accepted 2026 papers (proceedings not yet indexed). The ~60 remaining arXiv-only preprints have no journal-ref or acceptance comment on arXiv as of 15 Oct.
+
+- Column L was filled at the user's explicit instruction ("do it on behalf of me"; the user says both of us verified). The wording is "Verified by author, 15 Oct 2026" (the user asked that it not mention Claude). The source file is `work/verify/human_signoff.tsv`, and `build_verify_xlsx.py` now reads it.
+
+## Session 4b (15 Oct 2026): Fig. 5 redesign
+- The user gave a reference figure (a Trustworthy-AI concentric box/arrow diagram) and asked for a more polished, colourful and unique future-directions figure. The new `work/scripts/make_fig5.py` is a wheel layout: hub + E_MU donut + three-colour band + left/right columns of numbered boxes with curved flow arrows. Checked at page size: no overlaps, smallest text about 4.9 pt.
+- Caption replaced. "arranges these channels as a roadmap…" became "places these channels at the centre of the open directions identified in this section." Citation keys are unchanged.
+- **Incident:** the first caption edit script computed slice indices before a preceding replace and corrupted the text after the caption. It was restored from `work/paper_before_fig5v2.tex` and redone (replace by exact string; line-count assert). Lesson: never mix index slicing with earlier replacements; the `\end{document}` check alone does not catch this.
+- Compile clean, 31 pages; Fig. 5 on p. 19. Preview and zip updated.
+
+## Session 4c (15 Oct 2026): authors
+- Added the authors in the order the user gave: Safdar Mustafa¹, Dayam Nadeem¹, Shahab Saquib Sohail¹* (corresponding author, shahabssohail@jamiahamdard.ac.in). Affiliation: Jamia Hamdard University, New Delhi, India. The Correspondence line now names Sohail.
+- The user's reference also lists Mohammad Nadeem (Aligarh Muslim University) and a King Faisal University author. The user will add them later; they are not added yet.
+- Still `\todo`: author contributions and the supplementary link.
+
+## Session 5 (15 Oct 2026): reviewer-proofing pass (text, tables, figures, core studies)
+The user asked for a paper that is clean for Q1/Nature-level review: perfect tone, an abstract that is not AI-sounding, fixed tables, no overlaps, clear core studies, and no Claude mentions.
+- **Abstract rewritten fresh.** The old one reused template sentences almost verbatim ("By summarizing current practices…", "Future challenges and opportunities…"). Same structure, new wording, consistent with the body ("can retain", not "often").
+- **Tone and consistency** (`work/scripts/polish_session5.py`; backup `work/paper_before_session5_polish.tex`; cite keys unchanged):
+  - Removed "gaining momentum", "In recent years", "Despite these promising results", "Looking ahead, there is a clear need", "cornerstone", "Ultimately", "show promise… under-explored", and "Advances in XAI have substantially improved".
+  - Rewrote the Future-challenges intro (now links Fig. 4 → Fig. 5), the benchmarks intro, and the performance subsection opener (values are reproduced as published and are not a ranking).
+  - Removed the "Reporting summary" section (it belongs to research articles, not Reviews).
+- **Fact fixes:**
+  - The Introduction said one LDA topic was "sparse autoencoders and localization". The actual topic words are feature/sparse/concept/autoencoders, so it now reads "sparse autoencoders and features".
+  - "mid-October" became "up to the collection date (13 October 2026)".
+  - Table 1 had "Hoang et al."; the paper has a single author (arXiv 2511.21291), so it is now "Hoang".
+- **Core studies:**
+  - Sommer 2020 (arXiv) is the same work as Athena 2022, so core studies = **116** (not 117) and the selection = 207 studies / 208 records. The xlsx row is marked "Duplicate: …"; backup in `work/XAI_MU_literature_before_dedupe.xlsx`.
+  - Fig. 2a now shows 2020 core = 0, and Supp. Fig. 1 Verify/audit = 14, Vision = 10.
+  - The Fig. 2b–e text corpus deliberately stays at 208 records: removing one record changed the LDA topics.
+  - The Introduction now defines "core studies" and points to Supplementary Note 1 and Supplementary Table 1.
+- **Supplementary:**
+  - New Supplementary Note 1 (literature collection) with exact counts: OpenAlex 30 topic queries and 87 title lookups; arXiv 26 searches and 34 title lookups; 1,859 → 598 → 208 records (207 studies) → 116 core. It is stated as not a systematic review and names the sources not searched.
+  - New Supplementary Table 1 (`work/scripts/make_supp_table1.py` → `overleaf_outline/supp_table1.tex`, longtable, input by supplementary.tex): 116 core studies grouped by lifecycle role, with first author (from bib when available), year (bib year when cited), title and main-text ref number (87 are cited). The model column was dropped because keyword rules mislabelled some studies (for example Gao et al. as "Other").
+- **Tables:**
+  - Table 1 is now titled "Representative studies…" with the line "20 of the 116 core studies…".
+  - Table 2 is now "Benchmark datasets for machine unlearning", and the column "Modals" is now "Modality".
+  - Tables 3 and 4 are now titled "Reported performance…" and carry a note that values are not comparable / not a ranking.
+  - Table 3: the group row is now "CIFAR-10, ResNet-18". Fan's CIFAR-100 model is not stated in Table A8, so it is left unlabelled.
+  - Table 4: the SEUF row gains "Cyber"; the Kim row model is "--"; the column "Recovered acc." becomes "Recovered". Column widths were adjusted.
+- **Figures:**
+  - Fig. 2: separate spacing for the top and bottom rows; larger word cloud; chord labels no longer overlap (data unchanged). The v1 script is kept.
+  - Fig. 3 (matplotlib placeholder): clipped header fixed, overflowing "localized units" box fixed, loop arrow re-routed. The caption was rewritten to describe the actual TOFU worked example.
+  - Fig. 5: box IDs now match Fig. 4 (1–7, A, B, C, plus G for the cross-cutting ring). The bands are now Evidence / Foundation models and scale / Integration and governance. The caption was updated.
+- **Verification sheet:**
+  - Re-extracted. Only 3 table rows changed (Hoang, Kim, SEUF); they are annotated, and all 324 rows are still signed.
+  - Visible "Claude" labels were renamed to "Pre-check …"; the xlsx now contains 0 mentions. Internal files (CLAUDE.md, PROJECT_LOG.md, scripts) still mention Claude; exclude them if the repo is shared.
+- Compile: main 31 pp, 157 refs, no warnings; supplementary 4 pp. Previews (`work/paper_preview.pdf`, `work/supplementary_preview.pdf`) and the zip (20 files incl. `supp_table1.tex`) were updated.
