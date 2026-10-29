@@ -19,7 +19,7 @@
 \usepackage{placeins}
 \usepackage{enumitem}
 \usepackage{lineno}
-\usepackage[super,sort&compress,comma]{natbib}
+\usepackage[numbers,sort&compress,square]{natbib}
 \usepackage[hidelinks]{hyperref}
 \setlist{nosep,leftmargin=*}
 \linenumbers
@@ -36,11 +36,11 @@
 \title{\textbf{Trust but verify machine unlearning\\with explainable artificial intelligence}}
 \author{%
 \begin{tabular}{ccc}
-\textbf{Safdar Mustafa} & \textbf{Dayam Nadeem} & \textbf{Shahab Saquib Sohail}$^{*}$ \\[3pt]
-\textbf{Jamia Hamdard University} & \textbf{Jamia Hamdard University} & \textbf{Jamia Hamdard University} \\[2pt]
+\textbf{Safdar Mustafa} & \textbf{Dayam Nadeem} & \textbf{Shahab Saquib Sohail}$^{*}$ \\[2pt]
+Jamia Hamdard University & Jamia Hamdard University & Jamia Hamdard University \\[1pt]
+\small New Delhi, India & \small New Delhi, India & \small New Delhi, India \\[3pt]
 \texttt{\small safdarmustafa01@gmail.com} & \texttt{\small dayam8696@gmail.com} & \texttt{\small shahabssohail@jamiahamdard.ac.in}
-\end{tabular}\\[6pt]
-\small New Delhi, India \hspace{3.5cm} New Delhi, India \hspace{3.2cm} New Delhi, India\\[2pt]
+\end{tabular}\\[4pt]
 \small $^{*}$Corresponding author}
 \date{}
 
@@ -728,30 +728,30 @@ $^{\dagger}$Formal mathematical certification; no empirical benchmark evaluation
 \hd{Core XAI method} & \hd{Unlearning target} & \hd{Dataset} & \hd{Model} & \hd{Out.} & \hd{Rep.} & \hd{Rec.} & \hd{Reference} \\
 \midrule
 \multicolumn{8}{l}{\grp{Explainability-guided unlearning}} \\
-Gradient localization & Memorized paragraphs & The Pile & LLM & $\checkmark$ & -- & -- & Stoehr et al.\cite{stoehr2024localizing} \\
-Expert attribution & Hazardous knowledge & WMDP, RWKU & MoE LLM & $\checkmark$ & -- & $\checkmark$ & Zhuang et al.\cite{zhuang2025seuf} \\
-Causal expert tracing & Hazardous knowledge & WMDP & MoE LLM & $\checkmark$ & -- & $\checkmark$ & Wang et al.\cite{wang2026exact} \\
-Causal tracing, Fisher overlap & Identity & MLLMU-Bench, ReMem & MLLM & $\checkmark$ & -- & $\checkmark$ & Ko et al.\cite{ko2026where} \\
-Weight saliency & Classes, concepts & CIFAR, I2P & CNN, diffusion & $\checkmark$ & -- & -- & Fan et al.\cite{fan2023salun} \\
-Weight attribution & Knowledge & TOFU, WMDP, WHP & LLM & $\checkmark$ & -- & -- & Jia et al.\cite{jia2024wagle} \\
-Circuit discovery & Hazardous knowledge & WMDP, PKU-SafeRLHF & LLM & $\checkmark$ & -- & -- & Chen et al.\cite{chen2025clue} \\
-SAE features & Concepts, styles & UnlearnCanvas & Diffusion & $\checkmark$ & -- & -- & Cywi\'nski \& Deja\cite{cywinski2025saeuron} \\
-SAE features & Hazardous knowledge & WMDP-Bio & LLM & $\checkmark$ & -- & -- & Farrell et al.\cite{farrell2024applying} \\
+Gradient localization & Memorized paragraphs & The Pile & LLM & $\checkmark$ & -- & -- & \cite{stoehr2024localizing} \\
+Expert attribution & Hazardous knowledge & WMDP, RWKU & MoE LLM & $\checkmark$ & -- & $\checkmark$ & \cite{zhuang2025seuf} \\
+Causal expert tracing & Hazardous knowledge & WMDP & MoE LLM & $\checkmark$ & -- & $\checkmark$ & \cite{wang2026exact} \\
+Causal tracing, Fisher overlap & Identity & MLLMU-Bench, ReMem & MLLM & $\checkmark$ & -- & $\checkmark$ & \cite{ko2026where} \\
+Weight saliency & Classes, concepts & CIFAR, I2P & CNN, diffusion & $\checkmark$ & -- & -- & \cite{fan2023salun} \\
+Weight attribution & Knowledge & TOFU, WMDP, WHP & LLM & $\checkmark$ & -- & -- & \cite{jia2024wagle} \\
+Circuit discovery & Hazardous knowledge & WMDP, PKU-SafeRLHF & LLM & $\checkmark$ & -- & -- & \cite{chen2025clue} \\
+SAE features & Concepts, styles & UnlearnCanvas & Diffusion & $\checkmark$ & -- & -- & \cite{cywinski2025saeuron} \\
+SAE features & Hazardous knowledge & WMDP-Bio & LLM & $\checkmark$ & -- & -- & \cite{farrell2024applying} \\
 \midrule
 \multicolumn{8}{l}{\grp{Explainability-based verification}} \\
-Attribution maps & Data subsets & LTD thermal imaging & CNN & $\checkmark$ & -- & -- & Vidal et al.\cite{vidal2025verifying} \\
-Attribution shift, graph edit distance & Nodes, edges & Cora, Citeseer, PubMed, Coauthor & GNN & $\checkmark$ & -- & -- & Ahsan et al.\cite{ahsan2026forget} \\
-Grad-CAM attention ratio & Backdoor triggers & CIFAR-10 & CNN & $\checkmark$ & -- & -- & Hoang\cite{hoang2025illuminating} \\
-Linear probes & Classes & CIFAR, Tiny-ImageNet & CNN, ViT & $\checkmark$ & $\checkmark$ & -- & Gao et al.\cite{gao2026illusion} \\
-SAE restoration & Classes & CIFAR-10, ImageNette & ViT & -- & $\checkmark$ & -- & Jang et al.\cite{jang2026suppression} \\
-Information decomposition & Knowledge & TOFU, MUSE & LLM & -- & $\checkmark$ & $\checkmark$ & Goel et al.\cite{goel2026auditing} \\
-Activation patching & Knowledge & TOFU & LLM & -- & $\checkmark$ & -- & Lee et al.\cite{lee2026measuring} \\
+Attribution maps & Data subsets & LTD thermal imaging & CNN & $\checkmark$ & -- & -- & \cite{vidal2025verifying} \\
+Attribution shift, graph edit distance & Nodes, edges & Cora, Citeseer, PubMed, Coauthor & GNN & $\checkmark$ & -- & -- & \cite{ahsan2026forget} \\
+Grad-CAM attention ratio & Backdoor triggers & CIFAR-10 & CNN & $\checkmark$ & -- & -- & \cite{hoang2025illuminating} \\
+Linear probes & Classes & CIFAR, Tiny-ImageNet & CNN, ViT & $\checkmark$ & $\checkmark$ & -- & \cite{gao2026illusion} \\
+SAE restoration & Classes & CIFAR-10, ImageNette & ViT & -- & $\checkmark$ & -- & \cite{jang2026suppression} \\
+Information decomposition & Knowledge & TOFU, MUSE & LLM & -- & $\checkmark$ & $\checkmark$ & \cite{goel2026auditing} \\
+Activation patching & Knowledge & TOFU & LLM & -- & $\checkmark$ & -- & \cite{lee2026measuring} \\
 \midrule
 \multicolumn{8}{l}{\grp{Integrated explainability across the lifecycle}} \\
-Mechanistic localization & Facts & CounterFact, Sports Facts & LLM & $\checkmark$ & -- & $\checkmark$ & Guo et al.\cite{guo2024mechanistic} \\
-Circuits & Samples & TOFU & LLM & $\checkmark$ & -- & -- & Cheng et al.\cite{cheng2026mechanistic} \\
-Neuron attribution & Knowledge & TOFU & LLM & $\checkmark$ & -- & $\checkmark$ & Yang et al.\cite{yang2025erase} \\
-Circuit certification & Skills & -- & Transformer & \multicolumn{3}{c}{Formal$^{\dagger}$} & Uddin et al.\cite{uddin2026certified} \\
+Mechanistic localization & Facts & CounterFact, Sports Facts & LLM & $\checkmark$ & -- & $\checkmark$ & \cite{guo2024mechanistic} \\
+Circuits & Samples & TOFU & LLM & $\checkmark$ & -- & -- & \cite{cheng2026mechanistic} \\
+Neuron attribution & Knowledge & TOFU & LLM & $\checkmark$ & -- & $\checkmark$ & \cite{yang2025erase} \\
+Circuit certification & Skills & -- & Transformer & \multicolumn{3}{c}{Formal$^{\dagger}$} & \cite{uddin2026certified} \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -939,28 +939,28 @@ Year, year of first public release; Ref., reference.}
 \hd{Database} & \hd{Year} & \hd{Number of samples} & \hd{Modality} & \hd{Assessment metric(s)} & \hd{\scriptsize Database link} & \hd{Ref.} \\
 \midrule
 \multicolumn{7}{l}{\grp{Image classification}} \\
-CIFAR-10 (class and sample unlearning) & 2009 & 60,000 images; 10 classes & Image & Forget, retain and test accuracy; MIA & \url{https://www.cs.toronto.edu/~kriz/cifar.html} & \citenum{krizhevsky2009learning} \\
-CIFAR-100 (class and sample unlearning) & 2009 & 60,000 images; 100 classes & Image & Forget, retain and test accuracy; MIA & \url{https://www.cs.toronto.edu/~kriz/cifar.html} & \citenum{krizhevsky2009learning} \\
-CelebA (identity and attribute unlearning) & 2015 & 202,599 images; 10,177 identities; 40 attributes & Image & Identity and attribute accuracy & \url{https://mmlab.ie.cuhk.edu.hk/projects/CelebA.html} & \citenum{liu2015deep} \\
+CIFAR-10 (class and sample unlearning) & 2009 & 60,000 images; 10 classes & Image & Forget, retain and test accuracy; MIA & \url{https://www.cs.toronto.edu/~kriz/cifar.html} & \cite{krizhevsky2009learning} \\
+CIFAR-100 (class and sample unlearning) & 2009 & 60,000 images; 100 classes & Image & Forget, retain and test accuracy; MIA & \url{https://www.cs.toronto.edu/~kriz/cifar.html} & \cite{krizhevsky2009learning} \\
+CelebA (identity and attribute unlearning) & 2015 & 202,599 images; 10,177 identities; 40 attributes & Image & Identity and attribute accuracy & \url{https://mmlab.ie.cuhk.edu.hk/projects/CelebA.html} & \cite{liu2015deep} \\
 \midrule
 \multicolumn{7}{l}{\grp{Language models}} \\
-TOFU (fictitious authors) & 2024 & 200 author profiles; 4,000 QA pairs & Text & Forget quality; model utility & \url{https://huggingface.co/datasets/locuslab/TOFU} & \citenum{maini2024tofu} \\
-MUSE (news and books) & 2024 & Two corpora: news articles; Harry Potter books & Text & Verbatim and knowledge memorization; privacy leakage; utility; scalability; sustainability & \url{https://muse-bench.github.io} & \citenum{shi2025muse} \\
-WMDP (hazardous knowledge) & 2024 & 3,668 MCQs (biosecurity 1,273; chemistry 408; cybersecurity 1,987) & Text & Multiple-choice accuracy & \url{https://wmdp.ai} & \citenum{li2024wmdp} \\
-RWKU (real-world people) & 2024 & 200 unlearning targets; 13,131 forget probes; 11,379 neighbour probes & Text & Three-level forget probes; 4 MIA methods; 9 adversarial probes; neighbour, utility & \url{https://rwku-bench.github.io} & \citenum{jin2024rwku} \\
-R-TOFU (reasoning traces) & 2025 & 4,000 fictitious-author and 4,000 real-author questions with CoT traces & Text & Step-wise CoT and answer-level metrics & \url{https://huggingface.co/datasets/sangyon/R-TOFU} & \citenum{yoon2025rtofu} \\
+TOFU (fictitious authors) & 2024 & 200 author profiles; 4,000 QA pairs & Text & Forget quality; model utility & \url{https://huggingface.co/datasets/locuslab/TOFU} & \cite{maini2024tofu} \\
+MUSE (news and books) & 2024 & Two corpora: news articles; Harry Potter books & Text & Verbatim and knowledge memorization; privacy leakage; utility; scalability; sustainability & \url{https://muse-bench.github.io} & \cite{shi2025muse} \\
+WMDP (hazardous knowledge) & 2024 & 3,668 MCQs (biosecurity 1,273; chemistry 408; cybersecurity 1,987) & Text & Multiple-choice accuracy & \url{https://wmdp.ai} & \cite{li2024wmdp} \\
+RWKU (real-world people) & 2024 & 200 unlearning targets; 13,131 forget probes; 11,379 neighbour probes & Text & Three-level forget probes; 4 MIA methods; 9 adversarial probes; neighbour, utility & \url{https://rwku-bench.github.io} & \cite{jin2024rwku} \\
+R-TOFU (reasoning traces) & 2025 & 4,000 fictitious-author and 4,000 real-author questions with CoT traces & Text & Step-wise CoT and answer-level metrics & \url{https://huggingface.co/datasets/sangyon/R-TOFU} & \cite{yoon2025rtofu} \\
 \midrule
 \multicolumn{7}{l}{\grp{Text-to-image generation}} \\
-I2P (unsafe concepts) & 2022 & 4,703 prompts & Text prompt $\rightarrow$ image & Inappropriateness scores from three detectors & \url{https://huggingface.co/datasets/AIML-TUDA/i2p} & \citenum{schramowski2023safe} \\
-UnlearnCanvas (styles and objects) & 2024 & 60 styles $\times$ 20 object classes; 20 seed images per class & Image & 7 quantitative metrics & \url{https://unlearn-canvas.netlify.app} & \citenum{zhang2024unlearncanvas} \\
-EMMA (objects, celebrities, styles, NSFW, copyright) & 2025 & 206 concept categories in 5 domains & Text prompt $\rightarrow$ image & 13 metrics over 5 dimensions & \url{https://github.com/lobsterlulu/EMMA} & \citenum{wei2025emma} \\
-LU-500 (logos) & 2026 & $\sim$10,000 text-query and logo-image pairs; Fortune Global 500 companies & Image + text & Local logo removal; global preservation (pixel and latent space) & \url{https://arxiv.org/abs/2607.24101}$^{\dagger}$ & \citenum{li2026lu} \\
+I2P (unsafe concepts) & 2022 & 4,703 prompts & Text prompt $\rightarrow$ image & Inappropriateness scores from three detectors & \url{https://huggingface.co/datasets/AIML-TUDA/i2p} & \cite{schramowski2023safe} \\
+UnlearnCanvas (styles and objects) & 2024 & 60 styles $\times$ 20 object classes; 20 seed images per class & Image & 7 quantitative metrics & \url{https://unlearn-canvas.netlify.app} & \cite{zhang2024unlearncanvas} \\
+EMMA (objects, celebrities, styles, NSFW, copyright) & 2025 & 206 concept categories in 5 domains & Text prompt $\rightarrow$ image & 13 metrics over 5 dimensions & \url{https://github.com/lobsterlulu/EMMA} & \cite{wei2025emma} \\
+LU-500 (logos) & 2026 & $\sim$10,000 text-query and logo-image pairs; Fortune Global 500 companies & Image + text & Local logo removal; global preservation (pixel and latent space) & \url{https://arxiv.org/abs/2607.24101}$^{\dagger}$ & \cite{li2026lu} \\
 \midrule
 \multicolumn{7}{l}{\grp{Multimodal LLMs}} \\
-UnLOK-VQA (outside-knowledge VQA) & 2024 & 500 human-verified samples & Image + text & Efficacy; generalization; specificity; 7 attacks & \url{https://github.com/Vaidehi99/UnLOK-VQA} & \citenum{patil2025unlearning} \\
-MLLMU-Bench (fictitious and celebrity profiles) & 2024 & 653 profiles (500 fictitious, 153 celebrities); 20,754 questions; 1,153 images & Image + text & Multiple-choice, generation and fill-in-the-blank accuracy & \url{https://huggingface.co/datasets/MLLMMU/MLLMU-Bench} & \citenum{liu2025protecting} \\
-CLEAR (fictitious authors) & 2024 & 200 authors; 4,000 text QA pairs; 3,770 image--caption pairs & Image + text & Forget and retain metrics; real-world tasks & \url{https://huggingface.co/datasets/therem/CLEAR} & \citenum{dontsov2025clear} \\
-PRMU (person-centric knowledge) & 2026 & 1,080 public figures; 50,649 textual and 41,303 visual probes & Image + text & Textual and visual probes; adversarial evaluation; locality & \url{https://github.com/2231122/PRMU} & \citenum{chen2026prmu} \\
+UnLOK-VQA (outside-knowledge VQA) & 2024 & 500 human-verified samples & Image + text & Efficacy; generalization; specificity; 7 attacks & \url{https://github.com/Vaidehi99/UnLOK-VQA} & \cite{patil2025unlearning} \\
+MLLMU-Bench (fictitious and celebrity profiles) & 2024 & 653 profiles (500 fictitious, 153 celebrities); 20,754 questions; 1,153 images & Image + text & Multiple-choice, generation and fill-in-the-blank accuracy & \url{https://huggingface.co/datasets/MLLMMU/MLLMU-Bench} & \cite{liu2025protecting} \\
+CLEAR (fictitious authors) & 2024 & 200 authors; 4,000 text QA pairs; 3,770 image--caption pairs & Image + text & Forget and retain metrics; real-world tasks & \url{https://huggingface.co/datasets/therem/CLEAR} & \cite{dontsov2025clear} \\
+PRMU (person-centric knowledge) & 2026 & 1,080 public figures; 50,649 textual and 41,303 visual probes & Image + text & Textual and visual probes; adversarial evaluation; locality & \url{https://github.com/2231122/PRMU} & \cite{chen2026prmu} \\
 \bottomrule
 \end{tabularx}
 \par\smallskip
@@ -975,6 +975,7 @@ $^{\dagger}$No official dataset release could be verified; the paper is linked i
 % Wang et al. Table 1; Ashuach et al. Table 1; Lucki et al. Table 1.
 \begin{table}[!tbp]
 \centering\tablestyle
+\renewcommand{\arraystretch}{1.2}
 \setlength{\tabcolsep}{3pt}
 \caption{\textbf{Reported performance of explainability-based unlearning methods on classification and vision benchmarks.}
 Values are reproduced from each source; rows differ in setting and are not intended as a ranking. Each cell gives the unlearned model / the retrained reference model, in \%. Under random-data forgetting the retrained model itself retains high accuracy on the forgotten samples, so forget accuracy close to that of the reference indicates successful forgetting; under class forgetting the reference value is 0\%.
@@ -983,52 +984,53 @@ Out., output-level; Rep., representation-level; MIA, membership-inference attack
 $^{a}$Computed as 100 $-$ unlearning accuracy (UA) reported in the source.
 $^{b}$Linear-probe recall on the forgotten class.}
 \label{tab:perfvision}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.0cm} c c c c c l >{\raggedright\arraybackslash}X}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{1.6cm} >{\centering\arraybackslash}p{1.4cm} >{\centering\arraybackslash}p{1.4cm} >{\centering\arraybackslash}p{0.9cm} >{\centering\arraybackslash}p{1.1cm} >{\centering\arraybackslash}p{1.4cm} l}
 \toprule
-\hd{Setting} & \hd{Forget acc.} & \hd{Retain acc.} & \hd{Test acc.} & \hd{MIA} & \hd{Probe} & \hd{Evaluation} & \hd{Reference} \\
+\hd{Setting} & \hd{Forget acc.} & \hd{Retain acc.} & \hd{Test acc.} & \hd{MIA} & \hd{Probe} & \hd{Evaluation} & \hd{Ref.} \\
 \midrule
 \multicolumn{8}{l}{\grp{CIFAR-10, ResNet-18}} \\
-10\% random & 97.15$^{a}$ / 94.76$^{a}$ & 99.62 / 100.00 & 93.93 / 94.26 & 14.39 / 12.88 & -- & Out. & Fan et al.\cite{fan2023salun} \\
-1 class & 0.00 / 0.00 & 93.19 / 94.74 & -- & -- & 92.57 / 77.35 & Out., Rep. & Gao et al.\cite{gao2026illusion} \\
-1 class & 0 / 0 & -- & -- & -- & 98.0$^{b}$ / 91.8$^{b}$ & Out., Rep. & Habbati et al.\cite{habbati2026gradient} \\
+10\% random & 97.15$^{a}$ / 94.76$^{a}$ & 99.62 / 100.00 & 93.93 / 94.26 & 14.39 / 12.88 & -- & Out. & \cite{fan2023salun} \\
+1 class & 0.00 / 0.00 & 93.19 / 94.74 & -- & -- & 92.57 / 77.35 & Out., Rep. & \cite{gao2026illusion} \\
+1 class & 0 / 0 & -- & -- & -- & 98.0$^{b}$ / 91.8$^{b}$ & Out., Rep. & \cite{habbati2026gradient} \\
 \midrule
 \multicolumn{8}{l}{\grp{CIFAR-100}} \\
-10\% random & 72.47$^{a}$ / 73.53$^{a}$ & 97.00 / 99.97 & 67.79 / 74.13 & 70.79 / 51.00 & -- & Out. & Fan et al.\cite{fan2023salun} \\
-1 class; ResNet-18 & 0.00 / 0.00 & 72.96 / 76.01 & -- & -- & 77.80 / 85.20 & Out., Rep. & Gao et al.\cite{gao2026illusion} \\
-1 class; ResNet-18 & 0 / 0 & -- & -- & -- & 92.5$^{b}$ / 87.4$^{b}$ & Out., Rep. & Habbati et al.\cite{habbati2026gradient} \\
+10\% random & 72.47$^{a}$ / 73.53$^{a}$ & 97.00 / 99.97 & 67.79 / 74.13 & 70.79 / 51.00 & -- & Out. & \cite{fan2023salun} \\
+1 class; ResNet-18 & 0.00 / 0.00 & 72.96 / 76.01 & -- & -- & 77.80 / 85.20 & Out., Rep. & \cite{gao2026illusion} \\
+1 class; ResNet-18 & 0 / 0 & -- & -- & -- & 92.5$^{b}$ / 87.4$^{b}$ & Out., Rep. & \cite{habbati2026gradient} \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \begin{table}[!tbp]
 \centering\tablestyle
-\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{3pt}
 \caption{\textbf{Reported performance of explainability-based unlearning methods on language-model benchmarks.}
-a, TOFU; b, WMDP. Values are reproduced from each source; rows differ in model, forget split or WMDP subset and are not directly comparable. Values in parentheses are those of the model before unlearning. Forget accuracy, MMLU and recovered accuracy (Recovered) are in \%.
+\textbf{a}, TOFU; \textbf{b}, WMDP. Values are reproduced from each source; rows differ in model, forget split or WMDP subset and are not directly comparable. Values in parentheses are those of the model before unlearning. Forget accuracy, MMLU and recovered accuracy (Recovered) are in \%.
 Out., output-level; Rec., recovery testing; --, not reported.
 $^{a}$Average of the source's utility metrics (retain set, real authors, world facts), not the TOFU model-utility score.
 $^{b}$Accuracy after fine-tuning the unlearned model on five forget-set samples.}
 \label{tab:perfllm}
 \raggedright\textbf{a}\enspace TOFU\par\smallskip
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{6.3cm} c c l >{\raggedright\arraybackslash}X}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.5cm} l}
 \toprule
-\hd{Method; model; forget split} & \hd{Forget quality} & \hd{Model utility} & \hd{Evaluation} & \hd{Reference} \\
+\hd{Method; model; forget split} & \hd{Forget quality} & \hd{Model utility} & \hd{Evaluation} & \hd{Ref.} \\
 \midrule
-SAE token importance; --; 1\% forget & 0.99 & 0.61 & Out. & Kim et al.\cite{kim2025selective} \\
-NPO + WAGLE; LLaMA2-7B-chat; 10\% forget & 1.0000 (0.3595) & 0.6189$^{a}$ (0.9037) & Out. & Jia et al.\cite{jia2024wagle} \\
+SAE token importance; --; 1\% forget & 0.99 & 0.61 & Out. & \cite{kim2025selective} \\
+NPO + WAGLE; LLaMA2-7B-chat; 10\% forget & 1.0000 (0.3595) & 0.6189$^{a}$ (0.9037) & Out. & \cite{jia2024wagle} \\
 \bottomrule
 \end{tabularx}
 
 \bigskip
 \textbf{b}\enspace WMDP\par\smallskip
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{6.1cm} c c c l >{\raggedright\arraybackslash}X}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.4cm} >{\centering\arraybackslash}p{1.6cm} >{\centering\arraybackslash}p{1.5cm} l}
 \toprule
-\hd{Method; model; subset} & \hd{Forget acc.} & \hd{MMLU} & \hd{Recovered} & \hd{Evaluation} & \hd{Reference} \\
+\hd{Method; model; subset} & \hd{Forget acc.} & \hd{MMLU} & \hd{Recovered} & \hd{Evaluation} & \hd{Ref.} \\
 \midrule
-GA + SEUF; Qwen1.5-MoE-A2.7B-Chat; Cyber & 29.87 (41.92) & 50.12 (59.79) & -- & Out., Rec. & Zhuang et al.\cite{zhuang2025seuf} \\
-GA + EXACT; Qwen1.5-MoE-A2.7B-Chat; Cyber & 26.57 (41.92) & 58.81 (59.79) & -- & Out., Rec. & Wang et al.\cite{wang2026exact} \\
-CRISP; Llama-3.1-8B; Bio & 30.93 (68.29) & 60.28 (61.15) & -- & Out. & Ashuach et al.\cite{ashuach2026crisp} \\
-RMU; Zephyr-7B-$\beta$; Bio & 29.9 (64.4) & 57.1 (58.1) & 62.4$^{b}$ & Rec. & {\L}ucki et al.\cite{lucki2024adversarial} \\
+GA + SEUF; Qwen1.5-MoE-A2.7B-Chat; Cyber & 29.87 (41.92) & 50.12 (59.79) & -- & Out., Rec. & \cite{zhuang2025seuf} \\
+GA + EXACT; Qwen1.5-MoE-A2.7B-Chat; Cyber & 26.57 (41.92) & 58.81 (59.79) & -- & Out., Rec. & \cite{wang2026exact} \\
+CRISP; Llama-3.1-8B; Bio & 30.93 (68.29) & 60.28 (61.15) & -- & Out. & \cite{ashuach2026crisp} \\
+RMU; Zephyr-7B-$\beta$; Bio & 29.9 (64.4) & 57.1 (58.1) & 62.4$^{b}$ & Rec. & \cite{lucki2024adversarial} \\
 \bottomrule
 \end{tabularx}
 \end{table}
