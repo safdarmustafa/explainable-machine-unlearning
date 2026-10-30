@@ -1,0 +1,82 @@
+% Supplementary information for the Review. Compile separately.
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\newcommand{\grp}[1]{\textit{#1}}
+\DeclareCaptionLabelSeparator{pipe}{\ $\vert$\ }
+\captionsetup{labelfont=bf,labelsep=pipe,font=small,justification=raggedright,singlelinecheck=false}
+\captionsetup[figure]{name={Supplementary Fig.}}
+\captionsetup[table]{name={Supplementary Table}}
+\begin{document}
+\section*{Supplementary information}
+
+\subsection*{Supplementary Note 1 \textbar\ Literature collection and selection}
+
+The literature for this Review was collected on 13 October 2026 from OpenAlex and from the arXiv application
+programming interface. OpenAlex was searched with 30 Boolean queries on titles and abstracts (O1--O30), 27 of which
+combine a fixed set of unlearning terms with topic terms for each part of the Review, and the arXiv interface was
+searched with 26 queries on abstracts (A1--A26), 25 of which combine the term \emph{unlearning} with an explainability,
+localization, verification or recovery term and one of which targets the privacy of model explanations. All queries are
+listed verbatim in Supplementary Table~2. In addition, 87 foundational papers were retrieved from OpenAlex and 34 papers
+from arXiv by exact-title search. After merging records whose titles were identical when case and punctuation were ignored, the collection contained 1,859 records.
+
+Core studies are defined as studies in which an explanation method is used to localize, guide, monitor, diagnose,
+verify or stress-test unlearning, including mechanistic analyses of unlearned models, or in which unlearning is used to
+explain a model. Candidate core studies were identified among the 598 records whose titles or abstracts contain both an
+unlearning term and an explainability or interpretability term; these records were screened by title and, where
+needed, by abstract, and records on unrelated forms of unlearning, such as organizational or psychological unlearning,
+were excluded. Studies for the background, benchmark, model and governance parts of the Review were selected from the
+full collection, including the exact-title searches. In total, 208 records were selected. One pair of records, a
+preprint and its later peer-reviewed version, describes the same study, so the selection corresponds to 207 studies:
+116 core studies (113 of which were among the 598 screened records), 34 studies on unlearning methods, 21 on models and
+application settings, 14 benchmark studies, 12 on privacy, security and governance and 10 previous surveys. Each core
+study was assigned one role of explainability in the unlearning lifecycle (Supplementary Fig.~1 and Supplementary
+Table~1); studies that use explanations to guide unlearning were further grouped by explanation family.
+
+The yearly publication counts in Fig.~2a of the main text use the 1,502 records whose titles or abstracts contain an
+unlearning term together with a machine-learning term, and the core-study counts use the year of each record in the
+collection. Preprints and their later published versions can appear as separate
+records in these yearly counts, because records were merged only when their titles matched. The collection
+supports the narrative synthesis of this Review and was not designed as a systematic review: Google Scholar, Scopus and
+IEEE Xplore were not searched directly, and citation snowballing was not performed.
+
+\subsection*{Supplementary Note 2 \textbar\ Text analyses in Fig.~2b--e}
+
+Panels b--e of Fig.~2 use the titles and abstracts of the 208 selected records. The text was lower-cased, parenthesized
+acronyms and characters other than letters and hyphens were removed, the plural forms of nine frequent nouns were
+merged with their singular forms, and the phrase \emph{right to be forgotten} was treated as one term. English stop words and a list of generic research terms (for example, \emph{propose},
+\emph{method} and \emph{results}) were removed. Term counts (panel d) include terms that occur in at least two records,
+and phrase counts (panel e) include sequences of two or three terms that occur in at least two records. For the topic
+model (panel b), the terms \emph{model}, \emph{data}, \emph{learning}, \emph{machine}, \emph{unlearning}, \emph{LLM},
+\emph{training} and \emph{information} were also removed, and terms were retained if they occurred in at least four
+records and in no more than 35\% of records (1,019 terms). Latent Dirichlet allocation with six topics was fitted by
+batch variational inference for 150 iterations with random seed 1, and each topic is shown with its four
+highest-weighted terms. To assess stability, the model was refitted with 19 other seeds (0 and 2--19), and a topic was
+considered to recur when a topic in the refitted model shared at least half of its ten highest-weighted terms
+(Jaccard index of at least 0.5). The topic on concept erasure in diffusion models (T1) recurred in 13 of 19 refits, the
+topic on sparse autoencoders (T2) in 3 of 19 and the other four topics in none, so only T1 is interpreted in the main
+text.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/supp_fig1.pdf}
+\caption{\textbf{Distribution of the 116 core studies that use explainability for machine unlearning.}
+a, Role of explainability in the unlearning lifecycle, assigned to each study during literature selection.
+b, Explanation family of the 36 studies that use explanations to guide unlearning.
+Literature was collected from OpenAlex and arXiv on 13 October 2026 (Supplementary Note~1).}
+\end{figure}
+
+\clearpage
+\input{supp_table1}
+
+\clearpage
+\input{supp_table2}
+
+\end{document}

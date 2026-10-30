@@ -1,0 +1,76 @@
+{\scriptsize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{l >{\raggedright\arraybackslash}p{12.2cm} c l}
+\caption{\textbf{Literature searches, reproduced exactly as run on 13 October 2026.}
+O1--O30, OpenAlex searches of titles and abstracts (\texttt{title\_and\_abstract.search}); A1--A26, arXiv API searches of abstracts (\texttt{abs:}).
+In the OpenAlex queries, U denotes the unlearning term set \texttt{("machine unlearning" OR "unlearning" OR "selective forgetting" OR "concept erasure" OR "knowledge unlearning" OR "certified removal" OR "data deletion")}. Max., maximum number of records retrieved per query (OpenAlex pages of 50 records; arXiv results); Sort, order in which records were retrieved.
+In addition, 87 foundational papers were retrieved from OpenAlex and 34 papers from arXiv by exact-title search.}\label{tab:queries}\\
+\toprule
+\textbf{ID} & \textbf{Query} & \textbf{Max.} & \textbf{Sort} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Query} & \textbf{Max.} & \textbf{Sort} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+O1 & \texttt{U AND (explainab* OR "explainable AI" OR XAI OR interpretab*)} & 200 & relevance \\
+O2 & \texttt{U AND (attribution OR saliency OR "feature importance" OR SHAP OR "Grad-CAM" OR "integrated gradients")} & 100 & relevance \\
+O3 & \texttt{U AND ("influence function" OR "influence functions" OR "data attribution" OR "training data attribution")} & 100 & relevance \\
+O4 & \texttt{U AND (localization OR localize OR "knowledge neurons" OR "parameter attribution" OR "weight saliency" OR "salient parameters")} & 100 & relevance \\
+O5 & \texttt{U AND ("sparse autoencoder" OR "sparse autoencoders" OR "mechanistic interpretability" OR circuit OR circuits OR "neuron-level")} & 100 & relevance \\
+O6 & \texttt{U AND (probing OR probe OR "representation engineering" OR "residual knowledge" OR "linear probe" OR "representation misdirection")} & 100 & relevance \\
+O7 & \texttt{U AND (concept OR concepts) AND (interpretab* OR "concept bottleneck" OR "concept activation" OR TCAV)} & 50 & relevance \\
+O8 & \texttt{U AND ("mixture of experts" OR "mixture-of-experts" OR expert attribution)} & 50 & relevance \\
+O9 & \texttt{U AND (verification OR verify OR verifying OR audit OR auditing OR "proof of unlearning")} & 150 & relevance \\
+O10 & \texttt{U AND (relearning OR "recovery attack" OR "knowledge recovery" OR jailbreak OR "adversarial" OR "robust unlearning")} & 100 & relevance \\
+O11 & \texttt{U AND (counterfactual OR "recourse")} & 50 & relevance \\
+O12 & \texttt{U AND (evaluation OR evaluating OR metric OR metrics) AND (forgetting OR "forget set")} & 100 & relevance \\
+O13 & \texttt{"machine unlearning"} & 100 & citations \\
+O14 & \texttt{U AND (survey OR review OR "systematization of knowledge" OR SoK)} & 100 & relevance \\
+O15 & \texttt{("explainable artificial intelligence" OR "explainable AI" OR interpretability) AND (survey OR review)} & 50 & citations \\
+O16 & \texttt{U AND (benchmark OR benchmarks)} & 100 & relevance \\
+O17 & \texttt{U AND ("membership inference")} & 100 & relevance \\
+O18 & \texttt{U AND ("large language model" OR "large language models" OR LLM OR LLMs)} & 150 & citations \\
+O19 & \texttt{U AND (diffusion OR "text-to-image" OR generative)} & 100 & citations \\
+O20 & \texttt{U AND (graph OR GNN)} & 50 & citations \\
+O21 & \texttt{U AND (federated)} & 50 & citations \\
+O22 & \texttt{U AND (recommender OR recommendation)} & 50 & citations \\
+O23 & \texttt{U AND ("image classification" OR CNN OR "computer vision" OR "vision transformer")} & 50 & citations \\
+O24 & \texttt{U AND (multimodal OR "vision-language" OR MLLM)} & 50 & citations \\
+O25 & \texttt{U AND ("decision tree" OR "random forest" OR "linear model" OR "logistic regression" OR "support vector" OR tabular)} & 50 & citations \\
+O26 & \texttt{U AND ("retrieval-augmented" OR "retrieval augmented" OR agent OR agents OR "in-context")} & 50 & relevance \\
+O27 & \texttt{U AND ("right to be forgotten" OR GDPR OR regulation OR legal OR compliance)} & 100 & relevance \\
+O28 & \texttt{("model explanations" OR explanations OR "explainable") AND ("membership inference" OR "privacy risk" OR "privacy leakage" OR "model inversion")} & 50 & citations \\
+O29 & \texttt{U AND (attack OR attacks OR poisoning OR backdoor OR "malicious")} & 50 & citations \\
+O30 & \texttt{U AND (continual OR sequential OR "repeated deletion")} & 50 & relevance \\
+A1 & \texttt{abs:unlearning AND abs:explainable} & 100 & relevance \\
+A2 & \texttt{abs:unlearning AND abs:explainability} & 100 & relevance \\
+A3 & \texttt{abs:unlearning AND abs:interpretability} & 100 & relevance \\
+A4 & \texttt{abs:unlearning AND abs:interpretable} & 100 & relevance \\
+A5 & \texttt{abs:unlearning AND abs:attribution} & 100 & relevance \\
+A6 & \texttt{abs:unlearning AND abs:saliency} & 100 & relevance \\
+A7 & \texttt{abs:unlearning AND abs:"influence function"} & 100 & relevance \\
+A8 & \texttt{abs:unlearning AND abs:"influence functions"} & 100 & relevance \\
+A9 & \texttt{abs:unlearning AND abs:localization} & 100 & relevance \\
+A10 & \texttt{abs:unlearning AND abs:"knowledge neurons"} & 100 & relevance \\
+A11 & \texttt{abs:unlearning AND abs:"sparse autoencoder"} & 100 & relevance \\
+A12 & \texttt{abs:unlearning AND abs:"sparse autoencoders"} & 100 & relevance \\
+A13 & \texttt{abs:unlearning AND abs:mechanistic} & 100 & relevance \\
+A14 & \texttt{abs:unlearning AND abs:circuit} & 100 & relevance \\
+A15 & \texttt{abs:unlearning AND abs:circuits} & 100 & relevance \\
+A16 & \texttt{abs:unlearning AND abs:probing} & 100 & relevance \\
+A17 & \texttt{abs:unlearning AND abs:"residual knowledge"} & 100 & relevance \\
+A18 & \texttt{abs:unlearning AND abs:"representation engineering"} & 100 & relevance \\
+A19 & \texttt{abs:unlearning AND abs:"mixture-of-experts"} & 100 & relevance \\
+A20 & \texttt{abs:unlearning AND abs:"concept bottleneck"} & 100 & relevance \\
+A21 & \texttt{abs:unlearning AND abs:verification} & 100 & relevance \\
+A22 & \texttt{abs:unlearning AND abs:auditing} & 100 & relevance \\
+A23 & \texttt{abs:unlearning AND abs:relearning} & 100 & relevance \\
+A24 & \texttt{abs:unlearning AND abs:"recovery"} & 100 & relevance \\
+A25 & \texttt{abs:unlearning AND abs:counterfactual} & 100 & relevance \\
+A26 & \texttt{abs:explanations AND abs:"membership inference"} & 100 & relevance \\
+\end{longtable}
+}

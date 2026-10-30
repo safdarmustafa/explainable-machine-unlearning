@@ -1,0 +1,117 @@
+id,model_family,confidence,note
+45,Vision,high,CNN and ViT class unlearning
+46,Vision,high,ViT class-specific SAE features
+47,Vision,high,vision models in vertical federated learning
+48,LLM,high,
+49,Other,low,abstract says multiple datasets and models; family not named
+50,Other,high,toy networks with antipodal feature pairs
+51,LLM,high,254M-parameter language models
+52,Other,low,family not named in abstract
+53,Vision,medium,class recognition with classifier head
+54,Other,low,no abstract in collection
+55,LLM,high,
+56,LLM,high,
+57,LLM,high,
+58,Diffusion,high,text-to-image
+59,LLM,high,
+60,Diffusion,high,text-to-video diffusion (title)
+61,Diffusion,high,
+62,Other,low,model family not named in abstract
+63,LLM,high,
+64,LLM,high,residual-stream SAE features
+65,MLLM/VLM,high,
+66,Diffusion,high,
+67,LLM,high,
+68,LLM,high,
+69,LLM,high,
+70,LLM,high,
+71,LLM,high,
+72,MLLM/VLM,high,
+73,Diffusion,high,
+74,LLM,high,gemma-2b-it and gemma-2-2b-it
+75,LLM,medium,SHIFT task from Sparse Feature Circuits (language models)
+76,LLM,high,
+77,LLM,high,
+78,Other,low,book chapter; no abstract in collection
+79,Other,low,family not named in abstract
+80,Other,medium,federated unlearning; no abstract in collection
+81,Other,medium,federated intrusion detection; no abstract in collection
+82,Other,low,DNNs under label noise; family not named
+83,LLM,high,
+84,Diffusion,medium,generative adversarial networks (grouped with generative models)
+85,Other,medium,federated unlearning
+86,LLM,high,
+87,Vision;Diffusion,high,image classification and generation
+88,Other,low,family not named in abstract
+89,Other,low,family not named in abstract
+90,Other,low,poisoning; family not named in abstract
+91,Other,high,recommender model
+92,Graph,high,GNN
+93,Other,low,neural networks; family not named
+94,LLM,high,MoE language models
+95,LLM,high,
+96,MLLM/VLM,high,
+97,Other,low,family not named in abstract
+98,Vision,high,ResNet-18 on CIFAR
+99,LLM,high,
+100,LLM,high,MoE LLMs
+101,Diffusion,high,diffusion transformers
+102,MLLM/VLM,high,
+103,LLM,high,
+104,LLM,high,
+105,LLM,high,
+106,Other,low,family not named in abstract
+107,Other,medium,general neural networks
+108,LLM,high,
+109,Diffusion,high,
+110,Diffusion,high,
+111,Diffusion,high,text-to-music diffusion
+112,Vision,medium,image attribution baselines (colour and texture)
+113,Diffusion,high,text-to-image
+114,LLM,high,
+115,LLM,high,
+116,LLM,high,LLM-based recommendation
+117,Other,medium,small transformer; formal certification
+118,LLM,high,
+119,Other,high,two-layer networks
+120,LLM,high,
+121,LLM,high,
+122,LLM,high,
+123,LLM,high,
+124,LLM,high,
+125,Vision,high,CNN with Grad-CAM
+126,LLM,high,
+127,Diffusion,high,
+128,Diffusion,high,
+129,Diffusion,high,
+130,Diffusion,medium,generative models for concept erasure
+131,LLM,high,
+132,MLLM/VLM,high,
+133,Vision,high,Waterbirds and CelebA classifiers
+134,LLM,high,
+135,LLM,medium,title only
+136,LLM,high,
+137,LLM,high,
+138,LLM,high,
+139,Other,low,family not named in abstract
+140,Other,low,family not named in abstract
+141,Diffusion,high,
+142,Diffusion,high,
+143,LLM,high,
+144,LLM,high,
+145,Diffusion,high,
+146,LLM,high,
+147,Other,high,tabular healthcare prediction
+148,Graph,high,GNN
+149,Other,low,family not named in abstract
+150,LLM,high,
+151,LLM,high,
+152,Diffusion,high,
+153,Diffusion,high,
+154,Other,high,model-agnostic certification
+155,LLM,high,
+156,Vision,high,CNN on thermal images
+157,Other,high,zero-knowledge proof framework
+158,Vision,high,ViT on ODIR-5K
+159,Other,high,MLaaS verification framework
+160,Other,high,definition-level analysis

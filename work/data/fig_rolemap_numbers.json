@@ -1,0 +1,125 @@
+{
+ "matrix": [
+  [
+   8,
+   2,
+   1,
+   1,
+   0,
+   3
+  ],
+  [
+   4,
+   0,
+   2,
+   1,
+   0,
+   6
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   1,
+   5
+  ],
+  [
+   10,
+   2,
+   5,
+   0,
+   0,
+   1
+  ],
+  [
+   2,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   5,
+   0,
+   0,
+   4,
+   0,
+   4
+  ],
+  [
+   3,
+   0,
+   2,
+   2,
+   1,
+   6
+  ],
+  [
+   9,
+   1,
+   7,
+   1,
+   0,
+   2
+  ],
+  [
+   8,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   0,
+   0,
+   4,
+   1,
+   0,
+   0
+  ]
+ ],
+ "rows": [
+  "Localize",
+  "Guide: attribution and saliency",
+  "Guide: influence and data attribution",
+  "Guide: SAEs and concepts",
+  "Monitor",
+  "Diagnose representations",
+  "Verify and audit",
+  "Stress-test residual knowledge",
+  "Mechanistic analysis",
+  "Unlearning used for explanation"
+ ],
+ "cols": [
+  "LLM",
+  "MLLM/VLM",
+  "Diffusion",
+  "Vision",
+  "Graph",
+  "Other"
+ ],
+ "row_totals": [
+  15,
+  12,
+  6,
+  18,
+  3,
+  13,
+  14,
+  20,
+  10,
+  5
+ ],
+ "col_totals": [
+  49,
+  5,
+  21,
+  11,
+  2,
+  29
+ ],
+ "n_studies": 116
+}
