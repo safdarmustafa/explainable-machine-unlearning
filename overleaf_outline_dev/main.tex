@@ -32,9 +32,11 @@
 \DeclareCaptionLabelSeparator{pipe}{\ $\vert$\ }
 \captionsetup{labelfont=bf,labelsep=pipe,font=small,justification=raggedright,singlelinecheck=false}
 \captionsetup[figure]{name=Fig.}
+\setlength{\emergencystretch}{1.5em}
 
 \title{\textbf{Trust but verify machine unlearning\\with explainable artificial intelligence}}
 \author{%
+\setlength{\tabcolsep}{2pt}%
 \begin{tabular}{ccc}
 \textbf{Safdar Mustafa} & \textbf{Dayam Nadeem} & \textbf{Shahab Saquib Sohail}$^{*}$ \\[2pt]
 Jamia Hamdard University & Jamia Hamdard University & Jamia Hamdard University \\[1pt]
@@ -142,7 +144,7 @@ This Review investigates recent advancements in the use of explainable
 and interpretable artificial intelligence (XAI) to characterize and
 verify machine unlearning. Previous surveys have organized unlearning
 algorithms and applications,\cite{nguyen2025survey,sehgal2026forgetting,xu2024machine}
-discussed unlearning for LLMs\cite{liu2025rethinking,ren2025sok} and,
+discussed unlearning for LLMs~\cite{liu2025rethinking,ren2025sok} and,
 more recently, systematized the verification of
 unlearning.\cite{xue2026reliable} Here, we focus on the interface between
 the two fields, covering the explanation modalities used in unlearning,
@@ -152,7 +154,7 @@ datasets on which these studies are evaluated, and the challenges that
 remain.
 
 Table~\ref{tab:surveys} compares the coverage of these surveys with that
-of a broad survey of explainable AI\cite{ali2023explainable} and with the
+of a broad survey of explainable AI~\cite{ali2023explainable} and with the
 present Review. The unlearning surveys treat explainability within a
 single subsection or a few paragraphs, usually as one property among
 many or as an open direction, and the explainable-AI survey mentions
@@ -169,7 +171,7 @@ Coverage was assessed from the full text of each survey.
 $\checkmark$, central topic with a dedicated section; ($\checkmark$), discussed in a subsection or in a few paragraphs; --, not discussed or mentioned only in passing.
 MU, machine unlearning; XAI, explainable artificial intelligence; LLM, large language model.}
 \label{tab:surveys}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X c >{\centering\arraybackslash}p{1.3cm} >{\centering\arraybackslash}p{1.3cm} >{\centering\arraybackslash}p{1.65cm} >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.15cm} >{\centering\arraybackslash}p{1.5cm} l}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X c >{\centering\arraybackslash}p{1.3cm} >{\centering\arraybackslash}p{1.3cm} >{\centering\arraybackslash}p{1.85cm} >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.15cm} >{\centering\arraybackslash}p{1.6cm} l}
 \toprule
 \hd{Scope of the survey} & \hd{Year} & \hd{MU methods} & \hd{XAI methods} & \hd{Evaluation and\newline benchmarks} & \hd{Verification} & \hd{XAI for MU} & \hd{LLMs and\newline generative\newline models} & \hd{Ref.} \\
 \midrule
@@ -201,7 +203,7 @@ internal representations to human-defined concepts.\cite{kim2018tcav}
 More recently, mechanistic interpretability has progressed from explaining
 outputs to dissecting internal computation, by locating factual
 associations in specific layers,\cite{meng2022locating} decomposing
-activations into sparse, interpretable features\cite{cunningham2023sparse}
+activations into sparse, interpretable features~\cite{cunningham2023sparse}
 and recovering the circuits that implement specific
 behaviours.\cite{wang2022interpretability} These tools are well suited to
 the questions raised by unlearning; however, post-hoc explanations can be
@@ -227,7 +229,7 @@ target has been removed.
 
 Figure~\ref{fig:landscape} gives a statistical overview of the literature
 collected for this Review from OpenAlex and arXiv on 13 October 2026
-(Supplementary Note~1). Machine-unlearning publications in this collection
+(Fig.~\ref{fig:method} and Supplementary Note~1). Machine-unlearning publications in this collection
 increased from 30 in 2020 to 414 in 2025, with a further 519 in 2026 up to
 the collection date. Studies in which an explanation method is used to
 localize, guide, monitor, diagnose, verify or stress-test unlearning,
@@ -238,6 +240,7 @@ diffusion models, concept erasure, model utility and membership
 inference. A topic on concept erasure in diffusion models recurs across
 random initializations of the topic model, whereas the remaining topics
 depend on the initialization (Supplementary Note~2).
+
 
 \begin{figure}[!tbp]
 \centering
@@ -276,6 +279,24 @@ unlearning. Literature was collected from OpenAlex and arXiv on
 \label{fig:landscape}
 \end{figure}
 
+\begin{figure}[!tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_method.pdf}
+\caption{\textbf{Collection and selection of the literature reviewed.}
+OpenAlex and the arXiv application programming interface were searched on
+13 October 2026 with the queries listed in Supplementary Table~2, and
+foundational papers were added by exact-title search. Records with
+identical titles were merged. Candidate core studies were screened among
+the records that contain both an unlearning term and an explainability
+term; background, benchmark, model and governance studies were selected
+from the full collection. The 208 selected records correspond to 207
+studies, because one preprint and its peer-reviewed version describe the
+same study. The upper bar divides the 116 core studies by the stage of the
+unlearning lifecycle at which explanations are used (Fig.~\ref{fig:lifecycle}).
+Details are given in Supplementary Note~1.}
+\label{fig:method}
+\end{figure}
+
 % =====================================================================
 \section*{Explanation modalities for machine unlearning}
 
@@ -293,7 +314,7 @@ whether, and where, forgetting has occurred. Table~\ref{tab:modalities} compares
 
 Attribution methods assign an importance score to each input feature,
 token or pixel for a given prediction. Among model-agnostic approaches,
-LIME fits local surrogate models\cite{ribeiro2016why} and SHAP distributes
+LIME fits local surrogate models~\cite{ribeiro2016why} and SHAP distributes
 a prediction among features using Shapley values,\cite{lundberg2017unified}
 whereas gradient-based approaches, including saliency maps, Integrated
 Gradients and Grad-CAM, propagate sensitivity from outputs back to
@@ -321,7 +342,7 @@ This modality is conceptually closest to unlearning, which attempts to
 realize the same counterfactual. Influence estimates have therefore been
 used to perform unlearning directly,\cite{meng2022active,georgiev2024attribute}
 to determine which forget samples require the most unlearning
-effort\cite{fan2025imu} and to identify poisoned training data for
+effort~\cite{fan2025imu} and to identify poisoned training data for
 removal.\cite{li2024delta} In the opposite direction, unlearning has been
 used as a tool for data attribution in generative models, by measuring
 which training images are affected when a generated image is
@@ -361,7 +382,7 @@ features;\cite{cunningham2023sparse} and circuit analysis recovers the
 pathways that implement specific behaviours.\cite{wang2022interpretability}
 These tools have become central to unlearning in LLMs and diffusion
 models. They are used to target interventions, for example on SAE
-features\cite{cywinski2025saeuron,farrell2024applying} or on experts in
+features~\cite{cywinski2025saeuron,farrell2024applying} or on experts in
 mixture-of-experts models,\cite{zhuang2025seuf} and to test whether
 supposedly forgotten information remains decodable from internal
 states.\cite{gao2026illusion,reisizadeh2026llms} Their main limitation is
@@ -374,7 +395,7 @@ and activations, which external auditors rarely have.
 \setlength{\tabcolsep}{3pt}
 \caption{\textbf{Explanation modalities and their use in machine unlearning.} Access gives the minimum level of model access that the methods of each modality require. CAV, concept activation vector; SAE, sparse autoencoder.}
 \label{tab:modalities}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{1.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.7cm} >{\raggedright\arraybackslash}X l}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.05cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.7cm} >{\raggedright\arraybackslash}X l}
 \toprule
 \hd{Modality} & \hd{What it explains} & \hd{Representative methods} & \hd{Use in unlearning} & \hd{Access} & \hd{Main limitation} & \hd{Ref.} \\
 \midrule
@@ -434,7 +455,40 @@ mathematical or cryptographic
 assumptions).\cite{sommer2022athena,thudi2021necessity,wang2025zkunlearner}
 Throughout this Review, explanation, localization, causal mechanism,
 verification and certification are treated as related but distinct
-notions.
+notions. Table~\ref{tab:terms} summarizes these terms.
+
+\begin{table}[!tbp]
+\centering\tablestyle
+\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Key terms used in this Review.} Definitions follow the formulation given in the text.}
+\label{tab:terms}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}X l}
+\toprule
+\hd{Term} & \hd{Meaning in this Review} & \hd{Ref.} \\
+\midrule
+\multicolumn{3}{l}{\grp{Unlearning}} \\
+Forget set $D_f$ and retain set $D_r$ & The data, concept or knowledge requested for removal, and the remaining training data & \cite{bourtoule2021machine} \\
+Original, unlearned and reference models & $M=\mathcal{A}(D)$; $M_u=\mathcal{U}(M,D_f,D_r)$; $M_r=\mathcal{A}(D_r)$, never trained on $D_f$ & \cite{guo2020certified} \\
+Exact unlearning & Produces the same distribution over models as retraining without $D_f$ & \cite{bourtoule2021machine} \\
+Certified unlearning & Bounds, in the sense of differential privacy, how distinguishable $M_u$ is from $M_r$ under stated assumptions & \cite{guo2020certified} \\
+Approximate unlearning & Seeks empirical indistinguishability from $M_r$ on selected tests & \cite{graves2021amnesiac,chundawat2023can} \\
+Suppression and erasure & Suppression removes the target from the outputs while it remains in the weights or representations; erasure removes it from both & \cite{xu2025unlearning,jang2026suppression} \\
+\midrule
+\multicolumn{3}{l}{\grp{Explanation}} \\
+Explanation function $E(M,x)$ & Returns an attribution map, influence vector, concept score or internal representation for an input $x$ & \cite{ali2023explainable} \\
+Explanation shift $\Delta_E(x)$ & Distance between $E(M,x)$ and $E(M_u,x)$; shows that the reasoning of the model has changed, not that the target is absent & \cite{vidal2025verifying,hoang2025illuminating} \\
+Localization & Identification of the inputs, parameters, neurons, experts or circuits that encode the target & \cite{lee2025localization} \\
+Faithfulness & The degree to which an explanation reflects the computation of the model & \cite{adebayo2018sanity} \\
+\midrule
+\multicolumn{3}{l}{\grp{Evidence}} \\
+Verification & Empirical or formal assessment of a stated unlearning criterion & \cite{xu2024machine} \\
+Auditing & Broader examination of the process, evidence and assumptions behind a forgetting claim & \cite{sommer2022athena,thudi2021necessity} \\
+Certification & A guarantee established under explicit mathematical or cryptographic assumptions & \cite{wang2025zkunlearner} \\
+Recovery & Restoration of the target by relearning, fine-tuning, quantization, paraphrase or adversarial prompts & \cite{lucki2024adversarial} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
 
 \subsection*{Advantages and limitations of different unlearning mechanisms}
 
@@ -469,7 +523,7 @@ explainability.
   \item \textbf{Distillation-based unlearning} trains a student model that
   follows the original model on retained data but departs from it on the
   forget set, either by selectively disobeying an all-knowing
-  teacher\cite{kurmanji2023towards} or by combining a competent and an
+  teacher~\cite{kurmanji2023towards} or by combining a competent and an
   incompetent teacher.\cite{chundawat2023can} In diffusion models, the
   negative guidance of the frozen model serves as the teacher for erasing
   a named concept from the weights.\cite{gandikota2023erasing}
@@ -621,12 +675,28 @@ least studied role, with 3 studies.
 
 \begin{figure}[!tbp]
 \centering
-\includegraphics[width=0.62\linewidth]{figures/fig_lifecycle.pdf}
+\includegraphics[width=0.72\linewidth]{figures/fig_lifecycle.png}
 \caption{\textbf{Stage of the unlearning lifecycle at which the 116 core
-studies use explanations.} The inner ring gives the number of studies per
-stage and the outer ring the number per lifecycle role within each stage.
-Roles were assigned during literature selection (Fig.~\ref{fig:rolemap}).
-SAE, sparse autoencoder.}
+studies use explanations.} Each pentagon represents one lifecycle role;
+the number inside it gives the study count. Roles are grouped by phase
+(coloured arcs): Before unlearning (target localization), During
+(attribution, influence and concept guidance, including monitoring),
+After (representation diagnosis, verification and recovery
+stress-testing) and Across the lifecycle (mechanistic analysis and the
+use of unlearning itself as an explanation). Labelled arrows between
+nodes denote specific functional dependencies: localization
+\emph{identifies} targets for attribution methods and \emph{targets}
+concept-level interventions; attribution and influence analysis
+\emph{reveal} and \emph{trace} changes in internal representations;
+concept features \emph{enable} and diagnosis results \emph{inform}
+verification; failed audits \emph{trigger} stress-testing, whose
+residual findings \emph{reveal gaps} that feed back to localization.
+Mechanistic analysis crosses phases, \emph{enriching} attribution and
+\emph{validating} audit outcomes. Thin arrows toward the central hub
+indicate that every role contributes to the shared goal of verified
+forgetting. Roles were assigned during literature selection
+(Fig.~\ref{fig:rolemap}). SAE, sparse autoencoder; Repr.,
+representations.}
 \label{fig:lifecycle}
 \end{figure}
 
@@ -749,13 +819,13 @@ token-level attribution restricts or reweights updates to the tokens that
 encode the target knowledge,\cite{wu2026unlearning} influence functions
 allocate unlearning strength across forget samples,\cite{fan2025imu} and
 data attribution has been used both to protect retained
-knowledge\cite{niu2025guard} and to define the unlearning objective as the
+knowledge~\cite{niu2025guard} and to define the unlearning objective as the
 removal of attribution to a data owner.\cite{lu2026de} Sparse
 autoencoders have become a prominent source of guidance. SAeUron selects
 interpretable SAE features in diffusion models and intervenes on them to
 block unwanted concepts,\cite{cywinski2025saeuron} and comparable designs
 have been proposed for text-to-image,\cite{cassano2025saemnesia,jiang2026peak}
-vision--language\cite{li2025sauce} and language
+vision--language~\cite{li2025sauce} and language
 models.\cite{farrell2024applying,muhamed2025saes,khoriaty2025don,wang2025model}
 The reported results are inconsistent. Early experiments found that SAE
 interventions on WMDP-Bio knowledge produced side effects comparable to,
@@ -783,7 +853,7 @@ The use of explainability to verify unlearning is less mature than its use
 to guide unlearning, and most studies have been published only in the
 past two years. Early verification work focused on statistical and
 cryptographic mechanisms, such as backdoor-based probabilistic
-verification\cite{sommer2022athena} and zero-knowledge
+verification~\cite{sommer2022athena} and zero-knowledge
 proofs of unlearning,\cite{wang2025zkunlearner} rather than on
 explanations. Attribution-based verification was proposed in a harbour
 monitoring application, in which feature importance was introduced as a
@@ -792,7 +862,7 @@ metrics.\cite{vidal2025verifying} Similar ideas have been applied to graph
 neural networks, for which an explainability-driven verifier uses
 attribution shifts and structural changes as transparent evidence of
 deletion,\cite{ahsan2026forget} and to clinical models, using SHAP-based
-verification\cite{murugan2026patient} and Grad-CAM heatmaps in vision
+verification~\cite{murugan2026patient} and Grad-CAM heatmaps in vision
 transformers.\cite{balan2025towards} For backdoor removal, Grad-CAM has
 been integrated into the unlearning loop to monitor in real time the
 shift of attention from trigger patterns to legitimate
@@ -815,7 +885,7 @@ information shared by the models before and after unlearning correlates
 with susceptibility to reconstruction attacks.\cite{goel2026auditing}
 Comparable gaps between output-level and representation-level forgetting
 have been reported in vertical federated learning,\cite{yu2026vision} in
-hidden-state leakage from LLMs\cite{reisizadeh2026llms} and in analyses
+hidden-state leakage from LLMs~\cite{reisizadeh2026llms} and in analyses
 that use retrained models as a reference
 distribution.\cite{yong2026erased} Parametric evaluations offer a
 complementary perspective. Vocabulary projections of concept vectors show
@@ -889,7 +959,7 @@ ViT, vision transformer; I2P, inappropriate image prompts; WHP, Who's Harry Pott
 LTD, Long-Term Thermal-Imaging Drift dataset; --, no benchmark dataset (synthetic or toy settings).
 $^{\dagger}$Formal mathematical certification; no empirical benchmark evaluation is reported.}
 \label{tab:studies}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.9cm} >{\raggedright\arraybackslash}p{2.3cm} l >{\centering\arraybackslash}p{0.6cm} >{\centering\arraybackslash}p{0.6cm} >{\centering\arraybackslash}p{0.6cm} l}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.9cm} >{\raggedright\arraybackslash}p{2.3cm} l >{\centering\arraybackslash}p{0.75cm} >{\centering\arraybackslash}p{0.75cm} >{\centering\arraybackslash}p{0.75cm} l}
 \toprule
 \hd{Core XAI method} & \hd{Unlearning target} & \hd{Dataset} & \hd{Model} & \hd{Out.} & \hd{Rep.} & \hd{Rec.} & \hd{Reference} \\
 \midrule
@@ -927,7 +997,7 @@ Circuit certification & Skills & -- & Transformer & \multicolumn{3}{c}{Formal$^{
 \setlength{\tabcolsep}{3pt}
 \caption{\textbf{Explanation methods and evidence by unlearning target in the representative studies.} The studies of Table~\ref{tab:studies} are grouped by the target they remove; the study that removes both classes and concepts is counted in both groups. Out., Rep. and Rec. give the number of empirical studies in each group that report output-level evaluation, representation-level evaluation and recovery testing. $^{\dagger}$One further study in this group provides a formal certificate in place of empirical evaluation. CNN, convolutional neural network; GNN, graph neural network; MLLM, multimodal large language model; MoE, mixture-of-experts; SAE, sparse autoencoder; ViT, vision transformer.}
 \label{tab:targets}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{0.8cm} >{\centering\arraybackslash}p{0.8cm} >{\centering\arraybackslash}p{0.8cm} >{\raggedright\arraybackslash}p{2.4cm}}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{0.95cm} >{\centering\arraybackslash}p{0.95cm} >{\centering\arraybackslash}p{0.95cm} >{\raggedright\arraybackslash}p{2.4cm}}
 \toprule
 \hd{Unlearning target} & \hd{Models} & \hd{Explanation methods} & \hd{Out.} & \hd{Rep.} & \hd{Rec.} & \hd{Ref.} \\
 \midrule
@@ -1035,6 +1105,59 @@ the erasure of the visual patterns of an entity while its textual
 knowledge is preserved,\cite{huo2025mmunlearner} and PRMU evaluates
 corpus-free, person-centric deletion requests.\cite{chen2026prmu}
 
+\subsection*{Software tools and libraries}
+
+Most of the studies reviewed here build on a small set of open-source
+libraries rather than on tooling made for explainable unlearning.
+Table~\ref{tab:tools} lists the libraries and code releases named in these
+studies, grouped by purpose. SHAP, LIME and iNNvestigate were developed
+for general model explanation, and iNNvestigate supplied the gradient and
+relevance-propagation attributions used to measure membership leakage
+through explanations.\cite{lundberg2017unified,ribeiro2016why,shokri2021privacy}
+Mechanistic analyses of language models rely on TransformerLens for access
+to internal activations, on SAELens for loading and editing sparse
+autoencoders and on the pretrained Gemma Scope
+autoencoders.\cite{khoriaty2025don,farrell2024applying,ashuach2026crisp}
+For unlearning itself, OpenUnlearning brings algorithms, benchmarks and
+metrics into one framework and has been used for representation-level
+audits,\cite{goel2026auditing,song2026measure} and lm-evaluation-harness
+fixes the prompts used to score WMDP and MMLU.\cite{li2024wmdp} No
+library in Table~\ref{tab:tools} packages explanation-based verification
+of unlearning as a reusable component, so each study implements its own
+probes, attribution comparisons or circuit analyses.
+
+\begin{table}[!tbp]
+\centering\tablestyle
+\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Software tools and libraries used in explainable machine unlearning.}
+Ref. gives the study that introduced the tool or reports using it. Links
+omit the https:// prefix and were checked in October 2026. SAE, sparse autoencoder; RMU, representation
+misdirection for unlearning.}
+\label{tab:tools}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash\tiny}p{5.1cm} >{\raggedright\arraybackslash}p{1.6cm}}
+\toprule
+\hd{Tool} & \hd{Purpose} & \hd{\scriptsize Link} & \hd{Ref.} \\
+\midrule
+\multicolumn{4}{l}{\grp{Explanation and attribution}} \\
+SHAP & Shapley-value feature attribution & \href{https://github.com/shap/shap}{\nolinkurl{github.com/shap/shap}} & \cite{lundberg2017unified} \\
+LIME & Local surrogate explanations & \href{https://github.com/marcotcr/lime}{\nolinkurl{github.com/marcotcr/lime}} & \cite{ribeiro2016why} \\
+iNNvestigate & Gradient and relevance-propagation attributions for neural networks & \href{https://github.com/albermax/innvestigate}{\nolinkurl{github.com/albermax/innvestigate}} & \cite{shokri2021privacy} \\
+TRAK & Data attribution for large models & \href{https://github.com/MadryLab/trak}{\nolinkurl{github.com/MadryLab/trak}} & \cite{park2023trak} \\
+\midrule
+\multicolumn{4}{l}{\grp{Mechanistic interpretability}} \\
+TransformerLens & Access to and editing of transformer activations & \href{https://github.com/TransformerLensOrg/TransformerLens}{\nolinkurl{github.com/TransformerLensOrg/TransformerLens}} & \cite{khoriaty2025don} \\
+SAELens & Loading SAEs and editing their activations; built on TransformerLens & \href{https://github.com/decoderesearch/SAELens}{\nolinkurl{github.com/decoderesearch/SAELens}} & \cite{khoriaty2025don} \\
+Gemma Scope & Pretrained SAEs for Gemma~2 models & \href{https://huggingface.co/google/gemma-scope-2b-pt-res}{\nolinkurl{huggingface.co/google/gemma-scope-2b-pt-res}} & \cite{farrell2024applying,khoriaty2025don,ashuach2026crisp} \\
+\midrule
+\multicolumn{4}{l}{\grp{Unlearning and evaluation}} \\
+OpenUnlearning & Unlearning algorithms, benchmarks and metrics in one framework & \href{https://github.com/locuslab/open-unlearning}{\nolinkurl{github.com/locuslab/open-unlearning}} & \cite{goel2026auditing,song2026measure} \\
+SalUn code & Saliency-based unlearning for classification and generation & \href{https://github.com/OPTML-Group/Unlearn-Saliency}{\nolinkurl{github.com/OPTML-Group/Unlearn-Saliency}} & \cite{fan2023salun} \\
+WMDP and RMU & Hazardous-knowledge benchmark, RMU code and models & \href{https://wmdp.ai}{\nolinkurl{wmdp.ai}} & \cite{li2024wmdp} \\
+lm-evaluation-harness & Standardized prompts for multiple-choice evaluation & \href{https://github.com/EleutherAI/lm-evaluation-harness}{\nolinkurl{github.com/EleutherAI/lm-evaluation-harness}} & \cite{li2024wmdp} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
 \subsection*{Performance results on benchmark datasets}
 
 Tables~\ref{tab:perfvision} and~\ref{tab:perfllm} collect results reported
@@ -1051,7 +1174,38 @@ retrained reference as a baseline; some compare only against the original
 model or against other approximate methods. Fourth, recovery testing is
 absent from most rows, so reported figures measure suppression at evaluation
 time rather than durable forgetting. The values are therefore reproduced as
-published and illustrate patterns rather than rank methods.
+published and illustrate patterns rather than rank methods. The metrics used in these tables, and the explanation-based metrics
+used by the verification studies, are defined in Table~\ref{tab:metrics}.
+
+\begin{table}[!tbp]
+\centering\tablestyle
+\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Metrics used to evaluate unlearning and the explanations applied to it.} The direction column states the value expected after successful unlearning. MIA, membership-inference attack; SAE, sparse autoencoder; $M_r$, retrained reference model.}
+\label{tab:metrics}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{1.5cm} l}
+\toprule
+\hd{Metric} & \hd{What it measures} & \hd{Expected after unlearning} & \hd{Access} & \hd{Ref.} \\
+\midrule
+\multicolumn{5}{l}{\grp{Unlearning (output and privacy)}} \\
+Forget accuracy; unlearning accuracy (UA) & Accuracy on $D_f$; UA is 1 minus this accuracy & Close to that of $M_r$; 0\% under class forgetting & Queries & \cite{fan2023salun} \\
+Retain and test accuracy & Fidelity on $D_r$ and generalization on test data & Close to that of $M_r$ & Queries & \cite{fan2023salun} \\
+MIA efficacy & Privacy of the unlearned model on $D_f$ measured by membership inference & Close to that of $M_r$ & Queries & \cite{fan2023salun} \\
+Forget quality (TOFU) & Statistical test comparing the unlearned model with retain-only models on the forget set & Higher & Queries & \cite{maini2024tofu} \\
+Model utility (TOFU); MMLU accuracy & Performance on data and tasks outside the forget set & Unchanged & Queries & \cite{maini2024tofu,li2024wmdp} \\
+Recovered accuracy & Accuracy on the target after relearning on a few forget samples & Remains low & Fine-tuning & \cite{lucki2024adversarial} \\
+\midrule
+\multicolumn{5}{l}{\grp{Explanation and representation}} \\
+Heatmap coverage; attention shift & Change in attribution maps on forgotten data & Less attention to forgotten patterns & Gradients & \cite{vidal2025verifying} \\
+Trigger attention ratio & Share of Grad-CAM attention on trigger regions versus object regions & Lower & Gradients & \cite{hoang2025illuminating} \\
+Heatmap shift; graph edit distance; residual attribution & Change in graph-neural-network explanations and residual influence of the removed node or edge & Clear shift; low residual attribution & Gradients & \cite{ahsan2026forget} \\
+Linear-probe accuracy & Decodability of the forgotten class from internal features & No higher than that of $M_r$ & Activations & \cite{gao2026illusion} \\
+SAE restoration & Whether steering class-specific SAE features restores the forgotten class & No restoration & Activations & \cite{jang2026suppression} \\
+Information decomposition; activation patching & Residual information about the target and the depth of unlearning & Little residual information & Weights and activations & \cite{goel2026auditing,lee2026measuring} \\
+Sanity checks & Whether explanations change under model and label randomization & Explanations change & Gradients & \cite{adebayo2018sanity} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
 
 On classification and vision benchmarks (Table~\ref{tab:perfvision}),
 methods that restrict updates to salient or localized parameters are
@@ -1144,7 +1298,7 @@ model on five forget-set samples.\cite{zhuang2025seuf,wang2026exact,ashuach2026c
 \caption{\textbf{Representative benchmark datasets for machine unlearning.}
 Year, year of first public release; Ref., reference.}
 \label{tab:datasets}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.75cm} >{\centering\arraybackslash}p{0.65cm} >{\raggedright\arraybackslash}p{2.85cm} >{\raggedright\arraybackslash}p{1.25cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash\tiny}p{2.9cm} c}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.75cm} >{\centering\arraybackslash}p{0.75cm} >{\raggedright\arraybackslash}p{2.85cm} >{\raggedright\arraybackslash}p{1.4cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash\tiny}p{2.9cm} c}
 \toprule
 \hd{Database} & \hd{Year} & \hd{Number of samples} & \hd{Modality} & \hd{Assessment metric(s)} & \hd{\scriptsize Database link} & \hd{Ref.} \\
 \midrule
@@ -1194,7 +1348,7 @@ Out., output-level; Rep., representation-level; MIA, membership-inference attack
 $^{a}$Computed as 100 $-$ unlearning accuracy (UA) reported in the source.
 $^{b}$Linear-probe recall on the forgotten class.}
 \label{tab:perfvision}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{1.6cm} >{\centering\arraybackslash}p{1.4cm} >{\centering\arraybackslash}p{1.4cm} >{\centering\arraybackslash}p{0.9cm} >{\centering\arraybackslash}p{1.1cm} >{\centering\arraybackslash}p{1.4cm} l}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{2.35cm} >{\centering\arraybackslash}p{1.95cm} >{\centering\arraybackslash}p{1.75cm} >{\centering\arraybackslash}p{1.85cm} >{\centering\arraybackslash}p{1.75cm} >{\centering\arraybackslash}p{1.7cm} l}
 \toprule
 \hd{Setting} & \hd{Forget acc.} & \hd{Retain acc.} & \hd{Test acc.} & \hd{MIA} & \hd{Probe} & \hd{Evaluation} & \hd{Ref.} \\
 \midrule
@@ -1222,7 +1376,7 @@ $^{a}$Average of the source's utility metrics (retain set, real authors, world f
 $^{b}$Accuracy after fine-tuning the unlearned model on five forget-set samples.}
 \label{tab:perfllm}
 \raggedright\textbf{a}\enspace TOFU\par\smallskip
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.5cm} l}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.7cm} l}
 \toprule
 \hd{Method; model; forget split} & \hd{Forget quality} & \hd{Model utility} & \hd{Evaluation} & \hd{Ref.} \\
 \midrule
@@ -1233,7 +1387,7 @@ NPO + WAGLE; LLaMA2-7B-chat; 10\% forget & 1.0000 (0.3595) & 0.6189$^{a}$ (0.903
 
 \bigskip
 \textbf{b}\enspace WMDP\par\smallskip
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.4cm} >{\centering\arraybackslash}p{1.6cm} >{\centering\arraybackslash}p{1.5cm} l}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{1.8cm} >{\centering\arraybackslash}p{1.4cm} >{\centering\arraybackslash}p{1.6cm} >{\centering\arraybackslash}p{1.7cm} l}
 \toprule
 \hd{Method; model; subset} & \hd{Forget acc.} & \hd{MMLU} & \hd{Recovered} & \hd{Evaluation} & \hd{Ref.} \\
 \midrule
@@ -1244,6 +1398,84 @@ RMU; Zephyr-7B-$\beta$; Bio & 29.9 (64.4) & 57.1 (58.1) & 62.4$^{b}$ & Rec. & \c
 \bottomrule
 \end{tabularx}
 \end{table}
+
+% =====================================================================
+\section*{Regulatory and stakeholder perspectives}
+
+Requests to forget arise largely from legal rights, and the explanations
+that accompany unlearning are read by people with different roles and
+levels of access. This section relates the methods reviewed above to the
+main legal provisions and to the parties that rely on evidence of
+forgetting. Table~\ref{tab:regulation} lists the provisions of the GDPR
+and the EU AI Act that bear on deletion and
+explanation.\cite{eu2016gdpr,eu2024aiact}
+
+\begin{table}[!tbp]
+\centering\tablestyle
+\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Legal provisions relevant to explainable machine unlearning.}
+The requirement column paraphrases the provision. GDPR, General Data
+Protection Regulation (Regulation (EU) 2016/679); AI Act, Regulation (EU)
+2024/1689; Art., Article.}
+\label{tab:regulation}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X c}
+\toprule
+\hd{Provision} & \hd{Requirement} & \hd{Relevance to explainable unlearning} & \hd{Ref.} \\
+\midrule
+\multicolumn{4}{l}{\grp{GDPR}} \\
+Art.~17 & Erasure of personal data without undue delay when a listed ground applies & Defines the deletion request; its extension to trained models is unsettled & \cite{eu2016gdpr} \\
+Arts.~13(2)(f) and 15(1)(h) & Meaningful information about the logic involved in automated decision-making & Concerns explanations of model logic, not evidence of deletion & \cite{eu2016gdpr} \\
+Art.~22 and Recital~71 & Right not to be subject to solely automated decisions; the recital refers to obtaining an explanation of the decision & Sets the decision-level scope of explanation duties & \cite{eu2016gdpr} \\
+\midrule
+\multicolumn{4}{l}{\grp{AI Act}} \\
+Art.~10 & Training, validation and testing data of high-risk systems meet quality criteria & Ties data governance to model development; removal of data changes the record & \cite{eu2024aiact} \\
+Art.~13 & High-risk systems are transparent enough for deployers to interpret their output & Requires interpretable output, not evidence of forgetting & \cite{eu2024aiact} \\
+Art.~53(1)(a) and (d) & Providers of general-purpose models document training and evaluation and publish a summary of training content & Provides records against which a later removal could be documented & \cite{eu2024aiact} \\
+Art.~86 & Affected persons may obtain clear and meaningful explanations of the role of a high-risk system in a decision & Explanation right at the level of individual decisions & \cite{eu2024aiact} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\runin{Legal provisions}
+Article~17 of the GDPR gives the data subject a right to obtain the
+erasure of personal data without undue delay when one of the listed
+grounds applies.\cite{eu2016gdpr} The article addresses personal data held
+by a controller and does not mention trained models, and its application
+to model parameters therefore remains
+contested.\cite{feretzakis2025gdpr,zhang2024right} The same regulation
+requires that data subjects receive meaningful information about the logic
+involved in automated decision-making (Articles~13 and~15), and Recital~71
+refers to a right to obtain an explanation of a decision reached by such
+processing.\cite{eu2016gdpr} The AI Act adds obligations at the level of
+the system. High-risk systems must be developed with training, validation
+and testing data that meet quality criteria (Article~10) and must be
+transparent enough for deployers to interpret their output (Article~13),
+and affected persons may obtain clear and meaningful explanations of the
+role of a high-risk system in a decision (Article~86).\cite{eu2024aiact}
+Providers of general-purpose models must keep technical documentation of
+training and evaluation and publish a summary of the content used for
+training (Article~53).\cite{eu2024aiact} The provisions in
+Table~\ref{tab:regulation} do not specify what technical evidence would
+show that a model has forgotten data, so the forms of evidence in
+Table~\ref{tab:evidencetypes} have no agreed legal standing.
+
+\runin{Stakeholders}
+Three groups rely on evidence of forgetting in different ways. Data
+subjects who request deletion need an answer they can understand, whereas
+most representation-level analyses require white-box access to the model
+and expert interpretation.\cite{rybak2026rebel,xue2026stress} Model
+providers hold the weights and can run probes, attribution comparisons and
+circuit analyses, but their reports cannot be checked independently
+without access to the model, and explanations prepared for an audit can
+leak membership information about the training
+data.\cite{shokri2021privacy,huang2024explaining} Auditors and regulators
+need evidence that is reproducible and robust to recovery. Output metrics
+can indicate complete forgetting while probes still recover the
+target,\cite{gao2026illusion,habbati2026gradient} and five forget samples
+restore WMDP-Bio accuracy after RMU from 29.9\% to
+62.4\%.\cite{lucki2024adversarial} Evidence presented to any of these
+groups should therefore state the access level, the forms of evidence
+used and the recovery tests applied, rather than an output score alone.
 
 \FloatBarrier
 % =====================================================================
@@ -1312,9 +1544,9 @@ The development of trustworthy explainable unlearning is limited by the
 lack of benchmarks that evaluate explanations alongside forgetting.
 Existing benchmarks measure forgetting and utility at the output
 level,\cite{maini2024tofu,shi2025muse,li2024wmdp} and testbeds with
-ground-truth parameter localization\cite{boglioni2026lacuna} or
+ground-truth parameter localization~\cite{boglioni2026lacuna} or
 certification frameworks that combine behavioural, privacy,
-representation and robustness requirements\cite{arslan2026ultra} have
+representation and robustness requirements~\cite{arslan2026ultra} have
 appeared only recently. Heterogeneous forget sets, baselines and metrics
 further hinder comparison across studies. A standardized benchmark should
 jointly assess forgetting efficacy, retained utility, privacy leakage,
@@ -1339,7 +1571,7 @@ evidence, which creates an auditing silo.
 \runin{Privacy-preserving explanations for unlearning audits}
 Audit explanations should provide evidence of deletion without
 reconstructing the deleted information. Cryptographic approaches such as
-zero-knowledge proofs of unlearning\cite{wang2025zkunlearner} show that
+zero-knowledge proofs of unlearning~\cite{wang2025zkunlearner} show that
 verification without disclosure is possible in principle, and the
 combination of such guarantees with privacy-hardened explanations remains
 an open direction.
@@ -1359,7 +1591,7 @@ unresolved.
 \runin{Diverse evidence of forgetting}
 No single signal is sufficient to establish forgetting. Studies
 increasingly show that output-level success can coexist with residual
-information in representations\cite{gao2026illusion,yong2026erased} and
+information in representations~\cite{gao2026illusion,yong2026erased} and
 that different forms of evidence capture distinct aspects of
 forgetting.\cite{lu2026association} Table~\ref{tab:evidencetypes} summarizes the forms of evidence
 considered in this Review.
@@ -1409,8 +1641,8 @@ recovery.\cite{song2026measure}
 Comparison with a retrained reference remains the most direct test of
 equivalence, and populations of retrained models can serve as a reference
 distribution for ideal forgetting.\cite{yong2026erased} Formal guarantees
-from certified removal\cite{guo2020certified} and certified mechanistic
-edits\cite{uddin2026certified} provide stronger assurance under stated
+from certified removal~\cite{guo2020certified} and certified mechanistic
+edits~\cite{uddin2026certified} provide stronger assurance under stated
 assumptions and should be regarded as complementary to explanation-based
 evidence.
 
@@ -1511,7 +1743,7 @@ Explainable unlearning must progress from correlational attribution to
 interventional tests that establish whether the identified features,
 parameters, experts or circuits causally mediate the target information.
 The evidence that localization does not uniquely determine the parameters
-to be modified\cite{lee2025localization,hase2023localization} shows that
+to be modified~\cite{lee2025localization,hase2023localization} shows that
 correlation with a target is insufficient.
 
 Recent studies have begun to address this requirement. Mechanistic
@@ -1564,6 +1796,17 @@ leak the information being deleted, the gap between white-box analyses
 and black-box auditing, the cost of explanation at the scale of
 foundation models and the absence of evaluation under sequential
 deletion requests.
+
+This Review has several limitations. The literature was collected from
+OpenAlex, which aggregates metadata from more than 250 scholarly
+sources, and from the arXiv API; dedicated searches of Scopus and
+IEEE~Xplore were not conducted, and forward or backward citation
+snowballing was not performed, so relevant studies indexed exclusively
+in those databases may have been missed. Study screening and role
+assignment were carried out by two reviewers rather than by independent
+parallel coding with formal inter-rater agreement, which limits
+reproducibility of the classification. Finally, the rapid growth of the
+field means that studies published after the search date are not covered.
 
 We recommend that priority be given to open benchmarks, shared
 evaluation code and transparent reporting of explanation-based and

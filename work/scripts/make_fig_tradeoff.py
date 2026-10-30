@@ -13,8 +13,8 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7, "axes.linewid
 UNL, REF, OUTC = "#7B5EA7", "#9AA3AF", "#2F6DB5"
 
 # a: (label, unlearned probe, retrained probe, source)  forget acc. is 0 / 0 in every row
-A = [("CIFAR-10\nprobe accuracy", 92.57, 77.35), ("CIFAR-10\nprobe recall$^{\\ast}$", 98.0, 91.8),
-     ("CIFAR-100\nprobe accuracy", 77.80, 85.20), ("CIFAR-100\nprobe recall$^{\\ast}$", 92.5, 87.4)]
+A = [("CIFAR-10\nprobe\naccuracy", 92.57, 77.35), ("CIFAR-10\nprobe\nrecall$^{\\ast}$", 98.0, 91.8),
+     ("CIFAR-100\nprobe\naccuracy", 77.80, 85.20), ("CIFAR-100\nprobe\nrecall$^{\\ast}$", 92.5, 87.4)]
 # b: (label, subset, before forget, after forget, before MMLU, after MMLU, colour)
 B = [("GA + SEUF", "Cyber", 41.92, 29.87, 59.79, 50.12, "#E07B39"),
      ("GA + EXACT", "Cyber", 41.92, 26.57, 59.79, 58.81, "#C0392B"),
