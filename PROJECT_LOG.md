@@ -5,7 +5,25 @@ Owner: the user (PhD student; supervisor wrote the original outline). Replies to
 
 ---
 
-## 0. CURRENT STATUS (read this first): 19 Oct 2026
+## 0. CURRENT STATUS (read this first): 30 Oct 2026
+
+**Session 7 (29–30 Oct 2026): Phase 1 enhancements, done in a COPY folder on branch `dev/figures`.**
+- Rule from the user: do not edit `overleaf_outline/main.tex` directly. All new work is in `overleaf_outline_dev/` (zip: `NEW_overleaf_phase1-3_30Oct.zip`; the zip on Overleaf is `OLD_overleaf_uploaded_29Oct.zip` plus the pasted citation fix). The user runs every git command; Claude only suggests them.
+- Earlier this session, on `main` (already committed by the user): citation style changed to square brackets (`numbers,sort&compress,square`); Reference columns of Tables 1–4 now plain `\cite{}`; Tables 3–4 use `X` for the first column and `l` for Ref.; author block is a 3-column tabular with emails; `paper.tex` renamed to `main.tex` (outline archived in `work/archive/`).
+- Baseline chosen by the supervisor: Ali et al. 2023, Information Fusion 99:101805 (PDF in `supervisor_papers/`). Bib key `ali2023explainable` added to `overleaf_outline_dev/references.bib` (verified from the PDF).
+- New in the dev copy:
+  - **Table `tab:surveys`** (Introduction): coverage of 5 MU surveys + Ali et al. + this Review. Every mark checked against the survey full text in `work/fulltext/` (section headings + keyword context); surveys without full text were left out.
+  - **Fig. `fig:evidence`** (`work/scripts/make_fig_pyramid.py`): evidence layers; counts parsed from Table 1 (16 Out., 6 Rec., 4 Rep., 1 formal; 0 of 19 report all three).
+  - **Fig. `fig:rolemap`** (`work/scripts/make_fig_rolemap.py`): lifecycle role × model family for the 116 core studies. Model families were read by Claude from abstracts: `work/data/core_model_labels.csv` (confidence column). **User should spot-check the low-confidence rows.**
+  - Two prose paragraphs in the Section 4 intro and one in the Introduction.
+- Compiled with Tectonic 0.17 (installed via brew this session). Only new warnings: two empty-box overfulls (<5 pt) from `lineno` inside the surveys table, same kind as the pre-existing Table 2 warnings.
+- Publications-per-year figure was NOT added: it already exists as Fig. 2a.
+- Before merging dev into main: re-run `prepare_verification.py` → `remap_verdicts.py` → `build_verify_xlsx.py` (new citations of `ali2023explainable` and new sentences).
+
+
+**Phase 2 (30 Oct 2026, partial, in overleaf_outline_dev/):** added Fig. lifecycle sunburst (`work/scripts/make_fig_lifecycle.py`, counts from `work/data/fig_rolemap_numbers.json`: Before 15, During 39, After 47, Across 15) with one prose paragraph in Section 4 intro, and Table `tab:abbrev` (20 abbreviations, expansions taken from the paper text) before the bibliography. Backup: `work/dev_main_before_phase2.tex`. Citation keys unchanged. Phase 2 completed later the same day: Table tab:modalities (XAI side, 4 explanation modalities) and Table tab:mechanisms (MU side, 8 unlearning mechanisms), Table tab:evidencetypes (7 forms of evidence), Table tab:properties (5 unlearning + 6 explanation properties), and Fig. fig:tradeoff (`work/scripts/make_fig_tradeoff.py`, values only from tab:perfvision and tab:perfllm). All cell content and citations taken from the paper's own text; citation key set unchanged. Backup: `work/dev_main_before_phase2b.tex`. The 2D taxonomy tree was not built because Fig. 1 (fig:overview) already gives that taxonomy. **Phase 3 (30 Oct 2026):** Fig. tradeoff panel-a labels changed from author names to metric names (probe accuracy / probe recall), sources cited by number in the caption; new Table tab:targets (studies of tab:studies grouped by unlearning target with Out./Rep./Rec. counts, computed from tab:studies), placed after tab:studies; fig_evidence redrawn as an annotated network schematic with one reported example per layer and a waffle chart of the 16/4/6/1 of 20 counts (`work/scripts/make_fig_evidence.py`; the old pyramid script is kept as make_fig_pyramid.py). Backup: `work/dev_main_before_phase3.tex`.
+
+## 0a. Status at end of session 6: 19 Oct 2026
 
 **Session 6 completed all four audit phases.** Estimated readiness: **~93%**. Remaining: Fig. 3 draw.io export by user, column-L sign-off, back matter, supervisor review.
 
