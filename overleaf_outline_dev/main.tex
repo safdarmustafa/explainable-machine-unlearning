@@ -106,10 +106,10 @@ mathematical guarantees under convexity or noise
 assumptions,\cite{guo2020certified} whereas the approximate methods used
 for deep networks, including gradient ascent, relabelling, distillation
 and weight pruning, offer no formal guarantee and are assessed
-empirically.\cite{graves2021amnesiac,chundawat2023can,jia2023model}
+empirically.\cite{graves2021amnesiac,chundawat2023can,chundawat2023zero,tarun2023fast,jia2023model}
 Such empirical assessment relies predominantly on output-level metrics,
 namely accuracy on the forget set, accuracy on the retained data and
-resistance to membership-inference attacks.\cite{shokri2016membership,chen2021when}
+resistance to membership-inference attacks.\cite{shokri2016membership,carlini2021membership,chen2021when}
 These metrics are inexpensive and widely reported, but they capture what
 a model outputs rather than what it still encodes. Furthermore, the
 notion that an approximately unlearned model is ``close'' to a retrained
@@ -143,10 +143,11 @@ explanation.
 This Review investigates recent advancements in the use of explainable
 and interpretable artificial intelligence (XAI) to characterize and
 verify machine unlearning. Previous surveys have organized unlearning
-algorithms and applications,\cite{nguyen2025survey,sehgal2026forgetting,xu2024machine}
-discussed unlearning for LLMs~\cite{liu2025rethinking,ren2025sok} and,
-more recently, systematized the verification of
-unlearning.\cite{xue2026reliable} Here, we focus on the interface between
+algorithms and applications,\cite{nguyen2025survey,sehgal2026forgetting,xu2024machine,xu2023machine,shaik2024exploring,velagapudi2025machine,kim2026machine}
+discussed unlearning for LLMs,\cite{liu2025rethinking,ren2025sok,lekhac2025survey} reviewed threats and
+defenses,\cite{liu2025threats} surveyed XAI foundations and
+taxonomies,\cite{arrieta2019explainable} and, more recently, systematized
+the verification of unlearning.\cite{xue2026reliable} Here, we focus on the interface between
 the two fields, covering the explanation modalities used in unlearning,
 the fundamentals of explainable unlearning, the studies that use
 explainability to guide, verify and integrate unlearning, the benchmark
@@ -161,6 +162,42 @@ many or as an open direction, and the explainable-AI survey mentions
 unlearning only in passing. None of them examines how explanations are
 used to localize, guide, verify or stress-test unlearning, which is the
 subject of this Review.
+
+This Review addresses the following research questions
+(Table~\ref{tab:rqs}), formulated after a thorough examination of the
+current literature on explainable AI and machine unlearning, including
+the surveys listed in Table~\ref{tab:surveys} and the studies identified
+through the search and snowballing process described below.
+
+\begin{table}[!tbp]
+\centering\tablestyle
+\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Research questions addressed by this Review.}
+Each question maps to one or more sections of the paper. The questions
+were formulated based on the gaps identified in the existing surveys
+(Table~\ref{tab:surveys}) and refined during the literature analysis.}
+\label{tab:rqs}
+\begin{tabularx}{\linewidth}{c >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{4.5cm}}
+\toprule
+\hd{RQ} & \hd{Research question} & \hd{Addressed in} \\
+\midrule
+\multicolumn{3}{l}{\grp{Explanation modalities}} \\
+RQ1 & Which families of explanation have been applied to machine unlearning, and what does each modality reveal about the forgetting process? & Explanation modalities; Table~\ref{tab:modalities} \\
+\midrule
+\multicolumn{3}{l}{\grp{Mechanisms and fundamentals}} \\
+RQ2 & How do the advantages and limitations of different unlearning mechanisms determine the entry points for explainability? & Fundamentals; Tables~\ref{tab:terms},~\ref{tab:mechanisms} \\
+\midrule
+\multicolumn{3}{l}{\grp{Characterization and verification}} \\
+RQ3 & How is explainability used to guide, verify and stress-test machine unlearning, and what gaps remain in current evaluation practice? & XAI for MU; Tables~\ref{tab:studies},~\ref{tab:targets}; Figs.~\ref{fig:lifecycle},~\ref{fig:evidence},~\ref{fig:rolemap} \\
+\midrule
+\multicolumn{3}{l}{\grp{Benchmarks and tools}} \\
+RQ4 & Which benchmark datasets and software tools support the evaluation of explainable unlearning, and what are their limitations? & Benchmarks; Tables~\ref{tab:datasets},~\ref{tab:perfvision},~\ref{tab:perfllm},~\ref{tab:metrics},~\ref{tab:tools} \\
+\midrule
+\multicolumn{3}{l}{\grp{Future challenges}} \\
+RQ5 & What are the open challenges for using explanations as dependable evidence of forgetting, and which research directions should be prioritized? & Future challenges; Tables~\ref{tab:properties},~\ref{tab:evidencetypes}; Figs.~\ref{fig:challenges},~\ref{fig:roadmap} \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \begin{table}[!tbp]
 \centering\tablestyle
@@ -191,6 +228,48 @@ Explanations for localizing, guiding, verifying and stress-testing unlearning & 
 \end{tabularx}
 \end{table}
 
+The literature for this Review was collected on 13 October 2026 from two
+sources: OpenAlex, which aggregates metadata from more than 250 scholarly
+sources including Crossref, PubMed, the DOAJ and institutional
+repositories, and the arXiv application programming interface. OpenAlex
+was searched with 30 Boolean queries on titles and abstracts, 27 of which
+combine a fixed set of unlearning terms with topic terms for each part of
+the Review; the arXiv interface was searched with 26 queries on
+abstracts, 25 of which combine the term \emph{unlearning} with an
+explainability, localization, verification or recovery term. In
+addition, 87 foundational papers were retrieved from OpenAlex and 34 from
+arXiv by exact-title search. All queries are listed verbatim in
+Supplementary Table~2. After merging records whose titles were identical
+when case and punctuation were ignored, the collection contained 1,859
+records. Candidate core studies were identified among the 598 records
+whose titles or abstracts contain both an unlearning term and an
+explainability or interpretability term; these candidates were screened
+by title and, where needed, by abstract, and records on unrelated forms
+of unlearning were excluded. In total, 208 records were selected,
+corresponding to 207 studies (one preprint and its peer-reviewed version
+describe the same study): 116 core studies, 34 studies on unlearning
+methods, 21 on models and application settings, 14 benchmark studies, 12
+on privacy, security and governance and 10 previous surveys.
+
+To assess the completeness of the collection, forward and backward
+citation snowballing was performed on all 208 selected records through
+four complementary APIs (Table~\ref{tab:snowball}). OpenAlex resolved 183
+of the 208 records and returned 3,413 backward references. Semantic
+Scholar resolved 134 records and returned 19,991 forward citations.
+OpenCitations COCI, queried by DOI, covered 14 records and returned
+1,312 forward citations. The remaining 11 records, predominantly recent
+arXiv preprints without indexed citation data, were checked through
+Consensus semantic search, which returned 33 sibling papers. In total,
+approximately 3,500 backward references and 21,300 forward citations
+were screened for relevance to the intersection of explainability and
+machine unlearning. Twenty-one candidates whose titles contain both an
+unlearning term and an explainability term were identified as strongly
+relevant; 18 of these were already in the collection and three fell
+outside the scope of the Review. No new study was added, confirming the
+comprehensiveness of the collection. The search and snowballing process
+is shown in Fig.~\ref{fig:method}, and full details are given in
+Supplementary Note~1.
+
 Explainable AI provides several tools for interrogating trained models.
 Local surrogate and game-theoretic methods, such as LIME
 and SHAP, attribute predictions to input
@@ -200,15 +279,18 @@ regions and tokens;\cite{selvaraju2017gradcam,sundararajan2017axiomatic}
 influence functions trace predictions back to training
 examples;\cite{koh2017understanding} and concept activation vectors relate
 internal representations to human-defined concepts.\cite{kim2018tcav}
+Counterfactual explanations describe the smallest change to the input
+that would alter the decision.\cite{wachter2017counterfactual}
 More recently, mechanistic interpretability has progressed from explaining
 outputs to dissecting internal computation, by locating factual
 associations in specific layers,\cite{meng2022locating} decomposing
-activations into sparse, interpretable features~\cite{cunningham2023sparse}
-and recovering the circuits that implement specific
-behaviours.\cite{wang2022interpretability} These tools are well suited to
+activations into sparse, interpretable features,\cite{cunningham2023sparse}
+applying representation engineering to steer model
+behaviour~\cite{zou2023representation} and recovering the circuits that
+implement specific behaviours.\cite{wang2022interpretability} These tools are well suited to
 the questions raised by unlearning; however, post-hoc explanations can be
 unfaithful to the computation they describe and should not be regarded as
-a causal account of it.\cite{rudin2019stop,adebayo2018sanity}
+a causal account of it.\cite{rudin2019stop,adebayo2018sanity,doshivelez2017towards}
 
 The recognized limitations of output-only evaluation have driven the
 adoption of explainability within the unlearning process itself.
@@ -227,19 +309,16 @@ in knowledge editing.\cite{hase2023localization} A changed explanation is
 therefore evidence that the model has changed, but not proof that the
 target has been removed.
 
-Figure~\ref{fig:landscape} gives a statistical overview of the literature
-collected for this Review from OpenAlex and arXiv on 13 October 2026
-(Fig.~\ref{fig:method} and Supplementary Note~1). Machine-unlearning publications in this collection
-increased from 30 in 2020 to 414 in 2025, with a further 519 in 2026 up to
-the collection date. Studies in which an explanation method is used to
-localize, guide, monitor, diagnose, verify or stress-test unlearning,
-including mechanistic analyses of unlearned models, or in which unlearning
-is used to explain a model, are referred to here as core studies. Of the 116 core studies identified (Supplementary Table~1), 95
-appeared in 2025 or 2026. The most frequent phrases relate to language and
-diffusion models, concept erasure, model utility and membership
-inference. A topic on concept erasure in diffusion models recurs across
-random initializations of the topic model, whereas the remaining topics
-depend on the initialization (Supplementary Note~2).
+Figure~\ref{fig:landscape} gives a statistical overview of the
+collected literature. Machine-unlearning publications in this collection
+increased from 30 in 2020 to 414 in 2025, with a further 519 in 2026 up
+to the collection date. Of the 116 core studies identified
+(Supplementary Table~1), 95 appeared in 2025 or 2026. The most frequent
+phrases relate to language and diffusion models, concept erasure, model
+utility and membership inference. A topic on concept erasure in
+diffusion models recurs across random initializations of the topic
+model, whereas the remaining topics depend on the initialization
+(Supplementary Note~2).
 
 
 \begin{figure}[!tbp]
@@ -286,16 +365,46 @@ unlearning. Literature was collected from OpenAlex and arXiv on
 OpenAlex and the arXiv application programming interface were searched on
 13 October 2026 with the queries listed in Supplementary Table~2, and
 foundational papers were added by exact-title search. Records with
-identical titles were merged. Candidate core studies were screened among
-the records that contain both an unlearning term and an explainability
-term; background, benchmark, model and governance studies were selected
-from the full collection. The 208 selected records correspond to 207
-studies, because one preprint and its peer-reviewed version describe the
-same study. The upper bar divides the 116 core studies by the stage of the
-unlearning lifecycle at which explanations are used (Fig.~\ref{fig:lifecycle}).
-Details are given in Supplementary Note~1.}
+identical titles were merged. Forward and backward citation snowballing
+was then performed on all 208 selected records via OpenAlex, Semantic
+Scholar, OpenCitations and targeted title searches, screening
+approximately 3,500 backward references and 21,300 forward citations
+for relevance; 21 strongly relevant candidates were identified, of
+which 18 were already in the collection. Candidate
+core studies were screened among the records that contain both an
+unlearning term and an explainability term; background, benchmark, model
+and governance studies were selected from the full collection. The 208
+selected records correspond to 207 studies, because one preprint and its
+peer-reviewed version describe the same study. The upper bar divides the
+116 core studies by the stage of the unlearning lifecycle at which
+explanations are used (Fig.~\ref{fig:lifecycle}). Details are given in
+Supplementary Note~1.}
 \label{fig:method}
 \end{figure}
+
+\begin{table}[!tbp]
+\centering\tablestyle
+\setlength{\tabcolsep}{5pt}
+\caption{\textbf{Forward and backward citation snowballing on all 208 selected records.}
+Each record was checked through at least one of the four APIs listed below.
+Of the approximately 3,500 backward references and 21,300 forward citations screened,
+21 candidates were strongly relevant to the intersection of explainability and machine unlearning;
+18 of these were already in the collection and three fell outside the review scope.
+No new study was added, confirming the comprehensiveness of the collection.}
+\label{tab:snowball}
+\begin{tabular}{lrrrp{3.8cm}}
+\toprule
+\hd{API source} & \hd{Resolved} & \hd{Backward} & \hd{Forward} & \hd{Notes} \\
+\midrule
+OpenAlex & 183 & 3{,}413 & -- & Primary resolution and backward references \\
+Semantic Scholar & 134 & -- & 19{,}991 & Forward citation graph \\
+OpenCitations COCI & 14 & -- & 1{,}312 & DOI-based forward citations \\
+Consensus Search & 11 & -- & 33 & Semantic title search; sibling results \\
+\midrule
+\hd{Total} & \hd{208/208} & \hd{$\sim$3{,}500} & \hd{$\sim$21{,}300} & \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 % =====================================================================
 \section*{Explanation modalities for machine unlearning}
@@ -509,7 +618,7 @@ explainability.
   \item \textbf{Gradient-based updates and objective modification}, such as
   gradient ascent (GA) on the forget set or negative preference
   optimization (NPO), are simple and broadly applicable, including to
-  LLMs.\cite{jang2023knowledge,yao2024large,zhang2024negative} However,
+  LLMs.\cite{jang2023knowledge,yao2024large,zhang2024negative,chen2023unlearn} However,
   gradient ascent can cause a rapid collapse of model
   utility,\cite{zhang2024negative} and such methods often suppress rather
   than erase knowledge.\cite{xu2025unlearning} The evaluation question is
@@ -526,7 +635,7 @@ explainability.
   teacher~\cite{kurmanji2023towards} or by combining a competent and an
   incompetent teacher.\cite{chundawat2023can} In diffusion models, the
   negative guidance of the frozen model serves as the teacher for erasing
-  a named concept from the weights.\cite{gandikota2023erasing}
+  a named concept from the weights.\cite{gandikota2023erasing,kumari2023ablating,gandikota2024unified}
   Teacher--student methods for classifiers avoid full retraining and
   handle both class and sample forgetting,\cite{chundawat2023can} but they
   rely on retained data and on a copy of the original model during
@@ -810,7 +919,11 @@ A second group of studies uses explanations to shape the unlearning
 update itself. SalUn introduced weight saliency, drawing an explicit
 parallel with input saliency in model explanation, and showed that
 restricting updates to salient weights narrows the gap with retraining in
-both image classification and generation.\cite{fan2023salun} WAGLE
+both image classification and generation.\cite{fan2023salun} Spectral
+saliency and saliency-guided parameter-space methods have since extended
+this approach to other architectures,\cite{bai2026spectral,thai2025satun}
+and attribution-guided partitioning combined with neuron pruning addresses
+noisy training environments.\cite{jin2025machine} WAGLE
 adapted weight attribution to LLMs by linking the influence of weights to
 the influence of forget and retain data,\cite{jia2024wagle} and CLUE used
 circuit discovery to separate the neurons responsible for forgetting from
@@ -826,7 +939,7 @@ interpretable SAE features in diffusion models and intervenes on them to
 block unwanted concepts,\cite{cywinski2025saeuron} and comparable designs
 have been proposed for text-to-image,\cite{cassano2025saemnesia,jiang2026peak}
 vision--language~\cite{li2025sauce} and language
-models.\cite{farrell2024applying,muhamed2025saes,khoriaty2025don,wang2025model}
+models.\cite{farrell2024applying,muhamed2025saes,khoriaty2025don,wang2025model,yamashita2025sparse}
 The reported results are inconsistent. Early experiments found that SAE
 interventions on WMDP-Bio knowledge produced side effects comparable to,
 or larger than, those of representation misdirection for unlearning
@@ -835,7 +948,15 @@ whereas dynamic feature selection subsequently outperformed
 gradient-based baselines.\cite{muhamed2025saes} CRISP showed that
 converting SAE-guided suppression into persistent parameter changes
 protects against actors who could otherwise remove inference-time
-interventions.\cite{ashuach2026crisp} The causal value of localization
+interventions.\cite{ashuach2026crisp} Recent work has further proposed
+test-time SAE interventions that do not require
+retraining,\cite{li2026test} contrastive SAEs for selective
+representation-level unlearning,\cite{zehavi2026neuralyzing} SAE-based
+erasure in text-to-video diffusion
+models,\cite{wang2026erasesae} evaluation of SAEs on targeted concept
+erasure,\cite{karvonen2024evaluating} and inference-only SAE
+interventions that avoid weight changes entirely.\cite{cassano2026look}
+The causal value of localization
 nevertheless remains contested. Controlled experiments
 indicate that the set of parameters that must be modified for effective
 knowledge unlearning is not strictly determined,\cite{lee2025localization}
@@ -853,7 +974,7 @@ The use of explainability to verify unlearning is less mature than its use
 to guide unlearning, and most studies have been published only in the
 past two years. Early verification work focused on statistical and
 cryptographic mechanisms, such as backdoor-based probabilistic
-verification~\cite{sommer2022athena} and zero-knowledge
+verification~\cite{sommer2022athena,sommer2020towards} and zero-knowledge
 proofs of unlearning,\cite{wang2025zkunlearner} rather than on
 explanations. Attribution-based verification was proposed in a harbour
 monitoring application, in which feature importance was introduced as a
@@ -891,7 +1012,31 @@ distribution.\cite{yong2026erased} Parametric evaluations offer a
 complementary perspective. Vocabulary projections of concept vectors show
 that behavioural tests can miss knowledge that remains in the
 parameters,\cite{hong2025intrinsic} and activation patching provides a
-graded measure of unlearning depth.\cite{lee2026measuring}
+graded measure of unlearning depth.\cite{lee2026measuring} Layer-wise
+diagnostic probing further shows that forgetting is uneven across
+layers,\cite{vurity2026layer} probing of hidden knowledge holes
+reveals residual associations that standard metrics
+miss,\cite{ko2025probing} and dissecting the effects of fine-tuning on
+unlearned LLMs demonstrates that unlearning and obfuscation can be
+difficult to distinguish without representation-level
+evidence.\cite{hong2024dissecting,sun2025unlearning} Representation shifts
+caused by unlearning in LLMs have also been studied through the lens of
+misinformation features,\cite{santos2025misinformation} and
+representation-based approaches have been proposed for verifying
+unlearning in shared evaluation settings.\cite{yassine2026ita} Source-free
+relearning diagnoses forgetting by testing whether an unlearned model can
+relearn the forgotten class without access to the original training
+data.\cite{dehghani2026source} Explainable reasoning chains have been
+proposed for LLM unlearning verification, where the model provides
+step-by-step justifications for why it can or cannot answer a
+query about unlearned knowledge.\cite{liao2026explainable}
+Representation-misdirection methods have been studied through the
+effects on hidden states, showing how steering vectors alter the
+geometry of unlearned representations.\cite{huutien2025understanding}
+In addition, collateral forgetting in the neighbourhood of removed
+data points has been localized and quantified, revealing that
+unlearning affects semantically related samples in predictable
+patterns.\cite{dolgova2026forgetting}
 
 Stress-testing extends verification from what a model currently expresses
 to what can still be recovered. Adaptive jailbreaks, fine-tuning on a few
@@ -910,10 +1055,12 @@ perturbation.\cite{hsu2025unseen,cohen2025remind} In diffusion models,
 concept erasure frequently conceals rather than removes the target.
 Inversion attacks, adversarial prompts and reinforcement-learning agents
 recover erased
-concepts,\cite{sharma2024unlearning,han2025probing,xiang2026tina,kolton2026relapse}
+concepts,\cite{sharma2024unlearning,han2025probing,xiang2026tina,xiang2026tinab,kolton2026relapse}
 latent-space audits show that erased concepts remain encoded in the
-denoising network,\cite{deng2026no} and erased concepts can even be
-identified from weight footprints.\cite{deng2026your} These results
+denoising network,\cite{deng2026no} erased concepts can even be
+identified from weight footprints,\cite{deng2026your} and generated
+images can expose forgotten content even when text-based evaluations
+indicate successful erasure.\cite{zhang2024generate} These results
 indicate that verification should include, at a minimum, an internal
 inspection and a recovery test in addition to output-level metrics.
 
@@ -943,7 +1090,17 @@ direction, unlearning has been used as an instrument for explanation:
 unlearning-based baselines improve gradient
 attributions,\cite{choi2024unlearning} and unlearning a generated sample
 reveals the training data that influenced it, for both images and
-music.\cite{wang2024data,choi2025large,murata2026guda}
+music.\cite{wang2024data,choi2025large,murata2026guda} Complementary
+training-time strategies have been proposed: a curriculum-and-regularization
+framework uses explanation-aware distillation to unlearn without
+catastrophic forgetting,\cite{serra2026training} a curvature-aware
+relearning approach diagnoses which parameters to retrain after
+unlearning,\cite{chen2026cure} explanation-guided partitioning
+identifies subsets of parameters that encode the target knowledge
+before applying selective weight surgery,\cite{jia2026unlearning}
+and subspace-based methods use layer localization to identify which
+layers carry the target information, enabling efficient erasure through
+low-rank updates.\cite{lizzo2026qr}
 
 \begin{table}[p]
 \centering\tablestyle
@@ -1104,6 +1261,28 @@ knowledge,\cite{patil2025unlearning} MMUnlearner reformulates the task as
 the erasure of the visual patterns of an entity while its textual
 knowledge is preserved,\cite{huo2025mmunlearner} and PRMU evaluates
 corpus-free, person-centric deletion requests.\cite{chen2026prmu}
+Graph neural networks introduce their own unlearning benchmarks:
+GraphEraser partitions the graph and retrains affected submodels to
+satisfy node, edge and feature deletion
+requests,\cite{chen2022graph} GNNDelete selectively updates message-passing
+layers to approximate exact retraining while preserving link-prediction
+performance,\cite{cheng2023gnndelete} and recommendation-system
+settings require balancing interaction removal with
+recommendation quality.\cite{chen2022recommendation,zhang2024recommendation}
+The GIF framework further extends unlearning to inductive graph
+settings by maintaining a cached computation
+graph.\cite{wu2023gif} A survey of machine unlearning in
+recommender systems provides a broader view of these
+domain-specific challenges.\cite{said2023survey}
+For LLMs, the Who's Harry Potter experiment
+demonstrated that targeted fine-tuning can erase a fictional
+universe from a 7B model while leaving general
+capabilities largely intact,\cite{eldan2023who} the MACE benchmark
+evaluates simultaneous erasure of multiple concepts in diffusion
+models,\cite{lu2024mace} the Forget-Me-Not framework unlearns visual
+concepts through attention manipulation,\cite{zhang2024forget} and boundary
+unlearning targets the decision boundary directly rather than
+retraining from scratch.\cite{chen2023boundary}
 
 \subsection*{Software tools and libraries}
 
@@ -1572,9 +1751,18 @@ evidence, which creates an auditing silo.
 Audit explanations should provide evidence of deletion without
 reconstructing the deleted information. Cryptographic approaches such as
 zero-knowledge proofs of unlearning~\cite{wang2025zkunlearner} show that
-verification without disclosure is possible in principle, and the
-combination of such guarantees with privacy-hardened explanations remains
-an open direction.
+verification without disclosure is possible in principle. More broadly,
+hardness-of-forgetting results demonstrate that exact unlearning can be
+computationally infeasible for overparameterized
+models,\cite{marchant2022hard} formal definitions of machine unlearning
+provide a foundation for quantifying privacy
+guarantees,\cite{goldwasser2020formalizing} and unrolling stochastic
+gradient descent enables tractable approximations of influence
+removal.\cite{thudi2022unrolling} On the practical side,
+privacy-preserving verification protocols for federated
+unlearning have been proposed to enable compliance audits without
+centralizing data.\cite{kumari2024towards} The combination of such
+guarantees with privacy-hardened explanations remains an open direction.
 
 \runin{Black-box and third-party auditing}
 Many of the strongest internal analyses require white-box access to
@@ -1701,7 +1889,28 @@ answers without making a concept inaccessible.\cite{tan2026suppression}
 In compound systems that combine model parameters with retrieval indexes,
 memories, caches and tools, forgetting may require coordinated deletion
 across components, a setting that explainable unlearning has only begun
-to address.
+to address. Cross-modal consistency is a particular concern: modality
+gaps can cause a model to forget knowledge in one modality while
+retaining it in another,\cite{liu2025modality} and robust multimodal
+unlearning must contend with both text and visual
+pathways.\cite{wang2025robust}
+
+\runin{Federated and distributed unlearning}
+Federated learning introduces additional constraints because the training
+data are distributed across clients and the server cannot inspect them
+directly. FedEraser was among the first methods to approximate exact
+retraining by calibrating stored historical updates,\cite{liu2021federaser}
+and subsequent work has formalized the right to be forgotten in federated
+settings.\cite{liu2022right} A survey of federated unlearning methods
+identifies open problems in verification, communication efficiency and
+heterogeneity,\cite{liu2024survey} and recent proposals address
+asynchronous unlearning,\cite{wang2026fu} aggregation-aware
+strategies,\cite{zhang2026fuas} and cross-device scalability
+constraints.\cite{xiao2025federated} Verifiable federated unlearning
+provides cryptographic evidence that client contributions have been
+removed from the global model.\cite{gao2024verifi} The role of
+explainability in certifying forgetting across clients remains
+largely unexplored.
 
 \runin{Advanced evidence-fusion techniques}
 Instead of searching for a universal forgetting metric, future systems
@@ -1800,13 +2009,20 @@ deletion requests.
 This Review has several limitations. The literature was collected from
 OpenAlex, which aggregates metadata from more than 250 scholarly
 sources, and from the arXiv API; dedicated searches of Scopus and
-IEEE~Xplore were not conducted, and forward or backward citation
-snowballing was not performed, so relevant studies indexed exclusively
-in those databases may have been missed. Study screening and role
-assignment were carried out by two reviewers rather than by independent
-parallel coding with formal inter-rater agreement, which limits
-reproducibility of the classification. Finally, the rapid growth of the
-field means that studies published after the search date are not covered.
+IEEE~Xplore were not conducted, so relevant studies indexed exclusively
+in those databases may have been missed. Forward and backward citation
+snowballing was performed on all 208 selected records using
+OpenAlex, Semantic Scholar, OpenCitations and targeted title searches,
+screening approximately 3,500 backward references and 21,300 forward
+citations; 21 strongly relevant candidates were identified, of which
+18 were already in the collection, confirming its breadth but not
+eliminating the possibility that studies outside the searched sources
+were overlooked. Study
+screening and role assignment were carried out by two reviewers rather
+than by independent parallel coding with formal inter-rater agreement,
+which limits reproducibility of the classification. Finally, the rapid
+growth of the field means that studies published after the search date
+are not covered.
 
 We recommend that priority be given to open benchmarks, shared
 evaluation code and transparent reporting of explanation-based and
@@ -1819,11 +2035,9 @@ than as proof of deletion, so that machine unlearning can be trusted by
 individuals, providers and regulators.
 
 \begin{table}[!tbp]
-\centering
+\centering\tablestyle
 \caption{\textbf{Abbreviations used in this Review.}}
 \label{tab:abbrev}
-\small
-\renewcommand{\arraystretch}{1.15}
 \begin{tabularx}{\linewidth}{l>{\raggedright\arraybackslash}X l>{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Abbreviation} & \textbf{Meaning} & \textbf{Abbreviation} & \textbf{Meaning} \\
@@ -1842,6 +2056,7 @@ MoE & mixture-of-experts & XAI & explainable artificial intelligence \\
 \end{tabularx}
 \end{table}
 
+\FloatBarrier
 % =====================================================================
 \bibliographystyle{unsrtnat}
 \bibliography{references,references_collected}

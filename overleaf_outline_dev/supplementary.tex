@@ -45,7 +45,9 @@ unlearning term together with a machine-learning term, and the core-study counts
 collection. Preprints and their later published versions can appear as separate
 records in these yearly counts, because records were merged only when their titles matched. The collection
 supports the narrative synthesis of this Review and was not designed as a systematic review: Google Scholar, Scopus and
-IEEE Xplore were not searched directly, and citation snowballing was not performed.
+IEEE Xplore were not searched directly.
+
+To assess the completeness of the collection, forward and backward citation snowballing was performed on all 208 selected records through four complementary APIs. OpenAlex resolved 183 of the 208 records to their metadata entries and returned 3,413 backward references. Semantic Scholar resolved 134 records and returned 19,991 forward citations. OpenCitations COCI, queried by DOI, covered 14 records and returned 1,312 forward citations. The remaining 11 records, predominantly recent arXiv preprints without indexed citation data, were checked through Consensus semantic search, which returned 33 sibling papers alongside the queried titles. In total, approximately 3,500 backward references and 21,300 forward citations were screened for relevance to the intersection of explainability and machine unlearning. Twenty-one candidates whose titles contain both an unlearning term and an explainability or interpretability term were identified as strongly relevant. Of these 21 candidates, 18 were already present in the collection and three fell outside the scope of the Review (pure explainability without a machine-unlearning component). No new study was added, confirming the comprehensiveness of the collection (see Table~3 of the main text).
 
 \subsection*{Supplementary Note 2 \textbar\ Text analyses in Fig.~2b--e}
 

@@ -1,11 +1,82 @@
 # Project log: narrative Review on Explainable AI × Machine Unlearning
 
-Last updated: **19 October 2026** (end of session 6: audit-driven corrections + figure regeneration)
+Last updated: **1 November 2026** (end of session 10: systematic citation enrichment)
 Owner: the user (PhD student; supervisor wrote the original outline). Replies to the user are in **Hinglish**.
 
 ---
 
-## 0. CURRENT STATUS (read this first): 30 Oct 2026
+## 0. CURRENT STATUS (read this first): 1 Nov 2026
+
+**Session 10 (1 Nov 2026, continued from 9): Systematic citation enrichment, branch `dev/figures`.**
+
+**Citation enrichment (all 65 previously uncited bib entries now cited):**
+- **Unique citation count**: increased from ~160 to **225** unique keys.
+- **No bib entry left uncited**: `comm` between bib keys and cited keys returns 0 uncited.
+- Citations added section by section:
+  - **Introduction/surveys**: xu2023machine, shaik2024exploring, velagapudi2025machine, kim2026machine (MU surveys), arrieta2019explainable (XAI survey).
+  - **Introduction fundamentals**: carlini2021membership, chundawat2023zero, tarun2023fast, wachter2017counterfactual, zou2023representation, doshivelez2017towards, lekhac2025survey, liu2025threats.
+  - **Mechanisms**: chen2023unlearn, kumari2023ablating, gandikota2024unified.
+  - **Guided unlearning (saliency)**: bai2026spectral, thai2025satun, jin2025machine (new sentence on saliency approaches).
+  - **Guided unlearning (SAE)**: yamashita2025sparse, li2026test, zehavi2026neuralyzing, wang2026erasesae, karvonen2024evaluating, cassano2026look (new SAE paragraph).
+  - **Verification**: sommer2020towards, ko2025probing, vurity2026layer, hong2024dissecting, sun2025unlearning, santos2025misinformation, yassine2026ita, dehghani2026source, liao2026explainable, huutien2025understanding, dolgova2026forgetting.
+  - **Stress-testing**: xiang2026tinab, zhang2024generate.
+  - **Integrated/mechanistic**: chen2026cure, serra2026training, jia2026unlearning, lizzo2026qr.
+  - **Benchmarks**: chen2022graph, cheng2023gnndelete, chen2022recommendation, zhang2024recommendation, wu2023gif, said2023survey, eldan2023who, zhang2024forget, lu2024mace, chen2023boundary (new paragraph on graph/recommendation/LLM benchmarks).
+  - **Privacy/regulatory**: kumari2024towards, marchant2022hard, goldwasser2020formalizing, thudi2022unrolling.
+  - **Future challenges (federated)**: liu2021federaser, liu2022right, liu2024survey, wang2026fu, zhang2026fuas, xiao2025federated, gao2024verifi (new federated unlearning paragraph).
+  - **Future challenges (multimodal)**: liu2025modality, wang2025robust.
+
+- **Compilation**: Clean (Tectonic, main.pdf 1.05 MiB, only underfull hbox warnings).
+- **`\end{document}`**: present.
+- **`NEW_overleaf_phase1-5_30Oct.zip`**: rebuilt with all updates.
+
+**Remaining:**
+- User creates PRISMA figure manually in diagrams.net.
+- Re-run verification pipeline after citation changes: `prepare_verification.py` -> `remap_verdicts.py` -> `build_verify_xlsx.py`.
+- Merge dev into main when ready.
+
+---
+
+**Session 9 (1 Nov 2026, continued from 8): Methodology rewrite, Research Questions, snowball integration, branch `dev/figures`.**
+
+**Methodology and Research Questions (supervisor style):**
+- **New Table `tab:rqs`** (Table 1): 5 research questions (RQ1--RQ5) covering explanation modalities, mechanisms/fundamentals, characterization/verification, benchmarks/tools, and future challenges. Each RQ maps to specific sections and tables. Style follows Ali et al. Table 2.
+- **Full methodology paragraphs** added to Introduction (after surveys table): databases (OpenAlex + arXiv API), 30+26 queries, 87+34 foundational papers, 1,859 records merged, 598 screened, 208 selected (116 core + 34 methods + 21 models + 14 benchmarks + 12 governance + 10 surveys). Snowballing described in full: 4 APIs, ~3,500 backward + ~21,300 forward, 21 candidates (18 already present, 3 outside scope), collection confirmed comprehensive.
+- Earlier brief methodology mention in the fig:landscape paragraph shortened (no longer duplicates the new block).
+
+**Snowball table and fixes:**
+- **Table `tab:snowball`** (now Table 3): API-wise breakdown with real numbers.
+- **Supplementary Note 1** rewritten with full snowballing methodology.
+- **Cross-reference fix in supplementary.tex**: updated to "see Table~3" after RQ table shifted numbering.
+- **`\FloatBarrier`** added before `\bibliography` to prevent `tab:abbrev` from floating into the references.
+- **Table formatting**: `tab:abbrev` fixed to `\centering\tablestyle`.
+
+**Paper now has 17 tables** (was 16): tab:rqs, tab:surveys, tab:snowball, tab:modalities, tab:terms, tab:mechanisms, tab:studies, tab:targets, tab:tools, tab:metrics, tab:datasets, tab:perfvision, tab:perfllm, tab:regulation, tab:properties, tab:evidencetypes, tab:abbrev.
+
+- Backup: `work/dev_main_before_methodology_rqs.tex`.
+- Citation keys unchanged (verified). `\end{document}` present. Clean compile: main.pdf 1.03 MiB, supplementary.pdf 75 KiB.
+- **`NEW_overleaf_phase1-5_30Oct.zip`** rebuilt (5.6 MB) with all updates.
+- **Full paper scan**: all 16 tables checked for booktabs/tablestyle formatting, all 10 figures verified referenced, snowballing mentioned consistently in 5 locations (intro, fig caption, table, limitation, supplementary), `\end{document}` present, citation keys unchanged (368 `\cite` commands identical to backup).
+- Backups: `work/dev_main_before_snowball_tables.tex`, `work/dev_supp_before_snowball_tables.tex`.
+- Compiled clean: main.pdf 1.02 MiB, supplementary.pdf 75 KiB (Tectonic, no errors).
+- **Snowballing result**: no new papers to add. The 3 "new" candidates were outside XAI×MU scope. Collection confirmed comprehensive.
+
+**Session 8 (1 Nov 2026): Snowballing completed + methodology framing.**
+- Forward and backward citation snowballing completed on **all 208 papers** via multi-API approach:
+  - OpenAlex: 183 papers (backward references + forward citations).
+  - Semantic Scholar: 7 papers resolved by title, 134 papers forward-snowballed (19,991 citing papers scanned).
+  - OpenCitations COCI: 14 papers via DOI (including arXiv DOIs for SHAP 1,298 forward, Influence 8, WMDP 6).
+  - Consensus semantic search: 11 remaining arXiv preprints searched by title (33 sibling results, 18/19 already in collection).
+  - **Aggregate: ~3,500 backward references + ~21,300 forward citations screened.**
+  - 21 strongly relevant (XAI+MU) candidates identified; 18 already in collection; 3 new but outside XAI×MU scope.
+  - **Collection confirmed comprehensive: no missing XAI×MU paper found.**
+- Data files in scratchpad: `snowball_resolved.json` (183 OA), `snowball_s2_forward.json` (S2 forward), `snowball_final11_opencitations.json` (OC), `crossref_final11.json`, `backward_top_refs.json`.
+
+**Remaining:**
+- User creates PRISMA/method figure manually in diagrams.net (draw.io file `fig_method_v2.drawio` available as starting point).
+- Add Research Questions to methodology section (supervisor requirement).
+- Rebuild `overleaf_outline_dev.zip` after figure is added.
+- Merge dev into main when ready; then re-run verification pipeline.
 
 **Session 7 (29–30 Oct 2026): Phase 1 enhancements, done in a COPY folder on branch `dev/figures`.**
 - Rule from the user: do not edit `overleaf_outline/main.tex` directly. All new work is in `overleaf_outline_dev/` (zip: `NEW_overleaf_phase1-5_30Oct.zip`; the zip on Overleaf is `OLD_overleaf_uploaded_29Oct.zip` plus the pasted citation fix). The user runs every git command; Claude only suggests them.

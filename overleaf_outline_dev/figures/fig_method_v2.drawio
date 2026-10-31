@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-11-01" agent="XAI-MU Review" version="24.7.0" type="device">
+  <diagram id="prisma-flow" name="PRISMA + Snowballing">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1700" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- ════════════ TITLE ════════════ -->
+        <mxCell id="title" value="&lt;b style='font-size:16px'&gt;Collection and selection of the literature reviewed&lt;/b&gt;&lt;br&gt;&lt;i style='color:#666;font-size:11px'&gt;Searched on 13 October 2026 · Snowballing completed 1 November 2026&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="150" y="15" width="800" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- ════════════ IDENTIFICATION PHASE ════════════ -->
+        <!-- Phase label -->
+        <mxCell id="phase1_bg" value="" style="rounded=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;opacity=30;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="80" y="75" width="940" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="phase1_label" value="&lt;b&gt;IDENTIFICATION&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;rotation=-90;fontSize=10;fontColor=#1d5db5;letterSpacing=2;" vertex="1" parent="1">
+          <mxGeometry x="50" y="140" width="120" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- OpenAlex source -->
+        <mxCell id="oa_header" value="&lt;b style='color:#fff'&gt;OpenAlex&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#2f73d9;strokeColor=none;fontColor=#ffffff;fontSize=12;arcSize=20;" vertex="1" parent="1">
+          <mxGeometry x="170" y="90" width="330" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="oa_body" value="&lt;b&gt;30&lt;/b&gt; Boolean queries on titles and abstracts&lt;br&gt;+ &lt;b&gt;87&lt;/b&gt; foundational papers by exact-title search" style="rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#2f73d9;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="170" y="120" width="330" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- arXiv source -->
+        <mxCell id="ax_header" value="&lt;b style='color:#fff'&gt;arXiv API&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#c0392b;strokeColor=none;fontColor=#ffffff;fontSize=12;arcSize=20;" vertex="1" parent="1">
+          <mxGeometry x="590" y="90" width="330" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="ax_body" value="&lt;b&gt;26&lt;/b&gt; queries on abstracts&lt;br&gt;+ &lt;b&gt;34&lt;/b&gt; papers by exact-title search" style="rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#c0392b;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="590" y="120" width="330" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Merge lines -->
+        <mxCell id="oa_to_merge" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#555;strokeWidth=2;endArrow=none;" edge="1" parent="1" source="oa_body" target="merge_point">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ax_to_merge" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#555;strokeWidth=2;endArrow=none;" edge="1" parent="1" source="ax_body" target="merge_point">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="merge_point" value="" style="ellipse;whiteSpace=wrap;fillColor=#555;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="543" y="197" width="14" height="14" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow down from merge to 1859 -->
+        <mxCell id="merge_to_1859" style="rounded=1;strokeColor=#555;strokeWidth=2;endArrow=blockThin;endFill=1;" edge="1" parent="1" source="merge_point" target="box_1859">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- ════════════ SCREENING PHASE ════════════ -->
+        <mxCell id="phase2_bg" value="" style="rounded=1;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;opacity=25;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="80" y="275" width="940" height="310" as="geometry"/>
+        </mxCell>
+        <mxCell id="phase2_label" value="&lt;b&gt;SCREENING&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;rotation=-90;fontSize=10;fontColor=#6b3fa0;letterSpacing=2;" vertex="1" parent="1">
+          <mxGeometry x="50" y="405" width="120" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- 1,859 box -->
+        <mxCell id="box_1859" value="&lt;span style='font-size:22px;font-family:Menlo,monospace;font-weight:bold;color:#2f73d9'&gt;1,859&lt;/span&gt;&lt;br&gt;&lt;span style='font-size:11px;color:#555'&gt;records after merging identical titles&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#2f73d9;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="290" width="400" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- Side branch: 1,502 -->
+        <mxCell id="arrow_1502" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#999;strokeWidth=1.5;endArrow=blockThin;endFill=1;dashed=1;" edge="1" parent="1" source="box_1859" target="box_1502">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="box_1502" value="&lt;b style='font-family:Menlo,monospace;font-size:14px'&gt;1,502&lt;/b&gt;&lt;span style='font-size:10px;color:#666'&gt; with an unlearning + ML term&lt;br&gt;(used for yearly publication counts)&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#f5f5f5;strokeColor=#ccc;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="800" y="290" width="200" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow down -->
+        <mxCell id="a1859_to_598" style="rounded=1;strokeColor=#555;strokeWidth=2;endArrow=blockThin;endFill=1;" edge="1" parent="1" source="box_1859" target="box_598">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- 598 box -->
+        <mxCell id="box_598" value="&lt;span style='font-size:22px;font-family:Menlo,monospace;font-weight:bold;color:#6b3fa0'&gt;598&lt;/span&gt;&lt;br&gt;&lt;span style='font-size:11px;color:#555'&gt;with an unlearning and an explainability term&lt;br&gt;screened by title and abstract&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#6b3fa0;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="380" width="400" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- plus background note -->
+        <mxCell id="plus_note" value="&lt;i style='color:#888;font-size:10px'&gt;+ background, benchmark, model and governance studies from the full collection&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="350" y="445" width="400" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow down to 208 -->
+        <mxCell id="a598_to_208" style="rounded=1;strokeColor=#555;strokeWidth=2;endArrow=blockThin;endFill=1;" edge="1" parent="1" source="box_598" target="box_208">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- 208 box -->
+        <mxCell id="box_208" value="&lt;span style='font-size:24px;font-family:Menlo,monospace;font-weight:bold;color:#137a45'&gt;208&lt;/span&gt;&lt;br&gt;&lt;span style='font-size:11px;color:#555'&gt;records selected (207 studies; a preprint and its&lt;br&gt;published version counted once)&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#137a45;strokeWidth=2.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="490" width="400" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow down to snowballing -->
+        <mxCell id="a208_to_snow" style="rounded=1;strokeColor=#e5a000;strokeWidth=3;endArrow=blockThin;endFill=1;" edge="1" parent="1" source="box_208" target="snow_hub">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- ════════════ SNOWBALLING PHASE ════════════ -->
+        <mxCell id="snow_bg" value="" style="rounded=1;whiteSpace=wrap;fillColor=#0b1221;strokeColor=#1a2d4a;strokeWidth=2;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="610" width="940" height="530" as="geometry"/>
+        </mxCell>
+        <!-- Dot grid pattern overlay (decorative) -->
+        <mxCell id="snow_label" value="&lt;b style='color:#e5a000;letter-spacing:2px'&gt;SNOWBALLING&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;rotation=-90;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="50" y="850" width="120" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Snowball title -->
+        <mxCell id="snow_title" value="&lt;b style='color:#e5a000;font-size:14px;letter-spacing:1px'&gt;CITATION SNOWBALLING&lt;/b&gt;&lt;br&gt;&lt;span style='color:#5a7090;font-size:10px'&gt;Forward and backward · Multi-API approach&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="350" y="620" width="400" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Hub: 208 records -->
+        <mxCell id="snow_hub" value="&lt;span style='font-family:Menlo,monospace;font-size:20px;font-weight:bold;color:#fff'&gt;208&lt;/span&gt;&lt;br&gt;&lt;span style='color:#a0b0c8;font-size:11px'&gt;records snowballed&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#1a2d4a;strokeColor=#2a4a6a;strokeWidth=1.5;arcSize=20;" vertex="1" parent="1">
+          <mxGeometry x="420" y="665" width="260" height="45" as="geometry"/>
+        </mxCell>
+
+        <!-- API Cards: 2x2 grid -->
+        <!-- OpenAlex API card -->
+        <mxCell id="api_oa_bg" value="" style="rounded=1;whiteSpace=wrap;fillColor=#0d1a30;strokeColor=#2f73d9;strokeWidth=1.5;arcSize=10;opacity=90;" vertex="1" parent="1">
+          <mxGeometry x="120" y="740" width="400" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_oa_dot" value="" style="ellipse;fillColor=#2f73d9;strokeColor=none;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="135" y="750" width="10" height="10" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_oa_name" value="&lt;b style='color:#4a90f0;font-size:12px'&gt;OpenAlex&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="150" y="745" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_oa_stat1" value="&lt;span style='font-family:Menlo,monospace;font-size:16px;font-weight:bold;color:#fff'&gt;183&lt;/span&gt; &lt;span style='color:#5a7090;font-size:10px'&gt;papers resolved&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="135" y="770" width="250" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_oa_stat2" value="&lt;span style='background:#1a2d4a;padding:2px 6px;border-radius:3px;color:#8090a8;font-size:9px;font-weight:bold'&gt;← BACK&lt;/span&gt; &lt;span style='font-family:Menlo,monospace;font-size:16px;font-weight:bold;color:#fff'&gt;3,413&lt;/span&gt; &lt;span style='color:#5a7090;font-size:10px'&gt;references&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="135" y="795" width="350" height="22" as="geometry"/>
+        </mxCell>
+
+        <!-- Semantic Scholar API card -->
+        <mxCell id="api_s2_bg" value="" style="rounded=1;whiteSpace=wrap;fillColor=#0d1a30;strokeColor=#0d8a80;strokeWidth=1.5;arcSize=10;opacity=90;" vertex="1" parent="1">
+          <mxGeometry x="580" y="740" width="400" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_s2_dot" value="" style="ellipse;fillColor=#0d8a80;strokeColor=none;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="595" y="750" width="10" height="10" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_s2_name" value="&lt;b style='color:#16b5a8;font-size:12px'&gt;Semantic Scholar&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="610" y="745" width="150" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_s2_stat1" value="&lt;span style='font-family:Menlo,monospace;font-size:16px;font-weight:bold;color:#fff'&gt;134&lt;/span&gt; &lt;span style='color:#5a7090;font-size:10px'&gt;papers checked&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="595" y="770" width="250" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_s2_stat2" value="&lt;span style='background:#2a1e00;padding:2px 6px;border-radius:3px;color:#e5a000;font-size:9px;font-weight:bold'&gt;FWD →&lt;/span&gt; &lt;span style='font-family:Menlo,monospace;font-size:16px;font-weight:bold;color:#fff'&gt;19,991&lt;/span&gt; &lt;span style='color:#5a7090;font-size:10px'&gt;citing papers&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="595" y="795" width="370" height="22" as="geometry"/>
+        </mxCell>
+
+        <!-- OpenCitations API card -->
+        <mxCell id="api_oc_bg" value="" style="rounded=1;whiteSpace=wrap;fillColor=#0d1a30;strokeColor=#8344cc;strokeWidth=1.5;arcSize=10;opacity=90;" vertex="1" parent="1">
+          <mxGeometry x="120" y="860" width="400" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_oc_dot" value="" style="ellipse;fillColor=#8344cc;strokeColor=none;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="135" y="870" width="10" height="10" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_oc_name" value="&lt;b style='color:#a066e8;font-size:12px'&gt;OpenCitations COCI&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="150" y="865" width="150" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_oc_stat1" value="&lt;span style='font-family:Menlo,monospace;font-size:16px;font-weight:bold;color:#fff'&gt;14&lt;/span&gt; &lt;span style='color:#5a7090;font-size:10px'&gt;papers via DOI&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="135" y="890" width="250" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_oc_stat2" value="&lt;span style='background:#2a1e00;padding:2px 6px;border-radius:3px;color:#e5a000;font-size:9px;font-weight:bold'&gt;FWD →&lt;/span&gt; &lt;span style='font-family:Menlo,monospace;font-size:16px;font-weight:bold;color:#fff'&gt;1,312&lt;/span&gt; &lt;span style='color:#5a7090;font-size:10px'&gt;citing papers&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="135" y="915" width="350" height="22" as="geometry"/>
+        </mxCell>
+
+        <!-- Consensus API card -->
+        <mxCell id="api_cn_bg" value="" style="rounded=1;whiteSpace=wrap;fillColor=#0d1a30;strokeColor=#c4651a;strokeWidth=1.5;arcSize=10;opacity=90;" vertex="1" parent="1">
+          <mxGeometry x="580" y="860" width="400" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_cn_dot" value="" style="ellipse;fillColor=#c4651a;strokeColor=none;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="595" y="870" width="10" height="10" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_cn_name" value="&lt;b style='color:#e0882e;font-size:12px'&gt;Consensus Search&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="610" y="865" width="150" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_cn_stat1" value="&lt;span style='font-family:Menlo,monospace;font-size:16px;font-weight:bold;color:#fff'&gt;11&lt;/span&gt; &lt;span style='color:#5a7090;font-size:10px'&gt;title searches&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="595" y="890" width="250" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="api_cn_stat2" value="&lt;span style='background:#2a1e00;padding:2px 6px;border-radius:3px;color:#e5a000;font-size:9px;font-weight:bold'&gt;FWD →&lt;/span&gt; &lt;span style='font-family:Menlo,monospace;font-size:16px;font-weight:bold;color:#fff'&gt;33&lt;/span&gt; &lt;span style='color:#5a7090;font-size:10px'&gt;sibling results&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="595" y="915" width="350" height="22" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrows from hub to API cards -->
+        <mxCell id="hub_to_oa" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2f73d9;strokeWidth=2;endArrow=blockThin;endFill=1;" edge="1" parent="1" source="snow_hub" target="api_oa_bg">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="hub_to_s2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0d8a80;strokeWidth=2;endArrow=blockThin;endFill=1;" edge="1" parent="1" source="snow_hub" target="api_s2_bg">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Totals row -->
+        <mxCell id="total_back" value="&lt;span style='font-family:Menlo,monospace;font-size:20px;font-weight:bold;color:#fff'&gt;~3,500&lt;/span&gt;&lt;br&gt;&lt;span style='color:#5a7090;font-size:10px'&gt;backward references screened&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#0f1825;strokeColor=#1a2d4a;fontSize=12;align=center;" vertex="1" parent="1">
+          <mxGeometry x="170" y="985" width="300" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="total_fwd" value="&lt;span style='font-family:Menlo,monospace;font-size:20px;font-weight:bold;color:#fff'&gt;~21,300&lt;/span&gt;&lt;br&gt;&lt;span style='color:#5a7090;font-size:10px'&gt;forward citations screened&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#0f1825;strokeColor=#1a2d4a;fontSize=12;align=center;" vertex="1" parent="1">
+          <mxGeometry x="630" y="985" width="300" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- XAI × MU filter -->
+        <mxCell id="filter_label" value="&lt;b style='color:#e86090;font-size:11px'&gt;XAI × MU relevance filter&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#1a0a15;strokeColor=#a61040;strokeWidth=1.5;arcSize=20;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1050" width="300" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Candidates -->
+        <mxCell id="cand_21" value="&lt;span style='font-family:Menlo,monospace;font-size:18px;font-weight:bold;color:#e86090'&gt;21&lt;/span&gt;&lt;br&gt;&lt;span style='color:#a0506a;font-size:9px'&gt;strongly relevant&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#1a0a15;strokeColor=#a61040;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1090" width="120" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="cand_18" value="&lt;span style='font-family:Menlo,monospace;font-size:18px;font-weight:bold;color:#40c880'&gt;18&lt;/span&gt;&lt;br&gt;&lt;span style='color:#308060;font-size:9px'&gt;already in collection&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#081a12;strokeColor=#0f8050;strokeWidth=1.5;align=center;" vertex="1" parent="1">
+          <mxGeometry x="490" y="1090" width="130" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="cand_3" value="&lt;span style='font-family:Menlo,monospace;font-size:18px;font-weight:bold;color:#5a7090'&gt;3&lt;/span&gt;&lt;br&gt;&lt;span style='color:#5a7090;font-size:9px'&gt;outside scope&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#0f1825;strokeColor=#2a3545;strokeWidth=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="710" y="1090" width="100" height="45" as="geometry"/>
+        </mxCell>
+        <!-- Arrows between candidates -->
+        <mxCell id="a21_to_18" style="rounded=1;strokeColor=#5a7090;strokeWidth=1.5;endArrow=blockThin;endFill=1;" edge="1" parent="1" source="cand_21" target="cand_18">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a18_to_3" style="rounded=1;strokeColor=#5a7090;strokeWidth=1;endArrow=blockThin;endFill=1;dashed=1;" edge="1" parent="1" source="cand_18" target="cand_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Verdict -->
+        <mxCell id="verdict" value="&lt;span style='color:#40c880;font-size:13px'&gt;✓ &lt;b&gt;Collection confirmed comprehensive&lt;/b&gt; — no missing XAI×MU study found&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#081a12;strokeColor=#0f8050;strokeWidth=2;align=center;arcSize=15;" vertex="1" parent="1">
+          <mxGeometry x="250" y="1150" width="600" height="35" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrow from snowballing to inclusion -->
+        <mxCell id="snow_to_incl" style="rounded=1;strokeColor=#137a45;strokeWidth=2.5;endArrow=blockThin;endFill=1;" edge="1" parent="1" source="verdict" target="box_207">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="1205"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ════════════ INCLUSION PHASE ════════════ -->
+        <mxCell id="phase4_bg" value="" style="rounded=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;opacity=25;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1210" width="940" height="460" as="geometry"/>
+        </mxCell>
+        <mxCell id="phase4_label" value="&lt;b&gt;INCLUSION&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;rotation=-90;fontSize=10;fontColor=#137a45;letterSpacing=2;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1415" width="120" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- 207 studies box -->
+        <mxCell id="box_207" value="&lt;span style='font-size:24px;font-family:Menlo,monospace;font-weight:bold;color:#137a45'&gt;207&lt;/span&gt;&lt;br&gt;&lt;span style='font-size:11px;color:#555'&gt;studies included in the Review (208 records)&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#137a45;strokeWidth=2.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="1230" width="400" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- Composition stacked bar -->
+        <mxCell id="comp_label" value="&lt;b style='font-size:11px;color:#333'&gt;Composition of the 207 included studies&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1305" width="300" height="20" as="geometry"/>
+        </mxCell>
+        <!-- Bar segments -->
+        <mxCell id="comp_core" value="&lt;b style='color:#fff;font-family:Menlo,monospace;font-size:11px'&gt;116&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;fillColor=#c4651a;strokeColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1330" width="404" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_methods" value="&lt;b style='color:#fff;font-family:Menlo;font-size:10px'&gt;34&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;fillColor=#2f73d9;strokeColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="554" y="1330" width="118" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_models" value="&lt;b style='color:#fff;font-family:Menlo;font-size:10px'&gt;21&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;fillColor=#6b3fa0;strokeColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="672" y="1330" width="73" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_bench" value="&lt;b style='color:#fff;font-family:Menlo;font-size:10px'&gt;14&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;fillColor=#0d8a80;strokeColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="745" y="1330" width="49" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_priv" value="&lt;b style='color:#fff;font-family:Menlo;font-size:9px'&gt;12&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;fillColor=#a61040;strokeColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="794" y="1330" width="42" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_surv" value="&lt;b style='color:#fff;font-family:Menlo;font-size:9px'&gt;10&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;fillColor=#5a6a7e;strokeColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="836" y="1330" width="35" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Composition legend -->
+        <mxCell id="leg_core" value="&lt;span style='font-size:10px'&gt;■ Core studies&lt;/span&gt;" style="text;html=1;align=left;fontColor=#c4651a;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1368" width="100" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_methods" value="&lt;span style='font-size:10px'&gt;■ Unlearning methods&lt;/span&gt;" style="text;html=1;align=left;fontColor=#2f73d9;" vertex="1" parent="1">
+          <mxGeometry x="270" y="1368" width="130" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_models" value="&lt;span style='font-size:10px'&gt;■ Models and settings&lt;/span&gt;" style="text;html=1;align=left;fontColor=#6b3fa0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="1368" width="130" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_bench" value="&lt;span style='font-size:10px'&gt;■ Benchmarks&lt;/span&gt;" style="text;html=1;align=left;fontColor=#0d8a80;" vertex="1" parent="1">
+          <mxGeometry x="570" y="1368" width="100" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_priv" value="&lt;span style='font-size:10px'&gt;■ Privacy/security/governance&lt;/span&gt;" style="text;html=1;align=left;fontColor=#a61040;" vertex="1" parent="1">
+          <mxGeometry x="680" y="1368" width="170" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_surv" value="&lt;span style='font-size:10px'&gt;■ Previous surveys&lt;/span&gt;" style="text;html=1;align=left;fontColor=#5a6a7e;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1388" width="120" height="18" as="geometry"/>
+        </mxCell>
+
+        <!-- Lifecycle section -->
+        <mxCell id="lc_label" value="&lt;b style='font-size:11px;color:#333'&gt;Core studies by stage at which explanations are used (n = 116)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1425" width="400" height="20" as="geometry"/>
+        </mxCell>
+        <!-- Lifecycle bar segments -->
+        <mxCell id="lc_before" value="&lt;b style='color:#fff;font-family:Menlo,monospace;font-size:11px'&gt;15&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;fillColor=#c4651a;strokeColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1450" width="93" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="lc_during" value="&lt;b style='color:#fff;font-family:Menlo,monospace;font-size:11px'&gt;39&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;fillColor=#6b3fa0;strokeColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="243" y="1450" width="242" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="lc_after" value="&lt;b style='color:#fff;font-family:Menlo,monospace;font-size:11px'&gt;47&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;fillColor=#2f73d9;strokeColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="485" y="1450" width="292" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="lc_across" value="&lt;b style='color:#fff;font-family:Menlo,monospace;font-size:11px'&gt;15&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;fillColor=#137a45;strokeColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="777" y="1450" width="93" height="28" as="geometry"/>
+        </mxCell>
+        <!-- Lifecycle labels -->
+        <mxCell id="lc_lab_before" value="&lt;span style='font-size:10px;color:#c4651a;font-weight:bold'&gt;before&lt;/span&gt;" style="text;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1482" width="93" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="lc_lab_during" value="&lt;span style='font-size:10px;color:#6b3fa0;font-weight:bold'&gt;during&lt;/span&gt;" style="text;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="243" y="1482" width="242" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="lc_lab_after" value="&lt;span style='font-size:10px;color:#2f73d9;font-weight:bold'&gt;after&lt;/span&gt;" style="text;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="485" y="1482" width="292" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="lc_lab_across" value="&lt;span style='font-size:10px;color:#137a45;font-weight:bold'&gt;across&lt;/span&gt;" style="text;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="777" y="1482" width="93" height="18" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
