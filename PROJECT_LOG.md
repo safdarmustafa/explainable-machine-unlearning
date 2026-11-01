@@ -7,6 +7,30 @@ Owner: the user (PhD student; supervisor wrote the original outline). Replies to
 
 ## 0. CURRENT STATUS (read this first): 1 Nov 2026
 
+**Session 11 (1 Nov 2026, continued from 10): Table improvements + gap analysis, branch `dev/figures`.**
+
+**Table improvements (6 tables made more analytical):**
+1. **`tab:modalities`** (Explanation modalities): Added "Guide" column (study count per modality from 36 guide studies) and "Lifecycle stages" column showing which roles each modality covers. tabcolsep reduced to 2pt.
+2. **`tab:mechanisms`** (Unlearning mechanisms): Added Out./Rep./Rec. evidence checkmark columns showing which evidence layers have been reported for each mechanism. Header renamed to "XAI entry point".
+3. **`tab:datasets`** (Benchmark datasets): Added "Core" column (count of 20 representative studies using each dataset) and Rep./Rec. checkmark columns showing whether representation-level and recovery evaluation have been performed on each benchmark. Removed database links to save space (links are in the source papers). CIFAR-10/100 merged into one row.
+4. **`tab:metrics`** (Metrics): Added "Level" column classifying each metric as Out./Rep./Rec. evidence.
+5. **`tab:snowball`** (Snowballing): Added "Relevant" and "Outcome" columns with per-API breakdown (previously only totals were stated in caption).
+6. **NEW `tab:gapanalysis`** (Gap analysis): Lifecycle role vs evidence type matrix for the 20 representative studies. Shows that all 9 guide studies have 0 representation-level evidence, verification/diagnosis has 4 Rep., and no study reports all 3 empirical layers. Text reference added after the evidence layer counts paragraph.
+
+**Paper now has 18 tables** (was 17): added tab:gapanalysis.
+- Backup: `work/dev_main_before_table_improvements.tex`.
+- Citation count: 225 unique keys (unchanged from session 10).
+- `\end{document}` present. Clean compile: main.pdf 1.05 MiB (overfull hbox warnings in dense tables, all <13pt, cosmetic only).
+- `NEW_overleaf_phase1-5_30Oct.zip` rebuilt.
+
+**Remaining:**
+- User creates PRISMA figure manually in diagrams.net.
+- Re-run verification pipeline after citation changes.
+- Merge dev into main when ready.
+- Consider adding 2-3 more figures (taxonomy, timeline, snowball funnel).
+
+---
+
 **Session 10 (1 Nov 2026, continued from 9): Systematic citation enrichment, branch `dev/figures`.**
 
 **Citation enrichment (all 65 previously uncited bib entries now cited):**
