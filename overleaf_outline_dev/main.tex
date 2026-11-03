@@ -61,8 +61,9 @@ alone. Explainable and interpretable artificial intelligence (AI) offers a
 way to examine this question, because it exposes the features, training
 examples, concepts, parameters and circuits that shape model behaviour.
 This Review examines how explainability is used across the unlearning
-lifecycle, namely to localize the target, to guide the intervention and to
-verify and stress-test the result. Feature attribution and saliency,
+lifecycle, namely to localize the target, to guide the intervention,
+to diagnose and verify the result, and to stress-test for residual
+knowledge. Feature attribution and saliency,
 influence functions, concept-based methods and mechanistic
 interpretability, including sparse autoencoders, expert attribution and
 circuit analysis, are discussed together with the benchmarks on which they
@@ -98,9 +99,11 @@ this gap by removing the influence of designated data from an already
 trained model at a fraction of the cost of
 retraining.\cite{cao2015towards,bourtoule2021machine,ginart2019making}
 
-Existing unlearning procedures offer different levels of guarantee. Exact
-approaches, such as sharded retraining, provably remove the influence of
-a data point but require architectural decisions to be made before
+Existing unlearning procedures offer different levels of guarantee. Full
+retraining from scratch provably removes the influence of a data point
+but is prohibitively expensive for large models. Sharded methods such as
+SISA reduce this cost by retraining only the affected partition, yet they
+require the data to be partitioned before
 training.\cite{bourtoule2021machine} Certified approaches provide
 mathematical guarantees under convexity or noise
 assumptions,\cite{guo2020certified} whereas the approximate methods used
@@ -140,17 +143,32 @@ explanation.
 
 This Review examines how explainable and interpretable artificial
 intelligence (XAI) is used to characterize and verify machine unlearning.
+The central question is threefold: when do explanations improve the
+localization of parameters or features that should be modified, how do
+they guide the intervention so that forgetting is targeted rather than
+destructive, and what assurance do they add during post-hoc verification
+that output-level metrics alone cannot provide?
 Previous surveys have organized unlearning
 algorithms and applications,\cite{nguyen2025survey,sehgal2026forgetting,xu2024machine,xu2023machine,shaik2024exploring,velagapudi2025machine,kim2026machine}
 discussed unlearning for LLMs,\cite{liu2025rethinking,ren2025sok,lekhac2025survey} reviewed threats and
 defenses,\cite{liu2025threats} surveyed XAI foundations and
 taxonomies,\cite{arrieta2019explainable} and, more recently, systematized
-the verification of unlearning.\cite{xue2026reliable} Here, we focus on the interface between
-the two fields, covering the explanation modalities used in unlearning,
-the fundamentals of explainable unlearning, the studies that use
-explainability to guide, verify and integrate unlearning, the benchmark
-datasets on which these studies are evaluated, and the challenges that
-remain.
+the verification of unlearning.\cite{xue2026reliable} The last of
+these covers verification broadly but does not examine how explanations
+enter the earlier stages of the unlearning lifecycle, namely
+localization, guided intervention and stress-testing, nor does it
+evaluate whether the explanations themselves are faithful. Here, we focus
+on the full interface between the two fields: the explanation modalities
+used in unlearning, the fundamentals of explainable unlearning, the
+studies that use explainability to localize, guide, diagnose, verify and
+stress-test unlearning, the benchmark datasets on which these studies are
+evaluated, and the challenges that remain.
+We distinguish between studies that use explanation as an engineering tool
+(for example, saliency maps to select parameters for update) and studies
+that evaluate the faithfulness of the explanation itself (for example,
+testing whether a changed heatmap reflects an actual change in model
+reasoning). Both uses are in scope; the distinction is noted where it
+affects interpretation.
 
 Table~\ref{tab:surveys} compares the coverage of these surveys with that
 of a broad survey of explainable AI~\cite{ali2023explainable} and with the
@@ -158,7 +176,7 @@ present Review. The unlearning surveys treat explainability within a
 single subsection or a few paragraphs, usually as one property among
 many or as an open direction, and the explainable-AI survey mentions
 unlearning only in passing. None of them examines how explanations are
-used to localize, guide, verify or stress-test unlearning, which is the
+used to localize, guide, diagnose, verify or stress-test unlearning, which is the
 subject of this Review.
 
 This Review addresses the following research questions
@@ -186,7 +204,7 @@ RQ1 & Which families of explanation have been applied to machine unlearning, and
 RQ2 & How do the advantages and limitations of different unlearning mechanisms determine the entry points for explainability? & Fundamentals; Tables~\ref{tab:terms},~\ref{tab:mechanisms} \\
 \midrule
 \multicolumn{3}{l}{\grp{Characterization and verification}} \\
-RQ3 & How is explainability used to guide, verify and stress-test machine unlearning, and what gaps remain in current evaluation practice? & XAI for MU; Tables~\ref{tab:studies},~\ref{tab:targets}; Figs.~\ref{fig:lifecycle},~\ref{fig:evidence},~\ref{fig:rolemap} \\
+RQ3 & How is explainability used to localize, guide, diagnose, verify and stress-test machine unlearning, and what gaps remain in current evaluation practice? & XAI for MU; Tables~\ref{tab:studies},~\ref{tab:targets}; Figs.~\ref{fig:lifecycle},~\ref{fig:evidence},~\ref{fig:rolemap} \\
 \midrule
 \multicolumn{3}{l}{\grp{Benchmarks and tools}} \\
 RQ4 & Which benchmark datasets and software tools support the evaluation of explainable unlearning, and what are their limitations? & Benchmarks; Tables~\ref{tab:datasets},~\ref{tab:perfvision},~\ref{tab:perfllm},~\ref{tab:metrics},~\ref{tab:tools} \\
@@ -221,7 +239,7 @@ Removal versus suppression in LLM unlearning & 2025 & $\checkmark$ & ($\checkmar
 Behavioural and parametric verification of unlearning & 2026 & ($\checkmark$) & -- & ($\checkmark$) & $\checkmark$ & ($\checkmark$) & ($\checkmark$) & \cite{xue2026reliable} \\
 \midrule
 \multicolumn{9}{l}{\grp{Explainable machine unlearning}} \\
-Explanations for localizing, guiding, verifying and stress-testing unlearning & 2026 & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & This Review \\
+Explanations for localizing, guiding, diagnosing, verifying and stress-testing unlearning & 2026 & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ & This Review \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -248,6 +266,14 @@ corresponding to 207 studies (one preprint and its peer-reviewed version
 describe the same study): 116 core studies, 34 studies on unlearning
 methods, 21 on models and application settings, 14 benchmark studies, 12
 on privacy, security and governance and 10 previous surveys.
+The inclusion criterion required a record to contain at least one
+unlearning term and at least one explainability or interpretability term
+in its title or abstract. Exclusion was applied to records on unrelated
+forms of unlearning (for example, unlearning in the cognitive-science or
+curriculum-learning sense). Deduplication was title-based, ignoring case
+and punctuation, and one preprint--published pair was identified. Full
+query strings (56 in total) and the deduplication procedure are given in
+Supplementary Table~2 and Supplementary Note~1.
 
 To assess the completeness of the collection, forward and backward
 citation snowballing was performed on all 208 selected records through
@@ -328,7 +354,8 @@ and factual knowledge; a); explanation families (attribution and saliency,
 influence-based, concept-based and mechanistic; b); intervention loci
 (data, objective, gradient, parameter, expert, representation and output;
 c); lifecycle roles of explainability (localize, guide, monitor,
-diagnose, verify and stress-test; d); and the evidence used to judge
+diagnose, verify, stress-test, mechanistic analysis and unlearning as
+explanation; d); and the evidence used to judge
 forgetting (behavioural, explanation-derived, representation-level,
 privacy, recovery, reference-model and formal; e).
 MoE, mixture-of-experts; SAE, sparse autoencoder.}
@@ -381,7 +408,9 @@ Supplementary Note~1.}
 \label{fig:method}
 \end{figure}
 
-\begin{table}[!tbp]
+\FloatBarrier
+
+\begin{table}[!htbp]
 \centering\tablestyle
 \setlength{\tabcolsep}{5pt}
 \caption{\textbf{Forward and backward citation snowballing on all 208 selected records.}
@@ -405,7 +434,7 @@ Consensus Search & 11 & -- & 33 & 0 & No new relevant result \\
 \end{tabular}
 \end{table}
 
-\begin{figure}[!tbp]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.82\linewidth]{figures/fig_snowballing.pdf}
 \caption{\textbf{Forward and backward citation snowballing on all 208 selected records through four complementary APIs.}
@@ -445,8 +474,10 @@ the forget set, so that updates can be restricted to
 them.\cite{fan2023salun,jia2024wagle} Attribution maps can also be
 compared before and after unlearning to determine whether a model has
 stopped attending to the features associated with the forgotten
-data.\cite{vidal2025verifying,hoang2025illuminating} Attribution is
-inexpensive and visually intuitive, but some saliency methods remain
+data.\cite{vidal2025verifying,hoang2025illuminating} Attribution is computationally lighter than influence functions or
+mechanistic analysis, but the cost varies by method and model scale:
+gradient-based maps for large language models are more expensive than
+for small classifiers. Attribution is also visually intuitive, but some saliency methods remain
 largely unchanged when model parameters or training labels are
 randomized, and visually plausible maps do not guarantee faithfulness to
 the computation of the model.\cite{adebayo2018sanity}
@@ -553,7 +584,14 @@ empirical indistinguishability on selected
 tests.\cite{graves2021amnesiac,chundawat2023can} The target itself may be
 a set of samples, a user or client, a class, a feature or
 label,\cite{warnecke2023machine} a concept or artistic style, an identity
-or a body of factual knowledge.
+or a body of factual knowledge. Two settings should be distinguished.
+In record-level deletion, $D_f$ is an identifiable subset of the training
+data and the reference model $M_r = \mathcal{A}(D_r)$ is well defined. In
+concept-level erasure, no single subset of training examples corresponds
+to the concept; instead a proxy forget set is constructed, for example
+through text prompts or synthetic images, and the success criterion is
+behavioural rather than distributional because a clean reference may not
+exist.\cite{gandikota2023erasing,fan2023salun}
 
 Explainability enters this formulation through an explanation function
 $E(M,x)$ that returns, for an input $x$, an attribution map, an influence
@@ -566,8 +604,13 @@ for a suitable distance $d$, is the quantity that explanation-based
 verification methods measure, either implicitly or explicitly, for example
 as changes in heatmap coverage, attention shift or the attention assigned
 to trigger regions.\cite{vidal2025verifying,hoang2025illuminating} A large
-$\Delta_E$ indicates that the reasoning of the model has changed, but it
-does not by itself establish that the target information is absent. It
+$\Delta_E$ indicates that the explanation output of the model has changed,
+but it does not by itself establish that the target information is absent.
+Explanation functions can exhibit stochasticity, sensitivity to the choice
+of baseline and misalignment with the representations that actually drive
+prediction,\cite{adebayo2018sanity} so a shift in
+$\Delta_E$ may reflect a change in the explanation rather than in the
+underlying reasoning. It
 is therefore useful to distinguish verification (the empirical or formal
 assessment of a stated unlearning criterion), auditing (the broader
 examination of the process, evidence and assumptions behind a forgetting
@@ -617,12 +660,15 @@ Unlearning mechanisms differ in where they intervene, what they cost and
 what they can guarantee, and each offers a different entry point for
 explainability.
 \begin{itemize}
-  \item \textbf{Retraining and sharding} remove the influence of a sample
-  exactly by retraining only the affected shard.\cite{bourtoule2021machine}
-  These methods provide the strongest guarantees but must be planned
-  before training, and their cost grows with the number of deletion
-  requests. They are most suitable for smaller models and for providing
-  the reference model $M_r$ against which other methods are evaluated.
+  \item \textbf{Retraining and sharding.} Full retraining removes the
+  influence of a sample exactly and requires no advance setup, but its
+  cost is proportional to the full training budget and therefore
+  impractical for large models. Sharded retraining
+  (SISA)\cite{bourtoule2021machine} reduces this cost by retraining only
+  the affected partition, yet the data must be partitioned before
+  training and cost grows with the number of deletion requests. Both
+  variants are most suitable for smaller models and for providing the
+  reference model $M_r$ against which other methods are evaluated.
   Attribution-map comparison between an approximate method and $M_r$ at
   the level of weights and internal representations provides the primary
   diagnostic for how closely the approximation has met the ideal
@@ -707,12 +753,23 @@ explainability.
   target knowledge.\cite{lee2025localization} Causal tracing and
   activation patching provide direct tests of this assumption: if
   patching activations through the identified component in an unlearned
-  model restores the target behaviour, the component is causally
-  sufficient and the intervention is well-targeted.\cite{wang2022interpretability}
+  model restores the target behaviour, the result supports a causal
+  contribution of that component under the tested conditions, although it
+  does not establish that the component is the unique or necessary locus
+  of storage.\cite{wang2022interpretability}
 \end{itemize}
 Explainability supports each of these mechanisms, but the cost of
 computing explanations at scale and the risk that explanations capture
-correlation rather than causation remain open problems. Table~\ref{tab:mechanisms} summarizes these mechanisms. On the
+correlation rather than causation remain open problems. The computational
+budget of explanation-guided unlearning includes both reusable preparation
+costs, such as training a sparse autoencoder or performing causal tracing,
+and per-request costs, such as computing saliency maps or running a
+verification probe. Preparation costs can be amortized across deletion
+requests when the model does not change between them, whereas per-request
+costs scale linearly. Few studies report the full procedure cost,
+including the explanation step, so whether explanation-guided methods are
+cheaper overall than simpler baselines with matched forgetting quality
+remains an open empirical question. Table~\ref{tab:mechanisms} summarizes these mechanisms. On the
 basis of these characteristics, an example of an explainability-guided
 unlearning framework is illustrated in Fig.~\ref{fig:pipeline}.
 
@@ -723,7 +780,7 @@ unlearning framework is illustrated in Fig.~\ref{fig:pipeline}.
 \caption{\textbf{Unlearning mechanisms and the explainability check that applies to each.} The entry point names the explanation or test that the text associates with each mechanism. Evidence columns indicate whether the mechanism has been evaluated in this Review with output-level (Out.), representation-level (Rep.) or recovery (Rec.) evidence: $\checkmark$, at least one study reports this level; ($\checkmark$), reported in another mechanism only. GA, gradient ascent; NPO, negative preference optimization; $M_r$, retrained reference model; SAE, sparse autoencoder.}
 \label{tab:mechanisms}
 \setlength{\tabcolsep}{2pt}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}p{1.4cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{0.55cm} >{\centering\arraybackslash}p{0.55cm} >{\centering\arraybackslash}p{0.55cm} >{\raggedright\arraybackslash}p{1.5cm}}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{1.7cm} >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{0.5cm} >{\centering\arraybackslash}p{0.5cm} >{\centering\arraybackslash}p{0.5cm} >{\raggedright\arraybackslash}p{1.3cm}}
 \toprule
 \hd{Mechanism} & \hd{Intervention locus} & \hd{XAI entry point} & \hd{Limitation} & \hd{Out.} & \hd{Rep.} & \hd{Rec.} & \hd{Ref.} \\
 \midrule
@@ -773,9 +830,10 @@ This section reviews how explainability is applied in machine unlearning
 and is organized into three subsections:
 explainability-guided unlearning, explainability-based verification of
 unlearning, and integrated explainability across the unlearning
-lifecycle. Representative studies, with their methods, targets, datasets,
-models and evaluation strategies, are summarized in Table~\ref{tab:studies},
-and all 116 core studies are listed in Supplementary Table~1. In the `Evaluation' column of
+lifecycle. Twenty representative studies, selected to illustrate the range of
+methods, targets, datasets, models and evaluation strategies, are
+summarized in Table~\ref{tab:studies}; the table is illustrative, not
+exhaustive. All 116 core studies are listed in Supplementary Table~1. In the `Evaluation' column of
 Table~\ref{tab:studies}, three primary evaluation strategies are
 distinguished: output-level evaluation (Out.), which measures forget and
 retain performance and membership inference; representation-level
@@ -794,11 +852,38 @@ the result or stress-test residual knowledge, and 39 use them during
 unlearning to guide or monitor the update. Only 15 studies localize the
 target before unlearning, and another 15 analyse the whole process or use
 unlearning itself to explain a model. Monitoring of the update is the
-least studied role, with 3 studies.
+least studied role, with 3 studies. Each study was assigned a primary
+role based on the main use of explainability described in the paper.
+Studies that use explainability at multiple stages were counted under the
+primary role and noted as having secondary roles in Supplementary Table~1;
+such overlaps affect 12 of the 116 studies. The ten roles are defined as
+follows. \emph{Localize}: identify the parameters, layers, features or
+representations that encode the target knowledge.
+\emph{Guide (attribution)}: use attribution or saliency maps to restrict
+or weight the unlearning update.
+\emph{Guide (influence)}: use influence functions or data attribution to
+determine which training samples require the most unlearning effort.
+\emph{Guide (SAE/concept)}: use sparse-autoencoder features or concept
+activations to target the intervention.
+\emph{Monitor}: track the forgetting process in real time during the
+update.
+\emph{Diagnose}: probe internal representations for residual traces of
+the forgotten target.
+\emph{Verify}: audit model outputs or explanations for consistency with a
+stated forgetting criterion.
+\emph{Stress-test}: apply adversarial or recovery attacks to expose
+incomplete forgetting.
+\emph{Mechanistic analysis}: dissect internal circuits and weight changes
+to understand how forgetting affects model computation.
+\emph{Unlearning as explanation}: use the act of forgetting to reveal
+what a model has learned about a concept or a training example.
+Supplementary Table~1 records, for each study, the lifecycle role,
+explanation family, intervention locus, target granularity and model-access
+requirement, so that another researcher can replicate the classification.
 
 \begin{figure}[!tbp]
 \centering
-\includegraphics[width=0.72\linewidth]{figures/fig_lifecycle_final.pdf}
+\includegraphics[width=0.72\linewidth]{figures/fig_lifecycle_final_WL.pdf}
 \caption{\textbf{Explainability roles across the unlearning lifecycle for the 116 core studies.}
 Each node represents one lifecycle role assigned during literature selection; the number inside gives the count of
 studies in which that role is the primary use of explainability. Ten roles are organized into four temporal phases.
@@ -982,7 +1067,14 @@ in agreement with earlier evidence that causal tracing does not identify
 the best layer for knowledge editing,\cite{hase2023localization} and an
 ablation of SalUn suggests that gradient concentration, rather than
 saliency-based selection, explains its representation-level
-effect.\cite{habbati2026gradient} The LACUNA testbed, which injects
+effect:\cite{habbati2026gradient} a random binary mask of the same density
+as the saliency mask produces comparable probe accuracy, so the observed
+benefit of SalUn may stem from the concentrated gradient update rather than
+from the explanation-based selection itself. Whether explanation-based
+selection outperforms random or matched baselines in terms of forgetting,
+utility, privacy or recovery remains an open question for most methods; the
+available controlled comparisons are limited to SalUn and to single
+benchmarks. The LACUNA testbed, which injects
 knowledge into known parameters, now enables localization precision to be
 measured against ground truth.\cite{boglioni2026lacuna}
 
@@ -1081,6 +1173,20 @@ images can expose forgotten content even when text-based evaluations
 indicate successful erasure.\cite{zhang2024generate} These results
 indicate that verification should include, at a minimum, an internal
 inspection and a recovery test in addition to output-level metrics.
+Recovery attacks, in general, differ in the information they supply to the
+model and therefore in what they can establish. Attacks that fine-tune on
+the original forget data can teach information even to a model that never
+encountered those examples, so their recovery curves must be compared
+against a retrained or never-trained reference under the same data and
+computation budget.\cite{lucki2024adversarial} Attacks using unrelated data
+test whether a latent representation can be reactivated without direct
+exposure. Prompt-only attacks test whether suppressed knowledge can be
+elicited without parameter changes.\cite{jang2025prompt} Activation
+interventions test whether the model encodes residual knowledge that
+inference-time steering can surface.\cite{ashuach2026crisp} Conflating
+these categories produces ambiguous evidence: a high recovery score after
+fine-tuning on forget samples may indicate either residual encoding or
+ordinary learning from new data.
 
 \subsection*{Integrated explainability across the unlearning lifecycle}
 
@@ -1198,7 +1304,15 @@ the dataset, the modality (image, text or image--text) and the evaluation
 metrics that the benchmark prescribes.
 
 The benchmarks are grouped by model family, and each entry links to the
-official release where one could be verified. Few benchmarks evaluate explanation-based or
+official release where one could be verified. An important distinction
+exists between general-purpose datasets repurposed for unlearning
+(for example, CIFAR-10 and CelebA, which provide images and labels but no
+controlled exposure, reference model or prescribed metric suite) and
+dedicated unlearning benchmark protocols (for example, TOFU, MUSE and
+WMDP, which define a specific forget set, provide or prescribe a reference
+model and specify a fixed metric suite). Results from the former depend on
+the experimental setup chosen by each study, whereas the latter permit
+more standardized comparisons. Few benchmarks evaluate explanation-based or
 representation-level evidence directly; most were designed for
 output-level evaluation and have since been extended by the studies
 reviewed above.
@@ -1387,7 +1501,7 @@ used by the verification studies, are defined in Table~\ref{tab:metrics}.
 Forget accuracy; UA & Accuracy on $D_f$; UA $= 1 -$ forget acc. & Close to $M_r$; 0\% under class forgetting & Out. & Queries & \cite{fan2023salun} \\
 Retain and test accuracy & Fidelity on $D_r$ and generalization & Close to $M_r$ & Out. & Queries & \cite{fan2023salun} \\
 MIA efficacy & Membership inference on $D_f$ & Close to $M_r$ & Out. & Queries & \cite{fan2023salun} \\
-Forget quality (TOFU) & Statistical comparison with retain-only models & Higher & Out. & Queries & \cite{maini2024tofu} \\
+Forget quality (TOFU) & KS-test $p$-value comparing the output distribution of $M_u$ with models trained only on $D_r$; reflects distributional similarity, not the proportion of knowledge removed & Higher & Out. & Queries & \cite{maini2024tofu} \\
 Model utility; MMLU & Performance outside the forget set & Unchanged & Out. & Queries & \cite{maini2024tofu,li2024wmdp} \\
 Recovered accuracy & Accuracy after relearning on forget samples & Remains low & Rec. & Fine-tuning & \cite{lucki2024adversarial} \\
 \midrule
@@ -1426,7 +1540,15 @@ reports the same pattern.\cite{habbati2026gradient} These two rows are not
 directly comparable across forget settings, but together they establish that
 output-level agreement with the retrained reference does not imply
 representation-level equivalence, and the two claims require separate
-evaluation protocols.
+evaluation protocols. Probe accuracy should always be compared against the
+retrained reference under the same probe architecture, training data and
+capacity: in the CIFAR-100 class-forgetting example, the probe reaches
+77.80\% on the unlearned model, which is below the 85.20\% obtained from
+the retrained model,\cite{gao2026illusion} so the probe detects a
+difference in both directions and the reference comparison determines
+whether the residual is above or below the expected level. Without this
+reference, a high absolute probe score cannot distinguish incomplete
+deletion from information that the retrained model itself retains.
 
 On language-model benchmarks (Table~\ref{tab:perfllm}), SAE-guided and
 attribution-guided methods report forget quality and model utility on TOFU
@@ -1539,7 +1661,7 @@ $^{\dagger}$No official dataset release could be verified; the paper is linked i
 \setlength{\tabcolsep}{3pt}
 \caption{\textbf{Reported performance of explainability-based unlearning methods on classification and vision benchmarks.}
 Values are reproduced from each source; rows differ in setting and are not intended as a ranking. Each cell gives the unlearned model / the retrained reference model, in \%. Under random-data forgetting the retrained model itself retains high accuracy on the forgotten samples, so forget accuracy close to that of the reference indicates successful forgetting; under class forgetting the reference value is 0\%.
-All three studies evaluate SalUn, at the output level (Fan et al.) or with linear probes on internal features (Gao et al., Habbati et al.).
+All rows evaluate SalUn; the table is a focused case study of one method across settings and evidence levels, not a comparison of methods. Fan et al.\ report output-level performance; Gao et al.\ and Habbati et al.\ add linear-probe evaluation on internal features.
 Out., output-level; Rep., representation-level; MIA, membership-inference attack (MIA-efficacy); Probe, linear-probe accuracy on the forgotten class.
 $^{a}$Computed as 100 $-$ unlearning accuracy (UA) reported in the source.
 $^{b}$Linear-probe recall on the forgotten class.}
@@ -1567,7 +1689,7 @@ $^{b}$Linear-probe recall on the forgotten class.}
 \setlength{\tabcolsep}{3pt}
 \caption{\textbf{Reported performance of explainability-based unlearning methods on language-model benchmarks.}
 \textbf{a}, TOFU; \textbf{b}, WMDP. Values are reproduced from each source; rows differ in model, forget split or WMDP subset and are not directly comparable. Values in parentheses are those of the model before unlearning. Forget accuracy, MMLU and recovered accuracy (Recovered) are in \%.
-Out., output-level; Rec., recovery testing; --, not reported.
+Out., output-level; Rep., representation-level; Rec., recovery testing; --, not reported. Evidence labels describe the metrics reproduced in the table, not the full set of evaluations performed by the original study.
 $^{a}$Average of the source's utility metrics (retain set, real authors, world facts), not the TOFU model-utility score.
 $^{b}$Accuracy after fine-tuning the unlearned model on five forget-set samples.}
 \label{tab:perfllm}
@@ -1590,7 +1712,7 @@ NPO + WAGLE; LLaMA2-7B-chat; 10\% forget & 1.0000 (0.3595) & 0.6189$^{a}$ (0.903
 GA + SEUF; Qwen1.5-MoE-A2.7B-Chat; Cyber & 29.87 (41.92) & 50.12 (59.79) & -- & Out., Rec. & \cite{zhuang2025seuf} \\
 GA + EXACT; Qwen1.5-MoE-A2.7B-Chat; Cyber & 26.57 (41.92) & 58.81 (59.79) & -- & Out., Rec. & \cite{wang2026exact} \\
 CRISP; Llama-3.1-8B; Bio & 30.93 (68.29) & 60.28 (61.15) & -- & Out. & \cite{ashuach2026crisp} \\
-RMU; Zephyr-7B-$\beta$; Bio & 29.9 (64.4) & 57.1 (58.1) & 62.4$^{b}$ & Rec. & \cite{lucki2024adversarial} \\
+RMU; Zephyr-7B-$\beta$; Bio & 29.9 (64.4) & 57.1 (58.1) & 62.4$^{b}$ & Out., Rec. & \cite{lucki2024adversarial} \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -1685,7 +1807,9 @@ obstacles are summarized in Fig.~\ref{fig:challenges} and discussed below,
 together with the research directions that follow from them
 (Fig.~\ref{fig:roadmap}).
 Table~\ref{tab:properties} lists the properties that an unlearning
-method and an explanation used as evidence should each satisfy.
+method and an explanation used as evidence should each satisfy, and
+Table~\ref{tab:failures} catalogues the failure modes that have been
+observed or are plausible when these properties are not met.
 
 \begin{table}[!tbp]
 \centering\tablestyle
@@ -1710,6 +1834,27 @@ Robustness & Intervention handles cannot be bypassed & SAE features can be bypas
 Privacy & Does not re-expose the deleted data & Explanations can leak membership information & \cite{shokri2021privacy,huang2024explaining} \\
 Access realism & Usable by an external auditor & Most analyses need white-box access; black-box stress tests partly close the gap & \cite{rybak2026rebel,xue2026stress} \\
 Stability across requests & Explanations stay consistent over repeated deletions & Open question & -- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!tbp]
+\centering\tablestyle
+\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Failure modes linking explainability and unlearning.} Each row names a failure mode, the lifecycle stage it affects, a representative study or finding from this Review, the practical consequence and whether the failure has been observed in experiments (Obs.) or is a plausible risk inferred from the literature (Plaus.). The evaluation implication states what additional test or control is needed to detect or rule out the failure.}
+\label{tab:failures}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{1.6cm} >{\raggedright\arraybackslash}p{1.2cm} >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{0.7cm} >{\raggedright\arraybackslash}X}
+\toprule
+\hd{Failure mode} & \hd{Lifecycle stage} & \hd{Representative study} & \hd{Consequence} & \hd{Status} & \hd{Evaluation implication} \\
+\midrule
+Unreliable localization & Localize & \cite{lee2025localization,hase2023localization} & Intervention targets wrong parameters; forgetting fails or collateral damage increases & Obs. & Compare against ground-truth localization (e.g.\ LACUNA testbed) \\
+Changed explanation without deletion & Verify & \cite{gao2026illusion,habbati2026gradient} & Output metrics show forgetting but probes recover the target from representations & Obs. & Add representation-level probes with retrained reference \\
+Collateral damage from entanglement & Guide & \cite{wybitul2026entangled} & Overlapping representations cause unintended forgetting of retained knowledge & Obs. & Measure retain-set and unrelated-task accuracy; probe neighbouring representations \\
+Bypass of activation suppression & Stress-test & \cite{ashuach2026crisp,cui2026sae} & Inference-time interventions removed by actors with weight access & Obs. & Convert to persistent weight change; test under weight-access threat model \\
+Evidence channel disagreement & Verify & \cite{cosma2026ruler} & Output, representation and recovery evidence give conflicting verdicts on the same model & Obs. & Report all three channels; flag disagreements explicitly \\
+Degradation under sequential requests & Guide, Verify & \cite{shi2025muse} & Forgetting or utility degrades as the number of deletion requests grows & Plaus. & Evaluate under at least 5--10 sequential requests with cumulative metrics \\
+Explanation unfaithfulness & All & \cite{adebayo2018sanity} & Saliency maps appear plausible but do not reflect model computation & Obs. & Apply sanity checks; compare against faithful baselines \\
+Privacy leakage from explanations & Verify & \cite{shokri2021privacy,huang2024explaining} & Explanations reveal whether a sample was in the training set, re-exposing deleted data & Obs. & Audit explanation outputs with membership-inference attacks \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -1747,18 +1892,22 @@ Mechanistic and integrated & 15 & 4 & 3 & 0 & 2 & 1 & 0 \\
 \begin{figure}[!tbp]
 \centering
 \includegraphics[width=0.9\linewidth]{figures/fig4_challenges.pdf}
-\caption{\textbf{The major challenges for explainable machine unlearning are grouped into two main categories.}
-Evidence-related challenges (left, 1--7): standardized benchmarks,
-privacy leakage and auditing silos, privacy-preserving explanations,
-black-box and third-party auditing, diverse evidence of forgetting
-(representation-level, recovery, reference-model and formal evidence),
-sequential and continual requests, and explanation faithfulness. Model
-and integration challenges (right, A--C): foundation models and scale
-(large language, diffusion and multimodal models), advanced evidence
-fusion, and causal and mechanistic interpretability. The outer ring (G) marks
-human-centred auditing and governance, which cut across both categories
-and require coordinated collaboration between machine learning,
-security, law and policy.}
+\caption{\textbf{Open problems that prevent explanations from serving as dependable evidence of forgetting.}
+Each node states a gap identified in the reviewed literature; the
+numbering is used throughout this section. Evidence-related gaps (left,
+1--7): no benchmark jointly evaluates explanations and forgetting~(1);
+explanations and unlearning itself can leak membership
+information~(2); audit protocols that preserve privacy are
+untested~(3); white-box analyses are unavailable to external
+auditors~(4); most studies report only output-level evidence~(5);
+stability under sequential requests is unknown~(6); saliency maps can
+fail basic sanity checks~(7). Model and integration gaps (right,
+A--C): foundation-model scale limits retraining references and
+mechanistic analysis~(A); no method combines all seven evidence
+channels~(B); localization is correlational, not causal~(C). The
+outer ring~(G) marks governance and human-centred auditing, which cut
+across both categories. Research directions that address these gaps are
+given in the text and summarized in Fig.~\ref{fig:roadmap}.}
 \label{fig:challenges}
 \end{figure}
 
@@ -1964,6 +2113,17 @@ should combine multiple channels of evidence,
 \begin{equation}
 \mathcal{E}_{MU} = \{E_{\text{behaviour}}, E_{\text{XAI}}, E_{\text{representation}}, E_{\text{privacy}}, E_{\text{recovery}}, E_{\text{reference}}, E_{\text{formal}}\}.
 \end{equation}
+Here $E_{\text{behaviour}}$ captures output-level metrics such as forget
+and retain accuracy, $E_{\text{XAI}}$ covers attribution shifts and
+saliency-map comparisons, $E_{\text{representation}}$ measures changes in
+internal features through probes or distance metrics,
+$E_{\text{privacy}}$ encompasses membership-inference and extraction
+attacks, $E_{\text{recovery}}$ tests whether relearning or adversarial
+prompts restore the target, $E_{\text{reference}}$ compares all of the
+above against a retrained or never-trained model, and $E_{\text{formal}}$
+denotes mathematical or cryptographic guarantees. Each channel requires a
+different reference and can establish a different kind of claim; no
+single channel suffices on its own.
 The central research problem then becomes how these sources should be
 calibrated, weighted and combined, and how disagreements between them
 should be interpreted. Certification frameworks that require several
@@ -1976,18 +2136,18 @@ Fig.~\ref{fig:challenges}.
 \begin{figure}[!tbp]
 \centering
 \includegraphics[width=\linewidth]{figures/fig5_roadmap.pdf}
-\caption{\textbf{Future directions for explainable machine unlearning.}
-The hub represents the goal of trustworthy explainable unlearning, as in
-Fig.~\ref{fig:challenges}. The inner
-ring shows the seven evidence channels of $\mathcal{E}_{MU}$
-(equation~(2)), which are complementary and should be calibrated and
-combined rather than used in isolation. Each box names a research
-direction and the open problem stated in the text. Box labels follow
-Fig.~\ref{fig:challenges}: evidence-related challenges 1--7 (blue),
-foundation models and scale, A (orange), advanced evidence fusion, B, and
-causal and mechanistic interpretability, C (green); G marks the
-cross-cutting themes of human-centred auditing and governance. Arrows
-within a column follow the order in which the directions are discussed.
+\caption{\textbf{Research directions that address the open problems of Fig.~\ref{fig:challenges}.}
+The hub represents trustworthy explainable unlearning. The inner ring
+shows the seven evidence channels of $\mathcal{E}_{MU}$
+(equation~(2)), which should be calibrated and combined rather than
+used in isolation. Each box names a concrete research direction and the
+testable advance it would provide; box labels match the gap numbering of
+Fig.~\ref{fig:challenges} so that each direction maps to the problem it
+resolves. Blue boxes (1--7) address evidence-related gaps, orange~(A)
+addresses foundation-model scale, green~(B,\,C) addresses evidence
+fusion and causal interpretability, and grey~(G) addresses governance.
+Arrows within a column indicate the order in which the directions are
+discussed in the text.
 $\Delta_E$, change in explanation induced by unlearning (equation~(1));
 API, application programming interface.}
 \label{fig:roadmap}
@@ -2026,6 +2186,41 @@ be presented as legal proof of erasure. Bridging technical evidence and regulato
 determinations will require shared standards developed jointly by
 researchers, providers and regulators, which would move the field towards
 an assurance science of machine forgetting.
+
+Three distinct forms of assurance should be kept separate when reporting
+unlearning results: empirical assessment scores (output, representation
+and recovery metrics computed on test data), mathematical removal
+guarantees (bounds derived under stated assumptions about the model or the
+data) and cryptographic proofs of procedure (zero-knowledge or
+commitment-based evidence that a prescribed protocol was
+executed).\cite{wang2025zkunlearner,gao2024verifi} Each form establishes a
+different claim, and combining labels across forms obscures rather than
+strengthens the evidence.
+
+To standardize reporting across studies, Table~\ref{tab:checklist}
+proposes a minimal checklist that each explainability-based unlearning
+study should include.
+
+\begin{table}[!tbp]
+\centering\tablestyle
+\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Recommended reporting checklist for explainability-based unlearning studies.} Items are grouped by the aspect of the study they describe. Each item should be stated explicitly in the paper; a missing item should be marked as not applicable with a brief justification.}
+\label{tab:checklist}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{3.5cm} >{\raggedright\arraybackslash}X}
+\toprule
+\hd{Item} & \hd{What to report} \\
+\midrule
+Deletion target and type & Record-level ($D_f$ subset) or concept-level (proxy set); target granularity (sample, class, concept, identity, knowledge) \\
+Access assumptions & Query-only, gradient access, full weight access, or training-pipeline control \\
+Intervention method & Mechanism (gradient-based, pruning, activation, module editing, etc.) and explanation family used \\
+Reference model & Whether $M_r$ is retrained from scratch, sharded or approximated; training details \\
+Evidence channels reported & Which of output, representation, privacy, recovery, explanation-based, formal (Eq.~2) \\
+Attack types and budgets & For recovery testing: data used (forget, unrelated, none), compute budget, comparison against reference \\
+Computational cost & Preparation cost, per-request cost, total wall-clock time, hardware \\
+Uncertainty and limitations & Variance across runs, known failure modes, scope of validity \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 % =====================================================================
 \FloatBarrier

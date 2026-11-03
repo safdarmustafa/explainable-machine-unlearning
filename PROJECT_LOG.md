@@ -1,11 +1,56 @@
 # Project log: narrative Review on Explainable AI × Machine Unlearning
 
-Last updated: **1 November 2026** (end of session 10: systematic citation enrichment)
+Last updated: **2 November 2026** (end of session 13: reviewer comments addressed)
 Owner: the user (PhD student; supervisor wrote the original outline). Replies to the user are in **Hinglish**.
 
 ---
 
-## 0. CURRENT STATUS (read this first): 1 Nov 2026
+## 0. CURRENT STATUS (read this first): 2 Nov 2026
+
+**Session 13 (2 Nov 2026): Reviewer comments addressed (all 10 non-figure changes), branch `dev/figures`.**
+
+**Reviewer response (10 phases, all text/table changes complete):**
+1. **C4 (Definitions):** Separated record-level deletion vs concept-level erasure (line ~556). Qualified Eq.1 $\Delta_E$ limitation (line ~568). Qualified activation restoration claim (line ~726). Fixed SISA/retraining conflation in both Introduction (line ~101) and Mechanisms (line ~620).
+2. **C6 (Evaluation):** Fixed RMU evidence label from "Rec." to "Out., Rec." (line ~1612). Expanded TOFU forget quality definition to KS-test $p$-value (line ~1409). Expanded Eq.2 evidence channels with definitions (line ~1986). Added caption note on evidence labels (tab:perfllm).
+3. **C1 (Scope):** Added threefold central question in Introduction. Contrasted with Xue et al. Added scope boundary distinguishing explanation-as-tool vs explanation faithfulness evaluation.
+4. **C2 (Methodology):** Added inclusion/exclusion criteria paragraph. Qualified Table tab:studies as illustrative (20 of 116).
+5. **C5 (Probes/Recovery):** Added probe control qualification with CIFAR-100 reference comparison. Added recovery attack taxonomy (4 types) with reference comparison requirement.
+6. **C8 (Cost):** Qualified "attribution is inexpensive" with method/scale dependence. Added preparation vs per-request cost paragraph. Expanded Habbati random-mask comparison discussion.
+7. **C7 (Benchmarks):** Added general-purpose vs dedicated benchmark distinction. Made tab:perfvision caption explicit as SalUn case study.
+8. **C10 (Reporting):** Added `tab:checklist` (8-row reporting checklist). Added three forms of assurance distinction paragraph.
+9. **C9 (Failure modes):** Added `tab:failures` (8 failure modes with lifecycle stage, status Obs./Plaus., evaluation implication).
+10. **C3 (Taxonomy):** Added 10 role definitions. Acknowledged multiple roles (12 studies). Referenced Supplementary Table 1 for replicability.
+
+**Paper now has 20 tables** (was 18): added tab:checklist and tab:failures.
+- Backup: `work/main_backup_before_reviewer_changes.tex`.
+- Citation count: 225 unique keys (unchanged).
+- `\end{document}` present. Lines: 2306 (was 2119).
+- `NEW_overleaf_reviewer_response.zip` built.
+
+**Figure changes (user will do later):**
+- Fig 3 (pipeline): Add $M_r$ reference model, qualify "no recovery -> release" step.
+- Fig 4 (challenges): Reduce overlap with Fig 5.
+- Fig 5 (roadmap): Reduce overlap with Fig 4.
+
+**Remaining:**
+- User creates PRISMA figure manually.
+- User does figure changes from reviewer feedback.
+- Re-run verification pipeline after any citation changes.
+- Merge dev into main when ready.
+
+---
+
+**Session 12 (2 Nov 2026): Float placement fix, AI tone polish, reviewer comment analysis.**
+
+**Changes:**
+- Fixed Table 6 (tab:mechanisms) overlapping lines: `\arraystretch` 1.25 -> 1.5.
+- Fixed float placement: Added two `\FloatBarrier` commands (after fig:landscape and fig:snowball) for proper float groups.
+- Shortened snowball figure caption (15 lines -> 5 lines).
+- AI tone polish: 20 AI-sounding phrases replaced throughout the paper with declarative academic tone.
+- Extracted and analysed reviewer comments (10 major comments from Review_Comments docx).
+- Created detailed 10-phase implementation plan for reviewer response.
+
+---
 
 **Session 11 (1 Nov 2026, continued from 10): Table improvements + gap analysis, branch `dev/figures`.**
 
