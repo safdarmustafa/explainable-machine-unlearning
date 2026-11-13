@@ -24,8 +24,12 @@ programming interface. OpenAlex was searched with 30 Boolean queries on titles a
 combine a fixed set of unlearning terms with topic terms for each part of the Review, and the arXiv interface was
 searched with 26 queries on abstracts (A1--A26), 25 of which combine the term \emph{unlearning} with an explainability,
 localization, verification or recovery term and one of which targets the privacy of model explanations. All queries are
-listed verbatim in Supplementary Table~2. In addition, 87 foundational papers were retrieved from OpenAlex and 34 papers
-from arXiv by exact-title search. After merging records whose titles were identical when case and punctuation were ignored, the collection contained 1,859 records.
+listed verbatim in Supplementary Table~2. In addition, 121 foundational papers on explainability methods and unlearning
+techniques, identified from reference lists of prior surveys and from preliminary
+reading, were retrieved by exact-title search (87 from OpenAlex, 34 from arXiv)
+to ensure coverage of seminal work that predates the intersection-specific queries.
+After merging records whose titles were identical when case and punctuation were
+ignored, the collection contained 1,859 records.
 
 Core studies are defined as studies in which an explanation method is used to localize, guide, monitor, diagnose,
 verify or stress-test unlearning, including mechanistic analyses of unlearned models, or in which unlearning is used to
@@ -33,8 +37,7 @@ explain a model. Candidate core studies were identified among the 598 records wh
 unlearning term and an explainability or interpretability term; these records were screened by title and, where
 needed, by abstract, and records on unrelated forms of unlearning, such as organizational or psychological unlearning,
 were excluded. Studies for the background, benchmark, model and governance parts of the Review were selected from the
-full collection, including the exact-title searches. In total, 208 records were selected. One pair of records, a
-preprint and its later peer-reviewed version, describes the same study, so the selection corresponds to 207 studies:
+full collection, including the exact-title searches. In total, 207 studies were selected:
 116 core studies (113 of which were among the 598 screened records), 34 studies on unlearning methods, 21 on models and
 application settings, 14 benchmark studies, 12 on privacy, security and governance and 10 previous surveys. Each core
 study was assigned one role of explainability in the unlearning lifecycle (Supplementary Fig.~1 and Supplementary
@@ -47,11 +50,11 @@ records in these yearly counts, because records were merged only when their titl
 supports the narrative synthesis of this Review and was not designed as a systematic review: Google Scholar, Scopus and
 IEEE Xplore were not searched directly.
 
-To assess the completeness of the collection, forward and backward citation snowballing was performed on all 208 selected records through four complementary APIs. OpenAlex resolved 183 of the 208 records to their metadata entries and returned 3,413 backward references. Semantic Scholar resolved 134 records and returned 19,991 forward citations. OpenCitations COCI, queried by DOI, covered 14 records and returned 1,312 forward citations. The remaining 11 records, predominantly recent arXiv preprints without indexed citation data, were checked through Consensus semantic search, which returned 33 sibling papers alongside the queried titles. In total, approximately 3,500 backward references and 21,300 forward citations were screened for relevance to the intersection of explainability and machine unlearning. Twenty-one candidates whose titles contain both an unlearning term and an explainability or interpretability term were identified as strongly relevant. Of these 21 candidates, 18 were already present in the collection and three fell outside the scope of the Review (pure explainability without a machine-unlearning component). No new study was added, confirming the comprehensiveness of the collection (see Table~3 of the main text).
+To assess the completeness of the collection, forward and backward citation snowballing was performed on all 207 selected studies through four complementary APIs. OpenAlex resolved 183 of the 207 studies to their metadata entries and returned 3,413 backward references. Semantic Scholar resolved 134 records and returned 19,991 forward citations. OpenCitations COCI, queried by DOI, covered 14 records and returned 1,312 forward citations. The remaining 11 records, predominantly recent arXiv preprints without indexed citation data, were checked through Consensus semantic search, which returned 33 sibling papers alongside the queried titles. In total, approximately 3,500 backward references and 21,300 forward citations were screened for relevance to the intersection of explainability and machine unlearning. Twenty-one candidates whose titles contain both an unlearning term and an explainability or interpretability term were identified as strongly relevant. Of these 21 candidates, 18 were already present in the collection and three fell outside the scope of the Review (pure explainability without a machine-unlearning component). No new study was added, confirming the comprehensiveness of the collection (see Table~3 of the main text).
 
 \subsection*{Supplementary Note 2 \textbar\ Text analyses in Fig.~2b--e}
 
-Panels b--e of Fig.~2 use the titles and abstracts of the 208 selected records. The text was lower-cased, parenthesized
+Panels b--e of Fig.~2 use the titles and abstracts of the 207 selected studies. The text was lower-cased, parenthesized
 acronyms and characters other than letters and hyphens were removed, the plural forms of nine frequent nouns were
 merged with their singular forms, and the phrase \emph{right to be forgotten} was treated as one term. English stop words and a list of generic research terms (for example, \emph{propose},
 \emph{method} and \emph{results}) were removed. Term counts (panel d) include terms that occur in at least two records,

@@ -1,11 +1,119 @@
 # Project log: narrative Review on Explainable AI × Machine Unlearning
 
-Last updated: **2 November 2026** (end of session 13: reviewer comments addressed)
+Last updated: **13 November 2026** (end of session 17: figure cleanup, directory organization, zip rebuild)
 Owner: the user (PhD student; supervisor wrote the original outline). Replies to the user are in **Hinglish**.
 
 ---
 
-## 0. CURRENT STATUS (read this first): 2 Nov 2026
+## 0. CURRENT STATUS (read this first): 13 Nov 2026
+
+**Session 17 (13 Nov 2026): Final figure versions in main.tex, directory cleanup, drawio/scripts organized. Branch `dev/figures`.**
+
+**Everything done. Only merge remains.**
+
+### What was done in Session 17:
+
+**Figure reference updates in main.tex:**
+- PRISMA: `Prisma_flow_dual_stage.pdf` → `Prisma_flow_final.pdf` (line 415)
+- Pipeline: `fig3_pipeline.png` → `Fig3_pipelineFF.pdf` (line 839)
+- Lifecycle: `fig_lifecycle_final_WL.pdf` → `fig_lifecycle_final.pdf` (line 925)
+- Snowballing: `fig_snowballing.pdf` → `fig_snowballing_final.pdf` (line 469)
+
+**Deleted unused/old figure files:**
+- Old pipeline variants: `fig3_pipeline.png`, `fig3_pipeline.pdf`, `fig3_pipeline (2).png`, `Fig3_pipeline_final_drawio.pdf`
+- Old lifecycle: `fig_lifecycle_final_WL.pdf`
+- Old snowballing: `fig_snowballing.pdf`
+- Old methodology: `fig_method.pdf`, `fig_method_F.drawio`
+- Rejected experimental figures: `fig_modalities.pdf/.png`, `fig_benchmark_chart.pdf/.png`, `fig_nightingale_rose.png`, `fig_swiss_cheese.png`
+- Junk: `Untitled Diagram - draw.io.html` + `_files/`, draw.io temp files (`.$*.dtmp`, `.$*.bkp`)
+- Root stale files: `backup_Fig3.drawio`, `fig3_pipeline.drawio`
+- Renamed `Prisma_flow_dual_stage.pdf` → `Prisma_flow_v2.pdf` (kept as backup)
+
+**Directory organization:**
+- `figures/drawio/` — 6 source drawio files (Fig3_pipeline, fig5_roadmap, fig_lifecycle_final, fig_lifecycle_final_v2, fig_prisma, fig_snowballing)
+- `figures/scripts/` — 10 Python scripts (make_fig1_sunburst, make_fig2, make_fig5, make_fig_evidence, make_fig_rolemap, make_fig_tradeoff, make_supp_fig1, make_concept_figs, make_supp_table1, make_supp_table2)
+
+**Figure-to-source mapping (12 paper figures, all verified):**
+- fig1_overview.pdf ← Python (make_concept_figs.py / make_fig1_sunburst.py)
+- fig2_landscape.pdf ← Python (make_fig2.py)
+- Prisma_flow_final.pdf ← draw.io (fig_prisma.drawio)
+- fig_snowballing_final.pdf ← draw.io (fig_snowballing.drawio)
+- Fig3_pipelineFF.pdf ← draw.io (Fig3_pipeline.drawio)
+- fig_lifecycle_final.pdf ← draw.io (fig_lifecycle_final.drawio)
+- fig_evidence.pdf ← Python (make_fig_evidence.py)
+- fig_rolemap.pdf ← Python (make_fig_rolemap.py)
+- fig_tradeoff.pdf ← Python (make_fig_tradeoff.py)
+- fig4_challenges.pdf ← Python (make_concept_figs.py)
+- fig5_roadmap.pdf ← Python (make_fig5.py)
+- supp_fig1.pdf ← Python (make_supp_fig1.py)
+
+**Tables:** All 20 main tables are inline LaTeX in main.tex (no separate files). 2 supplementary tables (`supp_table1.tex`, `supp_table2.tex`) have generation scripts in `figures/scripts/`.
+
+**Zip rebuilt:** `overleaf_outline_dev.zip` (19 files: main.tex, supplementary.tex, 2 bib, 2 supp tables, 12 figure PDFs, 1 folder). Excludes drawio/, scripts/, PNGs, Prisma_flow_v2.pdf backup.
+
+**Remaining:**
+- Merge `dev/figures` into `main` when ready.
+
+### What was done in Session 16:
+
+**Supervisor feedback (18 annotations on Nov 3 PDF):**
+- Fixed 208→207 inconsistency throughout main.tex (11 locations) and supplementary.tex (3 locations). One preprint/published pair counted as single study.
+- Clarified foundational papers methodology: "121 foundational papers on explainability methods and unlearning techniques, identified from reference lists of prior surveys and from preliminary reading, were retrieved by exact-title search (87 from OpenAlex, 34 from arXiv)."
+- Integrated user's PRISMA flow diagram (`Prisma_flow_dual_stage.pdf`) into main.tex, replacing old `fig_method.pdf`. Wrote new dual-stage caption covering Stage I (queries→screening→207 studies) and Stage II (snowballing→0 new).
+- Enlarged pipeline diagram (Fig. 5, `fig3_pipeline.png`) using `\makebox[\linewidth][c]{\includegraphics[width=1.15\linewidth]{...}}`.
+
+**Safety checks after all edits:**
+- Citation keys: 225 in tex (unchanged).
+- `\end{document}` present.
+- Tectonic compiles with no errors. Pre-existing overfull hbox warnings in Tables 6, 9, 11, 16, 17 (all < 15pt, cosmetic only).
+- Zip rebuilt: `overleaf_outline_dev.zip` (16 MB, single zip policy).
+
+### What was done in Session 15:
+
+**Mathematical formulas (9 equations total in paper):**
+- Eq.1 (Sec 3.1): (ε,δ)-certified unlearning bounds (existed)
+- Eq.2 (Sec 3.1): Explanation shift ΔE(x) (existed)
+- Eq.3 (Sec 3.2): Multi-objective unlearning loss — min + 3 underbraces + D_KL (NEW)
+- Eq.4 (Sec 3.2): Influence function with Hessian inverse (NEW, session 14)
+- Eq.5 (Sec 3.2): Fisher information scrubbing — F_r^{-1}, gradient outer product ∇∇ᵀ (NEW)
+- Eq.6 (Sec 4.2): Membership inference advantage — conditional Pr, absolute value (NEW)
+- Eq.7 (Sec 7.1): Mutual information residual — I(θ;D_f|D_r), 𝔼, ‖·‖₂² (NEW)
+- Eq.8 (Sec 7.2): Evidence channels E_MU set (existed)
+- Eq.9 (Sec 7.2): Composite verification score V(M_u) — piecewise + ∀ quantifier (NEW, session 14)
+
+**Table fixes:**
+- Table 5 (modalities): Widened Modality column (1.8→2.0cm), widened Access (1.2→1.4cm). Fixed "Representation & mechanistic" and "Activations/Localize" column collapsing.
+- Table 16 (failures): Widened Failure mode (1.5→1.7cm), increased tabcolsep (2→3pt), fixed "Degradation/Guide" and "Explanation/All" merging, fixed "Status/Evaluation implication" header collision.
+- All 20 tables: Consistent booktabs style — mid-table `\midrule` → `\addlinespace[4pt]` (18 replacements via script). Only header midrule and Total-row midrule kept.
+
+**Directory cleanup:**
+- Old zips moved to `archive/`: OLD_overleaf_uploaded_29Oct.zip, NEW_overleaf_phase1-5_30Oct.zip, NEW_overleaf_reviewer_response.zip, FINAL_overleaf_03Nov.zip
+- Old `overleaf_outline/` folder moved to `archive/`
+- Single zip policy: only `overleaf_outline_dev.zip` (overwritten in place, no new zips per phase)
+
+### Cumulative status (Sessions 1--15):
+
+**All supervisor comments DONE:**
+- Phase 1 (Structure): Numbered sections, labels ✓
+- Phase 2 (Tables): RQs, surveys, snowball, terms, all $\times$ ✓
+- Phase 3 (Figures): Sunburst, word cloud, enlarged figs, caption labels ✓
+- Phase 4 (Quality): Citation audit (225 keys), compile check ✓
+- Session 15 additions: Table style standardization, overflow fixes, 9 equations ✓
+
+**All reviewer comments DONE (C1--C10):**
+- All text/table changes from 10 reviewer comments ✓
+- Reviewer figure changes (Fig 3 pipeline M_r, Fig 4/5 overlap) — user confirmed done ✓
+
+**Verification checks passed:**
+- Citation keys: 225 in tex = 225 in bib (exact match).
+- `\end{document}` present.
+- Tectonic compiles cleanly.
+
+**Remaining:**
+- PRISMA flowchart done (user's `Prisma_flow_dual_stage.pdf` integrated).
+- Merge `dev/figures` into `main` when ready.
+
+---
 
 **Session 13 (2 Nov 2026): Reviewer comments addressed (all 10 non-figure changes), branch `dev/figures`.**
 
