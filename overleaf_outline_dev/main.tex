@@ -2,11 +2,10 @@
 %  FULL DRAFT -- Narrative Review: Explainable AI x Machine Unlearning
 %  Section structure, paragraph flow and figure/table pattern replicate
 %  Lu, Cho et al., Nature Mental Health (2026), doi:10.1038/s44220-026-00632-6.
-%  All text is original. main.tex holds the annotated outline.
-%
-%  Session 6 complete: all citations verified, tables filled, figures done.
+%  All text is original.
 % =====================================================================
 \documentclass[11pt]{article}
+\ifdefined\pdfobjcompresslevel\pdfobjcompresslevel=0\fi
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
@@ -61,10 +60,10 @@ model has actually forgotten is difficult to establish from its outputs
 alone. Explainable and interpretable artificial intelligence (AI) offers a
 way to examine this question, because it exposes the features, training
 examples, concepts, parameters and circuits that shape model behaviour.
-This Review examines how explainability is used across the unlearning
-lifecycle, namely to localize the target, to guide the intervention,
-to diagnose and verify the result, and to stress-test for residual
-knowledge. Feature attribution and saliency,
+This Review examines 207 studies (116 core) to map how explainability
+is used across the unlearning lifecycle, namely to localize the target,
+to guide the intervention, to diagnose and verify the result, and to
+stress-test for residual knowledge. Feature attribution and saliency,
 influence functions, concept-based methods and mechanistic
 interpretability, including sparse autoencoders, expert attribution and
 circuit analysis, are discussed together with the benchmarks on which they
@@ -194,7 +193,7 @@ Each question maps to one or more sections of the paper. The questions
 were formulated based on the gaps identified in the existing surveys
 (Table~\ref{tab:surveys}) and refined during the literature analysis.}
 \label{tab:rqs}
-\begin{tabularx}{\linewidth}{c >{\raggedright\arraybackslash}p{2.0cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{4.0cm}}
+\begin{tabularx}{\linewidth}{c >{\raggedright\arraybackslash}p{1.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{4.2cm}}
 \toprule
 \hd{RQ} & \hd{Aspect} & \hd{Research question} & \hd{Addressed in} \\
 \midrule
@@ -236,6 +235,7 @@ Explanations for localizing, guiding, diagnosing, verifying and stress-testing u
 \end{tabularx}
 \end{table}
 
+\paragraph{Literature search and selection}
 The literature for this Review was collected on 13 October 2026 from two
 sources: OpenAlex, which aggregates metadata from more than 250 scholarly
 sources including Crossref, PubMed, the DOAJ and institutional
@@ -441,7 +441,7 @@ Supplementary Table~2; full details are given in Supplementary Note~1.}
 
 \begin{table}[!htbp]
 \centering\tablestyle
-\setlength{\tabcolsep}{5pt}
+\setlength{\tabcolsep}{4pt}
 \caption{\textbf{Forward and backward citation snowballing on all 207 selected studies.}
 Each study was checked through at least one of the four APIs listed below.
 Of the approximately 3,500 backward references and 21,300 forward citations screened,
@@ -466,7 +466,7 @@ Consensus Search & 11 & {--} & 33 & 0 & No relevant candidate identified \\
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.82\linewidth]{figures/fig_snowballing_final.pdf}
+\includegraphics[width=0.82\linewidth]{figures/fig_snowballing_V2.pdf}
 \caption{\textbf{Forward and backward citation snowballing on all 207 selected studies through four complementary APIs.}
 The three-phase completeness-verification cycle comprises:
 \emph{Collect} (top), querying OpenAlex and arXiv with 56 Boolean queries to screen 598 records and select 207;
@@ -574,12 +574,12 @@ and activations, which external auditors rarely have.
 
 \begin{table}[!tbp]
 \centering\tablestyle
-\setlength{\tabcolsep}{2pt}
+\setlength{\tabcolsep}{3pt}
 \caption{\textbf{Explanation modalities and their use in machine unlearning.} Access gives the minimum level of model access that the methods of each modality require. Guide gives the number of the 36 explainability-guided studies that use the modality (Supplementary Fig.~1b); lifecycle stages list the roles at which the modality appears in the 116 core studies. CAV, concept activation vector; SAE, sparse autoencoder.}
 \label{tab:modalities}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.0cm} >{\raggedright\arraybackslash}p{1.7cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.4cm} >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.3cm}}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.3cm}}
 \toprule
-\hd{Modality} & \hd{Representative methods} & \hd{Use in unlearning} & \hd{Access} & \hd{Lifecycle stages} & \hd{Main limitation} & \hd{Ref.} \\
+\hd{Modality} & \hd{Methods} & \hd{Use in unlearning} & \hd{Access} & \hd{Lifecycle stages} & \hd{Limitation} & \hd{Ref.} \\
 \midrule
 Attribution \& saliency (12) & LIME, SHAP, saliency maps, Grad-CAM & Restrict updates to salient weights; compare maps before and after & Queries or gradients & Localize, guide, verify & Maps can be insensitive to randomization & \cite{fan2023salun,vidal2025verifying,adebayo2018sanity} \\
 Example \& influence (6) & Influence functions, gradient tracing, datamodels & Approximate retraining; weight forget samples; data attribution & Gradients + training data & Guide, monitor & Computational cost; convexity assumptions & \cite{koh2017understanding,georgiev2024attribute,wang2024data} \\
@@ -637,7 +637,7 @@ Explainability enters this formulation through an explanation function
 $E(M,x)$ that returns, for an input $x$, an attribution map, an influence
 vector, a concept score or an internal representation. The change in
 explanation induced by unlearning,
-\begin{equation}
+\begin{equation}\label{eq:explanation_shift}
 \Delta_E(x) = d\big(E(M,x),\,E(M_u,x)\big),
 \end{equation}
 for a suitable distance $d$, is the quantity that explanation-based
@@ -818,25 +818,26 @@ unlearning framework is illustrated in Fig.~\ref{fig:pipeline}.
 \caption{\textbf{Unlearning mechanisms and the explainability check that applies to each.} The entry point names the explanation or test that the text associates with each mechanism. Evidence columns indicate whether the mechanism has been evaluated in this Review with output-level (Out.), representation-level (Rep.) or recovery (Rec.) evidence: $\checkmark$, at least one study reports this level; \LEFTcircle, reported in another mechanism only; $\times$, not reported. GA, gradient ascent; NPO, negative preference optimization; $M_r$, retrained reference model; SAE, sparse autoencoder.}
 \label{tab:mechanisms}
 \setlength{\tabcolsep}{2pt}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{1.7cm} >{\raggedright\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{0.5cm} >{\centering\arraybackslash}p{0.5cm} >{\centering\arraybackslash}p{0.5cm} >{\raggedright\arraybackslash}p{1.3cm}}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{1.7cm} >{\raggedright\arraybackslash}p{1.8cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{0.5cm} >{\centering\arraybackslash}p{0.5cm} >{\centering\arraybackslash}p{0.5cm} >{\raggedright\arraybackslash}p{1.4cm}}
 \toprule
 \hd{Mechanism} & \hd{Intervention locus} & \hd{XAI entry point} & \hd{Limitation} & \hd{Out.} & \hd{Rep.} & \hd{Rec.} & \hd{Ref.} \\
 \midrule
-Retraining and sharding & Data shards & Provides $M_r$ reference for comparing approximate methods & Planned before training; cost grows with requests & $\checkmark$ & $\checkmark$ & $\times$ & \cite{bourtoule2021machine} \\
+Retraining and sharding & Data shards & Provides $M_r$ reference for comparing approximate methods & Planned before training; cost grows with requests & $\checkmark$ & $\checkmark$ & $\times$ & \cite{bourtoule2021machine,ginart2019making} \\
 Gradient and objective (GA, NPO) & Objective, gradients & Representation metrics; token- or sample-level attribution weights & Utility collapse; suppression not erasure & $\checkmark$ & $\checkmark$ & $\checkmark$ & \cite{zhang2024negative,xu2025unlearning,fan2025imu} \\
 Distillation & Teacher--student outputs & Attribution on the teacher--student difference & Needs retained data and original model & $\checkmark$ & $\times$ & $\times$ & \cite{kurmanji2023towards,chundawat2023can} \\
 Influence correction & Parameters (estimated influence) & Attribution compared with that of $M_r$ & Approximations weaken in large non-convex models & $\checkmark$ & $\times$ & $\times$ & \cite{meng2022active,golatkar2020eternal} \\
 Pruning, sparsity, saliency & Selected parameters & Activation patching of selected parameters & Value of saliency-based selection questioned & $\checkmark$ & $\checkmark$ & $\times$ & \cite{fan2023salun,habbati2026gradient} \\
-Task-vector negation & Weight difference & Probing activations on held-out tasks & Acts on a whole behaviour, not samples & $\checkmark$ & $\times$ & $\times$ & \cite{ilharco2023editing} \\
+Task-vector negation & Weight difference & Probing activations on held-out tasks & Acts on a whole behaviour, not samples & $\checkmark$ & $\times$ & $\times$ & \cite{ilharco2023editing,jang2026suppression} \\
 Representation intervention & Activations, SAE features, prompt & Relearning and adversarial-prompt tests & Bypassed by actors with parameter access & $\checkmark$ & $\times$ & $\checkmark$ & \cite{cywinski2025saeuron,pawelczyk2024incontext,ashuach2026crisp} \\
 Module and expert editing & Experts, heads, circuits & Causal tracing and activation patching & Depends on causal role of components & $\checkmark$ & $\times$ & $\checkmark$ & \cite{zhuang2025seuf,lee2025localization} \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
+\clearpage
 \begin{figure}[!tbp]
 \centering
-\makebox[\linewidth][c]{\includegraphics[width=1.15\linewidth]{figures/Fig3_pipelineFF.pdf}}
+\includegraphics[width=0.88\linewidth]{figures/Fig3_pipelineFF.pdf}
 \caption{\textbf{An example of an explainability-guided machine-unlearning framework.}
 The example uses the TOFU benchmark. The unlearning request specifies a
 forget set $D_f$ (the 1\% split, 40 question--answer pairs about two
@@ -880,7 +881,7 @@ evaluation (Rep.), which inspects internal states through probes or
 similarity analyses; and recovery testing (Rec.), which attempts to
 restore forgotten information through fine-tuning or adversarial inputs.
 The same abbreviations are used in Tables~\ref{tab:perfvision}
-and~\ref{tab:perfllm}. The distribution of the core studies by lifecycle
+and~\ref{tab:perfllm}; all abbreviations are listed in Table~\ref{tab:abbrev}. The distribution of the core studies by lifecycle
 role, and of the studies that guide unlearning by explanation family, is
 shown in Supplementary Fig.~1.
 
@@ -1517,10 +1518,10 @@ TRAK & Data attribution for large models & \href{https://github.com/MadryLab/tra
 \multicolumn{4}{l}{\grp{Mechanistic interpretability}} \\
 TransformerLens & Access to and editing of transformer activations & \href{https://github.com/TransformerLensOrg/TransformerLens}{\nolinkurl{github.com/TransformerLensOrg/TransformerLens}} & \cite{khoriaty2025don} \\
 SAELens & Loading SAEs and editing their activations; built on TransformerLens & \href{https://github.com/decoderesearch/SAELens}{\nolinkurl{github.com/decoderesearch/SAELens}} & \cite{khoriaty2025don} \\
-Gemma Scope & Pretrained SAEs for Gemma~2 models & \href{https://huggingface.co/google/gemma-scope-2b-pt-res}{\nolinkurl{huggingface.co/google/gemma-scope-2b-pt-res}} & \cite{farrell2024applying,khoriaty2025don,ashuach2026crisp} \\
+Gemma Scope & Pretrained SAEs for Gemma~2 models & \href{https://huggingface.co/google/gemma-scope-2b-pt-res}{\nolinkurl{huggingface.co/google/gemma-scope-2b-pt-res}} & \cite{farrell2024applying} \\
 \addlinespace[4pt]
 \multicolumn{4}{l}{\grp{Unlearning and evaluation}} \\
-OpenUnlearning & Unlearning algorithms, benchmarks and metrics in one framework & \href{https://github.com/locuslab/open-unlearning}{\nolinkurl{github.com/locuslab/open-unlearning}} & \cite{goel2026auditing,song2026measure} \\
+OpenUnlearning & Unlearning algorithms, benchmarks and metrics in one framework & \href{https://github.com/locuslab/open-unlearning}{\nolinkurl{github.com/locuslab/open-unlearning}} & \cite{goel2026auditing} \\
 SalUn code & Saliency-based unlearning for classification and generation & \href{https://github.com/OPTML-Group/Unlearn-Saliency}{\nolinkurl{github.com/OPTML-Group/Unlearn-Saliency}} & \cite{fan2023salun} \\
 WMDP and RMU & Hazardous-knowledge benchmark, RMU code and models & \href{https://wmdp.ai}{\nolinkurl{wmdp.ai}} & \cite{li2024wmdp} \\
 lm-evaluation-harness & Standardized prompts for multiple-choice evaluation & \href{https://github.com/EleutherAI/lm-evaluation-harness}{\nolinkurl{github.com/EleutherAI/lm-evaluation-harness}} & \cite{li2024wmdp} \\
@@ -1552,7 +1553,7 @@ used by the verification studies, are defined in Table~\ref{tab:metrics}.
 \setlength{\tabcolsep}{3pt}
 \caption{\textbf{Metrics used to evaluate unlearning and the explanations applied to it.} Level classifies each metric as output-level (Out.), representation-level (Rep.) or recovery (Rec.) evidence. The direction column states the value expected after successful unlearning. MIA, membership-inference attack; SAE, sparse autoencoder; $M_r$, retrained reference model.}
 \label{tab:metrics}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.7cm} >{\raggedright\arraybackslash}p{1.0cm} >{\raggedright\arraybackslash}p{1.3cm} l}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{1.0cm} >{\raggedright\arraybackslash}p{1.3cm} l}
 \toprule
 \hd{Metric} & \hd{What it measures} & \hd{Expected after unlearning} & \hd{Level} & \hd{Access} & \hd{Ref.} \\
 \midrule
@@ -1561,7 +1562,7 @@ Forget accuracy; UA & Accuracy on $D_f$; UA $= 1 -$ forget acc. & Close to $M_r$
 Retain and test accuracy & Fidelity on $D_r$ and generalization & Close to $M_r$ & Out. & Queries & \cite{fan2023salun} \\
 MIA efficacy & Membership inference on $D_f$ & Close to $M_r$ & Out. & Queries & \cite{fan2023salun} \\
 Forget quality (TOFU) & KS-test $p$-value comparing the output distribution of $M_u$ with models trained only on $D_r$; reflects distributional similarity, not the proportion of knowledge removed & Higher & Out. & Queries & \cite{maini2024tofu} \\
-Model utility; MMLU & Performance outside the forget set & Unchanged & Out. & Queries & \cite{maini2024tofu,li2024wmdp} \\
+Model utility; MMLU & Performance outside the forget set & Unchanged & Out. & Queries & \cite{maini2024tofu} \\
 Recovered accuracy & Accuracy after relearning on forget samples & Remains low & Rec. & Fine-tuning & \cite{lucki2024adversarial} \\
 \addlinespace[4pt]
 \multicolumn{6}{l}{\grp{Explanation and representation}} \\
@@ -1570,7 +1571,7 @@ Trigger attention ratio & Grad-CAM on trigger vs. object regions & Lower & Rep. 
 Heatmap shift; graph edit distance & Change in GNN explanations; residual influence & Clear shift; low residual & Rep. & Gradients & \cite{ahsan2026forget} \\
 Linear-probe accuracy & Decodability of forgotten class from features & No higher than $M_r$ & Rep. & Activations & \cite{gao2026illusion} \\
 SAE restoration & Steering class SAE features restores class & No restoration & Rep. & Activations & \cite{jang2026suppression} \\
-Information decomposition; activation patching & Residual information and unlearning depth & Little residual information & Rep. & Weights + act. & \cite{goel2026auditing,lee2026measuring} \\
+Information decomposition; activation patching & Residual information and unlearning depth & Little residual information & Rep. & Weights + act. & \cite{goel2026auditing} \\
 Sanity checks & Explanations change under randomization & Explanations change & Rep. & Gradients & \cite{adebayo2018sanity} \\
 \bottomrule
 \end{tabularx}
@@ -1676,7 +1677,7 @@ model on five forget-set samples.\cite{zhuang2025seuf,wang2026exact,ashuach2026c
 \caption{\textbf{Representative benchmark datasets for machine unlearning.}
 Year, year of first public release; Core, number of the 20 representative studies in Table~\ref{tab:studies} that use this dataset; Rep. and Rec. indicate whether the dataset has been used with representation-level evaluation or recovery testing in the studies reviewed here ($\checkmark$, reported; --, not reported). Ref., reference.}
 \label{tab:datasets}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.2cm} >{\centering\arraybackslash}p{0.55cm} >{\raggedright\arraybackslash}p{2.3cm} >{\raggedright\arraybackslash}p{1.1cm} >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{0.55cm} >{\centering\arraybackslash}p{0.5cm} >{\centering\arraybackslash}p{0.5cm} c}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.1cm} >{\centering\arraybackslash}p{0.55cm} >{\raggedright\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}p{1.1cm} >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{0.55cm} >{\centering\arraybackslash}p{0.5cm} >{\centering\arraybackslash}p{0.5cm} c}
 \toprule
 \hd{Database} & \hd{Year} & \hd{Samples} & \hd{Modality} & \hd{Assessment metric(s)} & \hd{Core} & \hd{Rep.} & \hd{Rec.} & \hd{Ref.} \\
 \midrule
@@ -2188,7 +2189,7 @@ largely unexplored.
 \paragraph{Advanced evidence-fusion techniques}
 Instead of searching for a universal forgetting metric, future systems
 should combine multiple channels of evidence,
-\begin{equation}
+\begin{equation}\label{eq:evidence_channels}
 \mathcal{E}_{MU} = \{E_{\text{behaviour}}, E_{\text{XAI}}, E_{\text{representation}}, E_{\text{privacy}}, E_{\text{recovery}}, E_{\text{reference}}, E_{\text{formal}}\}.
 \end{equation}
 Here $E_{\text{behaviour}}$ captures output-level metrics such as forget
@@ -2227,7 +2228,7 @@ Fig.~\ref{fig:challenges}.
 \caption{\textbf{Research directions that address the open problems of Fig.~\ref{fig:challenges}.}
 The hub represents trustworthy explainable unlearning. The inner ring
 shows the seven evidence channels of $\mathcal{E}_{MU}$
-(equation~(2)), which should be calibrated and combined rather than
+(equation~(\ref{eq:evidence_channels})), which should be calibrated and combined rather than
 used in isolation. Each box names a concrete research direction and the
 testable advance it would provide; box labels match the gap numbering of
 Fig.~\ref{fig:challenges} so that each direction maps to the problem it
@@ -2236,7 +2237,7 @@ addresses foundation-model scale, green~(B,\,C) addresses evidence
 fusion and causal interpretability, and grey~(G) addresses governance.
 Arrows within a column indicate the order in which the directions are
 discussed in the text.
-$\Delta_E$, change in explanation induced by unlearning (equation~(1));
+$\Delta_E$, change in explanation induced by unlearning (equation~(\ref{eq:explanation_shift}));
 API, application programming interface.}
 \label{fig:roadmap}
 \end{figure}
@@ -2302,7 +2303,7 @@ Deletion target and type & Record-level ($D_f$ subset) or concept-level (proxy s
 Access assumptions & Query-only, gradient access, full weight access, or training-pipeline control \\
 Intervention method & Mechanism (gradient-based, pruning, activation, module editing, etc.) and explanation family used \\
 Reference model & Whether $M_r$ is retrained from scratch, sharded or approximated; training details \\
-Evidence channels reported & Which of output, representation, privacy, recovery, explanation-based, formal (Eq.~2) \\
+Evidence channels reported & Which of output, representation, privacy, recovery, explanation-based, formal (Eq.~\ref{eq:evidence_channels}) \\
 Attack types and budgets & For recovery testing: data used (forget, unrelated, none), compute budget, comparison against reference \\
 Computational cost & Preparation cost, per-request cost, total wall-clock time, hardware \\
 Uncertainty and limitations & Variance across runs, known failure modes, scope of validity \\
@@ -2389,11 +2390,17 @@ MoE & mixture-of-experts & XAI & explainable artificial intelligence \\
 \bibliographystyle{unsrtnat}
 \bibliography{references,references_collected}
 
+\section*{Acknowledgements}
+The authors thank the anonymous reviewers for their constructive feedback.
+
 \section*{Author contributions}
 S.S.S.: Conceptualization, project administration, supervision, design of analytical tables, guidance on figure revision, and writing (review and editing). D.N.: Literature search and collection, writing (original draft), figure preparation and revision, and writing (review and editing). S.M.: Literature search and collection, writing (original draft), bibliography curation, figure preparation, and writing (review and editing).
 
 \section*{Competing interests}
 The authors declare no competing interests.
+
+\section*{Data availability}
+No new data were generated or analysed in this study. The literature collection queries and screening criteria are provided in Supplementary Table~2 and Supplementary Note~1.
 
 \section*{Additional information}
 \textbf{Supplementary information} The online version contains supplementary material available with the published article.\\

@@ -1,147 +1,147 @@
 {\scriptsize
 \renewcommand{\arraystretch}{1.15}
 \setlength{\tabcolsep}{3pt}
-\begin{longtable}{r >{\raggedright\arraybackslash}p{3.1cm} >{\raggedright\arraybackslash}p{10.6cm} c}
+\begin{longtable}{r >{\raggedright\arraybackslash}p{2.8cm} c >{\raggedright\arraybackslash}p{10.0cm} c}
 \caption{\textbf{The 116 core studies that use explainability for machine unlearning.}
 Studies are grouped by the role of explainability in the unlearning lifecycle, assigned during literature selection
 (Supplementary Note~1), and ordered by year within each group. The year is that of the record in the collection (as in Fig.~2a of the
 main text) and can differ from the publication year given in the main-text reference list. Ref., reference
 number in the main text (blank if the study is not cited there).}\label{tab:core}\\
 \toprule
-\textbf{\#} & \textbf{Study} & \textbf{Title} & \textbf{Ref.} \\
+\textbf{\#} & \textbf{Study} & \textbf{Year} & \textbf{Title} & \textbf{Ref.} \\
 \midrule
 \endfirsthead
 \toprule
-\textbf{\#} & \textbf{Study} & \textbf{Title} & \textbf{Ref.} \\
+\textbf{\#} & \textbf{Study} & \textbf{Year} & \textbf{Title} & \textbf{Ref.} \\
 \midrule
 \endhead
 \bottomrule
 \endlastfoot
-\multicolumn{4}{l}{\grp{Localize}} \\
-1 & Wang et al. (2026) & EXACT: Expert Attribution via Causal Tracing for Targeted Knowledge Unlearning in Mixture-of-Experts Language Models & 82 \\
-2 & Habbati et al. (2026) & Gradient Concentration, Not Weight Saliency, Explains Representation-Level Class Unlearning & 73 \\
-3 & Boglioni et al. (2026) & LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning & 97 \\
-4 & Lizzo et al. (2026) & QR-Erase: Efficient Subspace-Based Machine Unlearning with Layer Localization & \\
-5 & Ko et al. (2026) & Where Identity Lives: Localized, Retain-Free Identity Unlearning in Multimodal Large Language Models & 84 \\
-6 & Shilov et al. (2025) & Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs & 87 \\
-7 & Chen et al. (2025) & CLUE: Conflict-guided Localization for LLM Unlearning Framework & 88 \\
-8 & Li et al. (2025) & Cross-Modal Unlearning via Influential Neuron Path Editing in Multimodal Large Language Models & 85 \\
-9 & Lee et al. (2025) & Does Localization Inform Unlearning? A Rigorous Examination of Local Parameter Attribution for Knowledge Unlearning in Language Models & 40 \\
-10 & Zarei et al. (2025) & Localizing Knowledge in Diffusion Transformers & 83 \\
-11 & Zhuang et al. (2025) & SEUF: Is Unlearning One Expert Enough for Mixture-of-Experts LLMs? & 38 \\
-12 & Cloud et al. (2024) & Gradient Routing: Masking Gradients to Localize Computation in Neural Networks & 86 \\
-13 & Torkzadehmahani et al. (2024) & Improved Localized Machine Unlearning Through the Lens of Memorization & 81 \\
-14 & Stoehr et al. (2024) & Localizing Paragraph Memorization in Language Models & 80 \\
-15 & Hase et al. (2023) & Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models & 41 \\
-\multicolumn{4}{l}{\grp{Guide (attribution and saliency)}} \\
-16 & Lu et al. (2026) & De-attribute to Forget for LLM Unlearning & 90 \\
-17 & Wang et al. (2026) & FU-IDS: Federated Unlearning for Anomalous Behavior Detection via Neuron Attribution, Layer Contribution Probing, and Statistical Auditing & \\
-18 & Zhang et al. (2026) & FUAS: Efficient federated unlearning via adaptive parameter suppression guided by Sparse Knowledge Attribution & \\
-19 & Bai et al. (2026) & Spectral Saliency for Machine Unlearning & \\
-20 & Jia (2026) & Unlearning Through Internal Model Analysis: Sparsity, Saliency, and Attribution & \\
-21 & Wu et al. (2026) & Unlearning What Matters: Token-Level Attribution for Precise Language Model Unlearning & 68 \\
-22 & Xiao et al. (2025) & Federated Unlearning with Oriented Saliency Compression & \\
-23 & Niu et al. (2025) & GUARD: Guided Unlearning and Retention via Data Attribution for Large Language Models & 89 \\
-24 & Jin et al. (2025) & Machine Unlearning for Robust DNNs: Attribution-Guided Partitioning and Neuron Pruning in Noisy Environments & \\
-25 & Thái et al. (2025) & SATUN: Saliency-Guided Parameter-Space Unlearning for Generative Adversarial Networks & \\
-26 & Jia et al. (2024) & WAGLE: Strategic Weight Attribution for Effective and Modular Unlearning in Large Language Models & 44 \\
-27 & Fan et al. (2023) & SalUn: Empowering Machine Unlearning via Gradient-based Weight Saliency in Both Image Classification and Generation & 43 \\
-\multicolumn{4}{l}{\grp{Guide (sparse autoencoders and concepts)}} \\
-28 & Ashuach et al. (2026) & CRISP: Persistent Concept Unlearning via Sparse Autoencoders & 77 \\
-29 & Wang et al. (2026) & EraseSAE: Surgical Concept Erasure in Text-to-Video Diffusion Models via Sparse Autoencoders & \\
-30 & Lin et al. (2026) & ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition & 56 \\
-31 & Cassano et al. (2026) & Look But Don't Touch with Sparse Autoencoders for Unlearning in Diffusion Models & \\
-32 & Zehavi et al. (2026) & Neuralyzing the Trace: Selective Representation-Level Unlearning with Contrastive Sparse Autoencoders & \\
-33 & Jiang et al. (2026) & PEAK: Precise and Persistent Concept Erasure via k-Sparse Autoencoders & 92 \\
-34 & Cui et al. (2026) & SAE Interventions are Unreliable: Post-Intervention Recovery of Suppressed Behavior & 78 \\
-35 & Li et al. (2026) & Test-Time Unlearning via Sparse Autoencoder & \\
-36 & Khoriaty et al. (2025) & Don't Forget It! Conditional Sparse Autoencoder Clamping Works for Unlearning & 95 \\
-37 & Wang et al. (2025) & Model Unlearning via Sparse Autoencoder Subspace Guided Projections & 96 \\
-38 & Cassano et al. (2025) & SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders & 91 \\
-39 & Muhamed et al. (2025) & SAEs Can Improve Unlearning: Dynamic Sparse Autoencoder Guardrails for Precision Unlearning in LLMs & 94 \\
-40 & Geng et al. (2025) & SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders & 93 \\
-41 & Cywi\'nski et al. (2025) & SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders & 37 \\
-42 & Kim et al. (2025) & Selective LLM Unlearning via SAE-Based Token Importance Score & 146 \\
-43 & Yamashita et al. (2025) & Sparse-Autoencoder-Guided Internal Representation Unlearning for Large Language Models & \\
-44 & Farrell et al. (2024) & Applying sparse autoencoders to unlearn knowledge in language models & 60 \\
-45 & Karvonen et al. (2024) & Evaluating Sparse Autoencoders on Targeted Concept Erasure Tasks & \\
-\multicolumn{4}{l}{\grp{Guide (influence and data attribution)}} \\
-46 & Fan et al. (2025) & IMU: Influence-guided Machine Unlearning & 50 \\
-47 & Georgiev et al. (2024) & Attribute-to-Delete: Machine Unlearning via Datamodel Matching & 49 \\
-48 & Li et al. (2024) & Delta-Influence: Unlearning Poisons via Influence Functions & 51 \\
-49 & Zhang et al. (2024) & Recommendation Unlearning via Influence Function & \\
-50 & Wu et al. (2023) & GIF: A General Graph Unlearning Strategy via Influence Function & \\
-51 & Meng et al. (2022) & Active forgetting via influence estimation for neural networks & 48 \\
-\multicolumn{4}{l}{\grp{Monitor}} \\
-52 & Song et al. (2026) & Measure, Don't Optimize: Forecasting Recovery in LLM Unlearning & 152 \\
-53 & Hoang (2025) & Illuminating the Black Box: Real-Time Monitoring of Backdoor Unlearning in CNNs via Explainable AI & 45 \\
-54 & Kassem et al. (2025) & Reviving Your MNEME: Predicting The Side Effects of LLM Unlearning and Fine-Tuning via Sparse Model Diffing & 101 \\
-\multicolumn{4}{l}{\grp{Diagnose (internal representations)}} \\
-55 & Gao et al. (2026) & An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations & 16 \\
-56 & Reisizadeh et al. (2026) & Do LLMs Really Forget? Hidden-State Leakage in Model Unlearning and How to Fix it & 61 \\
-57 & Yu et al. (2026) & Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning & 105 \\
-58 & Wybitul et al. (2026) & Entangled Representations Amplify Collateral Damage in Unlearning & 153 \\
-59 & Yong et al. (2026) & Erased, but Not Gone: Output Forgetting Is Not True Forgetting & 106 \\
-60 & Dolgova et al. (2026) & Forgetting Has Neighbors: Localized Collateral Forgetting in Machine Unlearning & \\
-61 & Samanta et al. (2026) & Hidden not Deleted: How Networks Suppress Entangled Features & 57 \\
-62 & Vurity et al. (2026) & Layer-Wise Diagnostic Probing to Enhance Selectivity in Machine Unlearning & \\
-63 & Dehghani et al. (2026) & Source-Free Class Relearning: Diagnosing Forgetting in Class Unlearning & \\
-64 & Jang et al. (2026) & Suppression or Deletion: A Restoration-Based Representation-Level Analysis of Machine Unlearning & 102 \\
-65 & Hong et al. (2025) & Intrinsic Test of Unlearning Using Parametric Knowledge Traces & 107 \\
-66 & Santos et al. (2025) & Misinformation Representation and Feature Shifts from Machine Unlearning in Large Language Models (LLMs) & \\
-67 & Dang (2025) & Understanding the Effects of Representation Misdirection for Large Language Model Unlearning & \\
-\multicolumn{4}{l}{\grp{Verify and audit}} \\
-68 & Murugan et al. (2026) & A Patient-Level Sharded Machine Unlearning with SHAP-Driven Verification for Diabetic Healthcare Prediction Systems & 99 \\
-69 & Goel et al. (2026) & Auditing Language Model Unlearning via Information Decomposition & 104 \\
-70 & Liao et al. (2026) & Explainable LLM Unlearning Through Reasoning & \\
-71 & Ahsan et al. (2026) & Forget and Explain: Transparent Verification of GNN Unlearning & 98 \\
-72 & Yassine et al. (2026) & Ita-Lib at SVELA: Detecting the Forgotten - Representation-Based Approach for Verifying Machine Unlearning & \\
-73 & Deng et al. (2026) & No Concept Escapes the Audit: Auditing-Aware Unlearning for Verifiable Concept Erasure in Diffusion Models & 119 \\
-74 & Cosma et al. (2026) & RULER: Representation-Level Verification of Machine Unlearning & 103 \\
-75 & Arslan et al. (2026) & ULTRA: A Standardized Certification Metric for Machine Unlearning & 147 \\
-76 & Deng et al. (2026) & Your Unlearning Gives You Away: Identifying Erased Concepts in Diffusion Models & 120 \\
-77 & Balan et al. (2025) & Towards Trustworthy AI in Ophthalmology: Unlearning with Explainable Transformers & 100 \\
-78 & Vidal et al. (2025) & Verifying Machine Unlearning with Explainable AI & 36 \\
-79 & Wang et al. (2025) & zkUnlearner: A Zero-Knowledge Framework for Verifiable Unlearning with Multi-Granularity and Forgery-Resistance & 64 \\
-80 & Sommer et al. (2022) & Athena: Probabilistic Verification of Machine Unlearning & 63 \\
-81 & Thudi et al. (2021) & On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning & 15 \\
-\multicolumn{4}{l}{\grp{Stress-test (residual knowledge and recovery)}} \\
-82 & Lu et al. (2026) & Association Restoration Test: Revealing Restorable Shortcuts after Unlearning & 130 \\
-83 & Rybak et al. (2026) & REBEL: Hidden Knowledge Recovery via Evolutionary-Based Evaluation Loop & 111 \\
-84 & Kolton et al. (2026) & ReLAPSe: Reinforcement-Learning-trained Adversarial Prompt Search for Erased concepts in unlearned diffusion models & 118 \\
-85 & Xue et al. (2026) & Stress Testing Concept Erasure with Large Language Model Agents & 151 \\
-86 & Tan et al. (2026) & Suppression Is Not Forgetting: Residual Recoverability in Visual Concept Unlearning for VLMs & 156 \\
-87 & Xiang et al. (2026) & TINA+: Probing Residual Visual Knowledge in Unlearned Diffusion Models via Diffusion-Consistent Text-Free Inversion & \\
-88 & Xiang et al. (2026) & TINA: Text-Free Inversion Attack for Unlearned Text-to-Image Diffusion Models & 117 \\
-89 & Liu et al. (2025) & Erased or Dormant? Rethinking Concept Erasure Through Reversibility & 155 \\
-90 & To et al. (2025) & Harry Potter is Still Here! Probing Knowledge Leakage in Targeted Unlearned Large Language Models & 110 \\
-91 & Ko et al. (2025) & Probing Hidden Knowledge Holes in Unlearned LLMs & \\
-92 & Han et al. (2025) & Probing unlearned diffusion models: A transferable adversarial attack perspective & 116 \\
-93 & Jang et al. (2025) & Prompt Attacks Reveal Superficial Knowledge Removal in Unlearning Methods & 109 \\
-94 & Cohen et al. (2025) & REMIND: Input Loss Landscapes Reveal Residual Memorization in Post-Unlearning LLMs & 114 \\
-95 & Xuan et al. (2025) & RUB: Evaluating Residual Knowledge in Unlearned Models & 131 \\
-96 & Hsu et al. (2025) & The Unseen Threat: Residual Knowledge in Machine Unlearning under Perturbed Samples & 113 \\
-97 & Xu et al. (2025) & Unlearning Isn't Deletion: Investigating Reversibility of Machine Unlearning in LLMs & 17 \\
-98 & Sun et al. (2025) & Unlearning vs. Obfuscation: Are We Truly Removing Knowledge? & \\
-99 & {\L}ucki et al. (2024) & An Adversarial Perspective on Machine Unlearning for AI Safety & 18 \\
-100 & Rezaei et al. (2024) & RESTOR: Knowledge Recovery in Machine Unlearning & 112 \\
-101 & Sharma et al. (2024) & Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Diffusion Models & 115 \\
-\multicolumn{4}{l}{\grp{Mechanistic analysis}} \\
-102 & Cheng et al. (2026) & A Mechanistic Perspective and Circuit-Guided Difficulty Metric for Unlearning & 39 \\
-103 & Chen et al. (2026) & CURE:Circuit-Aware Unlearning for LLM-based Recommendation & \\
-104 & Uddin et al. (2026) & Certified Mechanistic Edits: Behavioral Guarantees for Skill Removal and Preservation & 124 \\
-105 & Sadhu et al. (2026) & Forgetting That Sticks: Quantization-Permanent Unlearning via Circuit Attribution & 123 \\
-106 & Wang et al. (2026) & Making LLMs Truly Forget: Deep Unlearning by Searching, Selecting, and Severing Knowledge Paths & 154 \\
-107 & Lee et al. (2026) & Measuring the Depth of LLM Unlearning via Activation Patching & 108 \\
-108 & Kodama et al. (2026) & Understanding Empirical Unlearning with Combinatorial Interpretability & 157 \\
-109 & Feng et al. (2025) & A Neuro-inspired Interpretation of Unlearning in Large Language Models through Sample-level Unlearning Difficulty & 121 \\
-110 & Yang et al. (2025) & Erase or Hide? Suppressing Spurious Unlearning Neurons for Robust Unlearning & 122 \\
-111 & Guo et al. (2024) & Mechanistic Unlearning: Robust Knowledge Unlearning and Editing via Mechanistic Localization & 79 \\
-\multicolumn{4}{l}{\grp{Unlearning used for explanation}} \\
-112 & Murata et al. (2026) & GUDA: Counterfactual Group-wise Training Data Attribution for Diffusion Models via Unlearning & 127 \\
-113 & Serrà et al. (2026) & Training data attribution in diffusion models via mirrored unlearning and noise-consistent skew & \\
-114 & Choi et al. (2025) & Large-Scale Training Data Attribution for Music Generative Models via Unlearning & 126 \\
-115 & Wang et al. (2024) & Data Attribution for Text-to-Image Models by Unlearning Synthesized Images & 52 \\
-116 & Choi et al. (2024) & Unlearning-based Neural Interpretations & 125 \\
+\multicolumn{5}{l}{\grp{Localize}} \\
+1 & Wang et al. & 2026 & EXACT: Expert Attribution via Causal Tracing for Targeted Knowledge Unlearning in Mixture-of-Experts Language Models & 82 \\
+2 & Habbati et al. & 2026 & Gradient Concentration, Not Weight Saliency, Explains Representation-Level Class Unlearning & 73 \\
+3 & Boglioni et al. & 2026 & LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning & 97 \\
+4 & Lizzo et al. & 2026 & QR-Erase: Efficient Subspace-Based Machine Unlearning with Layer Localization &  \\
+5 & Ko et al. & 2026 & Where Identity Lives: Localized, Retain-Free Identity Unlearning in Multimodal Large Language Models & 84 \\
+6 & Shilov et al. & 2025 & Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs & 87 \\
+7 & Chen et al. & 2025 & CLUE: Conflict-guided Localization for LLM Unlearning Framework & 88 \\
+8 & Li et al. & 2025 & Cross-Modal Unlearning via Influential Neuron Path Editing in Multimodal Large Language Models & 85 \\
+9 & Lee et al. & 2025 & Does Localization Inform Unlearning? A Rigorous Examination of Local Parameter Attribution for Knowledge Unlearning in Language Models & 40 \\
+10 & Zarei et al. & 2025 & Localizing Knowledge in Diffusion Transformers & 83 \\
+11 & Zhuang et al. & 2025 & SEUF: Is Unlearning One Expert Enough for Mixture-of-Experts LLMs? & 38 \\
+12 & Cloud et al. & 2024 & Gradient Routing: Masking Gradients to Localize Computation in Neural Networks & 86 \\
+13 & Torkzadehmahani et al. & 2024 & Improved Localized Machine Unlearning Through the Lens of Memorization & 81 \\
+14 & Stoehr et al. & 2024 & Localizing Paragraph Memorization in Language Models & 80 \\
+15 & Hase et al. & 2023 & Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models & 41 \\
+\multicolumn{5}{l}{\grp{Guide (attribution and saliency)}} \\
+16 & Lu et al. & 2026 & De-attribute to Forget for LLM Unlearning & 90 \\
+17 & Wang et al. & 2026 & FU-IDS: Federated Unlearning for Anomalous Behavior Detection via Neuron Attribution, Layer Contribution Probing, and Statistical Auditing &  \\
+18 & Zhang et al. & 2026 & FUAS: Efficient federated unlearning via adaptive parameter suppression guided by Sparse Knowledge Attribution &  \\
+19 & Bai et al. & 2026 & Spectral Saliency for Machine Unlearning &  \\
+20 & Jia & 2026 & Unlearning Through Internal Model Analysis: Sparsity, Saliency, and Attribution &  \\
+21 & Wu et al. & 2026 & Unlearning What Matters: Token-Level Attribution for Precise Language Model Unlearning & 68 \\
+22 & Xiao et al. & 2025 & Federated Unlearning with Oriented Saliency Compression &  \\
+23 & Niu et al. & 2025 & GUARD: Guided Unlearning and Retention via Data Attribution for Large Language Models & 89 \\
+24 & Jin et al. & 2025 & Machine Unlearning for Robust DNNs: Attribution-Guided Partitioning and Neuron Pruning in Noisy Environments &  \\
+25 & Thái et al. & 2025 & SATUN: Saliency-Guided Parameter-Space Unlearning for Generative Adversarial Networks &  \\
+26 & Jia et al. & 2024 & WAGLE: Strategic Weight Attribution for Effective and Modular Unlearning in Large Language Models & 44 \\
+27 & Fan et al. & 2023 & SalUn: Empowering Machine Unlearning via Gradient-based Weight Saliency in Both Image Classification and Generation & 43 \\
+\multicolumn{5}{l}{\grp{Guide (sparse autoencoders and concepts)}} \\
+28 & Ashuach et al. & 2026 & CRISP: Persistent Concept Unlearning via Sparse Autoencoders & 77 \\
+29 & Wang et al. & 2026 & EraseSAE: Surgical Concept Erasure in Text-to-Video Diffusion Models via Sparse Autoencoders &  \\
+30 & Lin et al. & 2026 & ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition & 56 \\
+31 & Cassano et al. & 2026 & Look But Don't Touch with Sparse Autoencoders for Unlearning in Diffusion Models &  \\
+32 & Zehavi et al. & 2026 & Neuralyzing the Trace: Selective Representation-Level Unlearning with Contrastive Sparse Autoencoders &  \\
+33 & Jiang et al. & 2026 & PEAK: Precise and Persistent Concept Erasure via k-Sparse Autoencoders & 92 \\
+34 & Cui et al. & 2026 & SAE Interventions are Unreliable: Post-Intervention Recovery of Suppressed Behavior & 78 \\
+35 & Li et al. & 2026 & Test-Time Unlearning via Sparse Autoencoder &  \\
+36 & Khoriaty et al. & 2025 & Don't Forget It! Conditional Sparse Autoencoder Clamping Works for Unlearning & 95 \\
+37 & Wang et al. & 2025 & Model Unlearning via Sparse Autoencoder Subspace Guided Projections & 96 \\
+38 & Cassano et al. & 2025 & SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders & 91 \\
+39 & Muhamed et al. & 2025 & SAEs Can Improve Unlearning: Dynamic Sparse Autoencoder Guardrails for Precision Unlearning in LLMs & 94 \\
+40 & Geng et al. & 2025 & SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders & 93 \\
+41 & Cywi\'nski et al. & 2025 & SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders & 37 \\
+42 & Kim et al. & 2025 & Selective LLM Unlearning via SAE-Based Token Importance Score & 146 \\
+43 & Yamashita et al. & 2025 & Sparse-Autoencoder-Guided Internal Representation Unlearning for Large Language Models &  \\
+44 & Farrell et al. & 2024 & Applying sparse autoencoders to unlearn knowledge in language models & 60 \\
+45 & Karvonen et al. & 2024 & Evaluating Sparse Autoencoders on Targeted Concept Erasure Tasks &  \\
+\multicolumn{5}{l}{\grp{Guide (influence and data attribution)}} \\
+46 & Fan et al. & 2025 & IMU: Influence-guided Machine Unlearning & 50 \\
+47 & Georgiev et al. & 2024 & Attribute-to-Delete: Machine Unlearning via Datamodel Matching & 49 \\
+48 & Li et al. & 2024 & Delta-Influence: Unlearning Poisons via Influence Functions & 51 \\
+49 & Zhang et al. & 2024 & Recommendation Unlearning via Influence Function &  \\
+50 & Wu et al. & 2023 & GIF: A General Graph Unlearning Strategy via Influence Function &  \\
+51 & Meng et al. & 2022 & Active forgetting via influence estimation for neural networks & 48 \\
+\multicolumn{5}{l}{\grp{Monitor}} \\
+52 & Song et al. & 2026 & Measure, Don't Optimize: Forecasting Recovery in LLM Unlearning & 152 \\
+53 & Hoang & 2025 & Illuminating the Black Box: Real-Time Monitoring of Backdoor Unlearning in CNNs via Explainable AI & 45 \\
+54 & Kassem et al. & 2025 & Reviving Your MNEME: Predicting The Side Effects of LLM Unlearning and Fine-Tuning via Sparse Model Diffing & 101 \\
+\multicolumn{5}{l}{\grp{Diagnose (internal representations)}} \\
+55 & Gao et al. & 2026 & An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations & 16 \\
+56 & Reisizadeh et al. & 2026 & Do LLMs Really Forget? Hidden-State Leakage in Model Unlearning and How to Fix it & 61 \\
+57 & Yu et al. & 2026 & Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning & 105 \\
+58 & Wybitul et al. & 2026 & Entangled Representations Amplify Collateral Damage in Unlearning & 153 \\
+59 & Yong et al. & 2026 & Erased, but Not Gone: Output Forgetting Is Not True Forgetting & 106 \\
+60 & Dolgova et al. & 2026 & Forgetting Has Neighbors: Localized Collateral Forgetting in Machine Unlearning &  \\
+61 & Samanta et al. & 2026 & Hidden not Deleted: How Networks Suppress Entangled Features & 57 \\
+62 & Vurity et al. & 2026 & Layer-Wise Diagnostic Probing to Enhance Selectivity in Machine Unlearning &  \\
+63 & Dehghani et al. & 2026 & Source-Free Class Relearning: Diagnosing Forgetting in Class Unlearning &  \\
+64 & Jang et al. & 2026 & Suppression or Deletion: A Restoration-Based Representation-Level Analysis of Machine Unlearning & 102 \\
+65 & Hong et al. & 2025 & Intrinsic Test of Unlearning Using Parametric Knowledge Traces & 107 \\
+66 & Santos et al. & 2025 & Misinformation Representation and Feature Shifts from Machine Unlearning in Large Language Models (LLMs) &  \\
+67 & Dang & 2025 & Understanding the Effects of Representation Misdirection for Large Language Model Unlearning &  \\
+\multicolumn{5}{l}{\grp{Verify and audit}} \\
+68 & Murugan et al. & 2026 & A Patient-Level Sharded Machine Unlearning with SHAP-Driven Verification for Diabetic Healthcare Prediction Systems & 99 \\
+69 & Goel et al. & 2026 & Auditing Language Model Unlearning via Information Decomposition & 104 \\
+70 & Liao et al. & 2026 & Explainable LLM Unlearning Through Reasoning &  \\
+71 & Ahsan et al. & 2026 & Forget and Explain: Transparent Verification of GNN Unlearning & 98 \\
+72 & Yassine et al. & 2026 & Ita-Lib at SVELA: Detecting the Forgotten - Representation-Based Approach for Verifying Machine Unlearning &  \\
+73 & Deng et al. & 2026 & No Concept Escapes the Audit: Auditing-Aware Unlearning for Verifiable Concept Erasure in Diffusion Models & 119 \\
+74 & Cosma et al. & 2026 & RULER: Representation-Level Verification of Machine Unlearning & 103 \\
+75 & Arslan et al. & 2026 & ULTRA: A Standardized Certification Metric for Machine Unlearning & 147 \\
+76 & Deng et al. & 2026 & Your Unlearning Gives You Away: Identifying Erased Concepts in Diffusion Models & 120 \\
+77 & Balan et al. & 2025 & Towards Trustworthy AI in Ophthalmology: Unlearning with Explainable Transformers & 100 \\
+78 & Vidal et al. & 2025 & Verifying Machine Unlearning with Explainable AI & 36 \\
+79 & Wang et al. & 2025 & zkUnlearner: A Zero-Knowledge Framework for Verifiable Unlearning with Multi-Granularity and Forgery-Resistance & 64 \\
+80 & Sommer et al. & 2022 & Athena: Probabilistic Verification of Machine Unlearning & 63 \\
+81 & Thudi et al. & 2021 & On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning & 15 \\
+\multicolumn{5}{l}{\grp{Stress-test (residual knowledge and recovery)}} \\
+82 & Lu et al. & 2026 & Association Restoration Test: Revealing Restorable Shortcuts after Unlearning & 130 \\
+83 & Rybak et al. & 2026 & REBEL: Hidden Knowledge Recovery via Evolutionary-Based Evaluation Loop & 111 \\
+84 & Kolton et al. & 2026 & ReLAPSe: Reinforcement-Learning-trained Adversarial Prompt Search for Erased concepts in unlearned diffusion models & 118 \\
+85 & Xue et al. & 2026 & Stress Testing Concept Erasure with Large Language Model Agents & 151 \\
+86 & Tan et al. & 2026 & Suppression Is Not Forgetting: Residual Recoverability in Visual Concept Unlearning for VLMs & 156 \\
+87 & Xiang et al. & 2026 & TINA+: Probing Residual Visual Knowledge in Unlearned Diffusion Models via Diffusion-Consistent Text-Free Inversion &  \\
+88 & Xiang et al. & 2026 & TINA: Text-Free Inversion Attack for Unlearned Text-to-Image Diffusion Models & 117 \\
+89 & Liu et al. & 2025 & Erased or Dormant? Rethinking Concept Erasure Through Reversibility & 155 \\
+90 & To et al. & 2025 & Harry Potter is Still Here! Probing Knowledge Leakage in Targeted Unlearned Large Language Models & 110 \\
+91 & Ko et al. & 2025 & Probing Hidden Knowledge Holes in Unlearned LLMs &  \\
+92 & Han et al. & 2025 & Probing unlearned diffusion models: A transferable adversarial attack perspective & 116 \\
+93 & Jang et al. & 2025 & Prompt Attacks Reveal Superficial Knowledge Removal in Unlearning Methods & 109 \\
+94 & Cohen et al. & 2025 & REMIND: Input Loss Landscapes Reveal Residual Memorization in Post-Unlearning LLMs & 114 \\
+95 & Xuan et al. & 2025 & RUB: Evaluating Residual Knowledge in Unlearned Models & 131 \\
+96 & Hsu et al. & 2025 & The Unseen Threat: Residual Knowledge in Machine Unlearning under Perturbed Samples & 113 \\
+97 & Xu et al. & 2025 & Unlearning Isn't Deletion: Investigating Reversibility of Machine Unlearning in LLMs & 17 \\
+98 & Sun et al. & 2025 & Unlearning vs. Obfuscation: Are We Truly Removing Knowledge? &  \\
+99 & {\L}ucki et al. & 2024 & An Adversarial Perspective on Machine Unlearning for AI Safety & 18 \\
+100 & Rezaei et al. & 2024 & RESTOR: Knowledge Recovery in Machine Unlearning & 112 \\
+101 & Sharma et al. & 2024 & Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Diffusion Models & 115 \\
+\multicolumn{5}{l}{\grp{Mechanistic analysis}} \\
+102 & Cheng et al. & 2026 & A Mechanistic Perspective and Circuit-Guided Difficulty Metric for Unlearning & 39 \\
+103 & Chen et al. & 2026 & CURE:Circuit-Aware Unlearning for LLM-based Recommendation &  \\
+104 & Uddin et al. & 2026 & Certified Mechanistic Edits: Behavioral Guarantees for Skill Removal and Preservation & 124 \\
+105 & Sadhu et al. & 2026 & Forgetting That Sticks: Quantization-Permanent Unlearning via Circuit Attribution & 123 \\
+106 & Wang et al. & 2026 & Making LLMs Truly Forget: Deep Unlearning by Searching, Selecting, and Severing Knowledge Paths & 154 \\
+107 & Lee et al. & 2026 & Measuring the Depth of LLM Unlearning via Activation Patching & 108 \\
+108 & Kodama et al. & 2026 & Understanding Empirical Unlearning with Combinatorial Interpretability & 157 \\
+109 & Feng et al. & 2025 & A Neuro-inspired Interpretation of Unlearning in Large Language Models through Sample-level Unlearning Difficulty & 121 \\
+110 & Yang et al. & 2025 & Erase or Hide? Suppressing Spurious Unlearning Neurons for Robust Unlearning & 122 \\
+111 & Guo et al. & 2024 & Mechanistic Unlearning: Robust Knowledge Unlearning and Editing via Mechanistic Localization & 79 \\
+\multicolumn{5}{l}{\grp{Unlearning used for explanation}} \\
+112 & Murata et al. & 2026 & GUDA: Counterfactual Group-wise Training Data Attribution for Diffusion Models via Unlearning & 127 \\
+113 & Serrà et al. & 2026 & Training data attribution in diffusion models via mirrored unlearning and noise-consistent skew &  \\
+114 & Choi et al. & 2025 & Large-Scale Training Data Attribution for Music Generative Models via Unlearning & 126 \\
+115 & Wang et al. & 2024 & Data Attribution for Text-to-Image Models by Unlearning Synthesized Images & 52 \\
+116 & Choi et al. & 2024 & Unlearning-based Neural Interpretations & 125 \\
 \end{longtable}
 }
